@@ -1,0 +1,5 @@
+const LC={st:['#C98A2B','#F4E3C4','#EBC98A'],mk:['#A8475A','#F0D5DA','#E3AFB9'],wb:['#2F7F86','#CFE6E7','#A6D2D4'],sz:['#4F7D45','#D9E8D3','#B9D6AE'],gu:['#5A62A8','#DEE0F2','#B9BEE6'],go:['#8B5A9E','#EBDFF0','#D6B9E0'],
+ h:['#A8475A','#F0D5DA','#E3AFB9'],g:['#6B7785','#E1E6EA','#C3CCD4'],t:['#2F7F86','#CFE6E7','#A6D2D4'],v:['#B5622B','#F5DDCB','#EDBE9C'],f:['#C98A2B','#F4E3C4','#EBCF95'],b:['#4F7D45','#D9E8D3','#B9D6AE'],y:['#5A62A8','#DEE0F2','#BCC1E8'],a:['#8B5A9E','#EBDFF0','#D6B9E0'],k:['#7E7A2E','#ECEAC8','#D8D495'],w:['#2E5E8C','#D6E3F0','#A9C6E2'],m:['#2F7F62','#D2E9DF','#A5D3BF'],l:['#A8622B','#F6DFCE','#EDC3A0'],o:['#6B7785','#E1E6EA','#C3CCD4']};
+const LN={st:'Stern',mk:'Markusfeld',wb:'Weichenberg',sz:'Szlengel',gu:'Gutsztadt',go:'Goldszlak',
+ h:'Homans',g:'Gunnison',t:'Houston and Truxtun',v:'Vanderpool',f:'Tiffany',b:'Bennett and Hine',y:'Hellyar and Howe',a:'Blanchard and Barton',k:'Merrick',w:'Thompson and Steenrod',m:'Morgan and Hoyt',l:'Livingston, Lewis and Schuyler'};
+module.exports={LC,LN};

@@ -1,0 +1,53 @@
+const fs=require('fs');
+const D=require('./data.js');
+const {PEOPLE,EV,PL,NOTES,PROOF}=D;
+NOTES['427']='1950 United States Census, Missouri, Boone County, Columbia, enumeration district 10-38F, sheet 11, line 13, Joan J. Davis; enumerated 24 April 1950 by George A. Rush. Free image from the National Archives at https://1950census.archives.gov/iiif/2/1950census%2F43290879-Missouri%2F43290879-Missouri-231147%2F43290879-Missouri-231147-0012.jpg/full/2041,/0/default.jpg';
+NOTES['428']='Cary Cox Sr., Revolutionary War pension certificate 33083, Georgia, 27 November 1845; with the 1852 supporting deposition of his son Asa Cox in Harris County, Georgia. Transcribed with the family record at https://www.joelrobinson.com/cox/carycoxsr.html';
+if(!PL.columbiaMO2)PL.columbiaMO2=['Columbia, Boone County, Missouri',38.952,-92.334];
+if(!PL.putnamGA)PL.putnamGA=['Putnam County, Georgia',33.317,-83.374];
+const add=(id,o)=>{if(PEOPLE[id])throw new Error('exists '+id);PEOPLE[id]=Object.assign({par:[],sp:[]},o)};
+
+// ---- JOAN: found in the 1950 census
+Object.assign(PEOPLE.joan,{dates:'b. c. 1927',
+ bio:'Found at last, in December 2026, in the 1950 census — and not in St. Louis, where everyone had been looking. On 24 April 1950 the enumerator wrote “Davis, Joan, J.” at 402 Conley Avenue in Columbia, Missouri: aged 22, white, female, never married, born in Missouri, a roomer in a widow’s house full of young women a block from the University of Missouri campus. Her landlady’s son worked for the university. That single line does three things at once. It confirms her age, since 22 in April 1950 means 23 at her marriage in June 1951. It preserves the middle initial J, for the Jule her family remembered and no document had ever carried. And it explains the marriage: Laurence Stern was a student at Missouri in those same years, and they met in a college town rather than a city. She married him in Washington on 12 June 1951 — the licence names “Lawrence Stern, 22, 1323 E st. s.e., and Joan Davis, 23, St. Louis.” They later divorced; she remarried and died as Ann Sommers around 2001. Her parents are still unidentified. She was a roomer away from home on census day, so the sheet names nobody but her, and her middle name is the best handle we have: a search of St. Louis shows Jule was not a surname there at all but a German-American given name, borne by women in families like the Roehrs and the Muellers — so she was most likely named for a mother or a grandmother called Jule.',
+ bc:['423','427']});
+
+// ---- COX: the Revolutionary pension and the corrected dates
+Object.assign(PEOPLE.TichabodC,{dates:'1769–1861',
+ bio:'Born on 19 June 1769 in Halifax County, North Carolina, and dead at ninety-two on 26 October 1861 in Stewart County, Georgia — having moved south and west by stages across four decades, from Halifax to Edgefield District in South Carolina about 1788 with his father’s family, then Warren, Putnam, Jones and finally Talbot and Stewart counties in Georgia. He married Mary Rowan in 1792 and they had eleven children. The county history calls him “a wealthy, prosperous planter, owning a large plantation, many slaves and other property,” and “one of the organizers of Beulah Baptist Church, coming as a deacon from his former home.” That sentence is worth reading twice: the plantation and the deaconry sit in the same breath, and the people he held are counted among the property. Widowed, he married Mrs Nancy D. Fuller in Talbot County on 15 August 1850, at eighty-one.',
+ bc:['425','426','428']});
+Object.assign(PEOPLE.TmaryRo,{n:'Mary “Polly” Rowan',dates:'c. 1773–1843',
+ bio:'Married Ichabod Cox in 1792 and bore him eleven children — Nancy, Cynthia, Mary, James Rowan, Lemuel, Malinda, William M., Temperance, Cary S., Tabitha and Mariah. Her son James Rowan Cox carried her surname as a forename, which is how the family kept it. The two accounts of her disagree on the details: one gives her death as 1843 in Stewart County and the other as 1846 in Talbot, and one puts the marriage in Halifax County, North Carolina while the other puts it in Putnam County, Georgia — though Putnam cannot be right for 1792, since the family only reached Georgia years later. Both call her “of Scotland”; given Halifax County in 1792 that much more likely means Scotch-Irish descent, or Scotland County, than Scotland itself.',
+ bc:['425','428']});
+Object.assign(PEOPLE.TcaryCox,{dates:'c. 1736–1814',
+ bio:'A soldier of the Revolution, and one of the few in this tree whose service is in his own words. His pension papers say he enlisted as a substitute on 15 or 16 April 1776 in the village of Halifax, North Carolina, in Captain Caswell’s company of the 5th Regiment, and was discharged in the autumn of 1778. He was eighty-five when he applied, in November 1845 — which cannot be right, since he died in 1814; the application was made by the family on the old record. His son Asa swore a deposition in 1852 that fills it out from a child’s memory: “he remembers distinctly that his father got wounded and came home,” and that his mother “said that his brother was fighting for liberty, against the Tories and British.” Asa also dated the family’s move: “about the year 1788 himself and his fathers family moved from North Carolina to Edgefield District South Carolina.” Cary married Mary Horne in Virginia about 1761 and died in Putnam County, Georgia on 24 March 1814. He lies in the old Cox burying ground in what is now the Oconee National Forest, about twelve miles from Eatonton. He may have had an earlier wife, unknown, who was the mother of his eldest son William.',
+ bc:['428']});
+Object.assign(PEOPLE.TmaryHorne,{dates:'d. 1823',
+ bio:'Born in Virginia and married to Cary Cox about 1761 there. She bore at least seven of his children — Jesse, Ichabod, James, Asa, Bethney, Clarissa and Cary junior — and died in Putnam County, Georgia on 2 September 1823, nine years after her husband. Her son Asa’s pension deposition remembers her talking at home during the war about his brother fighting “for liberty, against the Tories and British.”',
+ bc:['428']});
+
+const E=(s,d,t,x,who,pl,c)=>EV.push([s,d,t,x,who,pl,c,null]);
+E(1776.29,'15 Apr 1776','Cary Cox enlists at Halifax','As a substitute, in Captain Caswell’s company of the 5th North Carolina Regiment. He was wounded and came home; his son Asa, a small boy at the time, remembered it sixty years later.',['TcaryCox'],'halifaxNC',['428']);
+E(1788.5,'c. 1788','The Cox family leaves North Carolina','“About the year 1788,” Asa Cox swore, “himself and his fathers family moved from North Carolina to Edgefield District South Carolina.” Ichabod was nineteen. The family would keep moving south and west for another forty years.',['TcaryCox','TichabodC','TmaryHorne'],'halifaxNC',['428']);
+E(1950.31,'24 Apr 1950','Joan Davis is enumerated at Columbia, Missouri','“Davis, Joan, J.,” aged 22, a roomer at 402 Conley Avenue, a block from the University of Missouri. Laurence Stern was a student there in the same years. They married fourteen months later.',['joan','laurence'],'columbiaMO2',['427']);
+EV.sort((a,b)=>a[0]-b[0]);
+
+PROOF.push(['joan','joan','likely','Joan Davis in the 1950 census','“Davis, Joan, J.,” aged 22, never married, born Missouri, a roomer at 402 Conley Avenue in Columbia, Boone County, on 24 April 1950. Four things converge: the age is exact for a woman who was 23 in June 1951; the middle initial J preserves the Jule her family remembered and no record had carried; she was born in Missouri; and Columbia is where Laurence Stern was a student, which answers how a Washington newspaperman met a woman from St. Louis. Against that, Davis is among the commonest surnames in the country and the sheet names no relatives, so this is a strong identification rather than a proved one. A St. Louis candidate of the same name was examined and rejected: she was 18, a stenographer, living as the granddaughter of Orren Tate.',['427']]);
+PROOF.push(['joan','joan','no','“Jule” as her mother’s maiden surname','A reasonable idea that the evidence does not support. A sweep of St. Louis city and county in 1950 found 63 people called Jule and every one of them bore it as a forename — Jule Roehr, Jule Mueller, Jule Keller, Jule Hildebrandt — never as a surname. There was no Jule family in St. Louis. Jule there is a German-American given name for women, which fits a German St. Louis family but points somewhere else entirely: Joan was most likely named for a mother or grandmother called Jule. That is a better target, because a Mrs Jule Davis is findable in a way that a surname which does not exist is not.',['427']]);
+
+const bad=[];const has=k=>Object.prototype.hasOwnProperty.call(PEOPLE,k);
+for(const [k,p] of Object.entries(PEOPLE))(p.par||[]).concat(p.sp||[]).forEach(q=>{if(!has(q))bad.push('person '+k+' -> '+q)});
+EV.forEach(e=>{e[4].forEach(q=>{if(!has(q))bad.push('EV '+e[2]+' -> '+q)});(e[6]||[]).forEach(c=>{if(!NOTES[c])bad.push('EV cite '+e[2]+' -> '+c)});if(e[5]&&!PL[e[5]])bad.push('EV place '+e[2]+' -> '+e[5])});
+PROOF.forEach(x=>{[x[0],x[1]].forEach(q=>{if(!has(q)&&x[2]!=='no')bad.push('PROOF -> '+q)});x[5].forEach(c=>{if(!NOTES[c])bad.push('PROOF cite -> '+c)})});
+const m=new Set();Object.values(PEOPLE).forEach(p=>{String(p.bio||'').replace(/\{([^}]+)\}/g,(_,c)=>c.split(',').forEach(x=>m.add(x.trim())));(p.bc||[]).forEach(x=>m.add(x))});
+m.forEach(x=>{if(!NOTES[x])bad.push('bio cite -> '+x)});
+Object.entries(PEOPLE).forEach(([k,p])=>{if(!p.line)bad.push('no line '+k)});
+const anc=new Set();(function w(i){if(anc.has(i))return;anc.add(i);(PEOPLE[i].par||[]).forEach(w)})('emmett');
+console.log('people',Object.keys(PEOPLE).length,'ancestors',anc.size,'events',EV.length,'notes',Object.keys(NOTES).length,'BAD',bad.length);
+bad.slice(0,12).forEach(b=>console.log('  !',b));
+if(bad.length)process.exit(1);
+let js='const NOTES='+JSON.stringify(NOTES)+';\nconst OTHER={};\nconst PEOPLE='+JSON.stringify(PEOPLE)+';\n'
++'const PL='+JSON.stringify(PL)+';\nconst EV='+JSON.stringify(EV)+';\nconst VOY='+JSON.stringify(D.VOY)+';\nconst REC='+JSON.stringify(D.REC)+';\nconst PROOF='+JSON.stringify(PROOF)+';\nconst CONF='+JSON.stringify(D.CONF)+';\nconst NEXT='+JSON.stringify(D.NEXT)+';\nconst STORY='+JSON.stringify(D.STORY)+';\nconst ORIG='+JSON.stringify(D.ORIG)+';\n'
++'const DEPTH=(()=>{const D={},w=(id,d)=>{if(D[id]===undefined||d<D[id]){D[id]=d;(PEOPLE[id].par||[]).forEach(q=>w(q,d+1))}};w("emmett",0);return D})();\n'
++'if(typeof module!=="undefined")module.exports={OTHER,NOTES,ORIG,PEOPLE,PL,EV,VOY,REC,PROOF,CONF,NEXT,STORY,DEPTH};\n';
+fs.writeFileSync('data.js',js);console.log('wrote data.js',(js.length/1024).toFixed(0)+'KB');

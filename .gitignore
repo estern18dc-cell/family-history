@@ -1,0 +1,5 @@
+img/
+index.html
+node_modules/
+*.predig*.js
+*.premerge*.js
