@@ -171,6 +171,110 @@ merion:{id:'merion',who:'Eugene “Gene” Homans',sub:'Merion, Pennsylvania •
   <animateMotion path="M520 690 Q940 120 1316 660" begin="2.1s" dur="1.9s" fill="freeze"/></circle>
  <g opacity="0"><animate attributeName="opacity" values="0;0;1" keyTimes="0;.86;1" dur="5s" fill="freeze"/>
   <g transform="translate(1316 660)"><circle r="20" fill="#fff"/><circle r="20" fill="none" stroke="#2C5C32" stroke-width="3" opacity=".5"/></g></g>`}
+,
+
+/* ---- 6. Humphrey Baker ---- */
+indenture:{id:'indenture',who:'Humphrey Baker',sub:'Worcestershire to Maryland \u2022 1729',photo:null,
+ title:'The indenture',
+ blurb:'He left England at sixteen, bound to a man he had never met. He ended a militia captain in Virginia.',
+ caps:[[.3,'In 1729 he left Worcestershire at sixteen, indentured.'],[2.7,'Thirty years on he was a militia captain in Virginia.']],
+ svg:`<defs><linearGradient id="l6" x1="0" y1="0" x2="0" y2="1">
+  <stop offset="0" stop-color="#1D2B47"/><stop offset=".42" stop-color="#4A5F80"/><stop offset=".74" stop-color="#C98F5E"/><stop offset="1" stop-color="#F3C98B"/></linearGradient></defs>
+ <rect width="1600" height="900" fill="url(#l6)"/>${stars(22,1600,360,11)}
+ <circle cx="1180" cy="498" r="96" fill="#FFE7B4" opacity=".92"/>
+ <circle cx="1180" cy="498" r="150" fill="#FFE0A0" opacity=".13"/>
+ ${[0,1,2,3].map(i=>`<ellipse cx="${260+i*420}" cy="${210+(i%2)*58}" rx="${130+i*20}" ry="${22+(i%2)*8}" fill="#fff" opacity=".1"><animateTransform attributeName="transform" type="translate" values="0 0;${50+i*14} 0;0 0" dur="${(10+i*3)}s" repeatCount="indefinite"/></ellipse>`).join('')}
+ <g opacity=".85"><animateTransform attributeName="transform" type="translate" values="0 0;-300 0" dur="5s" fill="freeze"/>
+  <path d="M-420 612 Q-250 548 -70 580 Q90 608 190 596 L210 700 H-440 Z" fill="#2C4038"/>
+  <path d="M-380 612 l26 -46 l24 46z" fill="#22332C"/><path d="M-300 606 l20 -36 l20 36z" fill="#22332C"/></g>
+ ${waves(['#5C6F8E','#41526E','#2B374F'],588,20)}
+ <g><animateTransform attributeName="transform" type="translate" values="-120 0;230 0" dur="5s" fill="freeze"/>
+  <g transform="translate(560 318) scale(1.5)">
+   <path d="M0 150 q130 -22 260 0 l-34 56 H34 z" fill="#2A2038"/>
+   <path d="M0 150 q130 -22 260 0 l-6 14 q-124 -20 -248 0z" fill="#3E3050"/>
+   <rect x="122" y="-96" width="8" height="246" fill="#4A3A2C"/>
+   <rect x="36" y="-18" width="7" height="168" fill="#4A3A2C"/>
+   <path d="M44 -78 h166 q-14 40 0 80 H44 q14 -40 0 -80z" fill="#F4ECDC"/>
+   <path d="M30 24 h194 q-16 44 0 88 H30 q16 -44 0 -88z" fill="#E6DCC8"/>
+   <path d="M44 -78 h166 q-14 40 0 80 H44 q14 -40 0 -80z" fill="none" stroke="#C9BCA4" stroke-width="2"/>
+   <path d="M30 24 h194 q-16 44 0 88 H30 q16 -44 0 -88z" fill="none" stroke="#C9BCA4" stroke-width="2"/>
+   <circle cx="214" cy="124" r="9" fill="#1D1528"/><rect x="207" y="126" width="15" height="28" rx="7" fill="#1D1528"/>
+   <animateTransform attributeName="transform" type="translate" additive="sum" values="0 0;0 13;0 0" dur="3.1s" repeatCount="indefinite"/></g></g>
+ <g opacity="0"><animate attributeName="opacity" values="0;0;1;1" keyTimes="0;.6;.78;1" dur="5s" fill="freeze"/>
+  <g transform="translate(340 556) scale(1.18)">
+   <ellipse cx="0" cy="128" rx="62" ry="13" fill="#1F2E26" opacity=".4"/>
+   <path d="M-26 62 l-6 62 h22 l6 -60z" fill="#1E2C26"/><path d="M12 62 l8 62 h22 l-10 -62z" fill="#182420"/>
+   <rect x="-36" y="118" width="34" height="12" rx="5" fill="#121C18"/><rect x="14" y="118" width="34" height="12" rx="5" fill="#121C18"/>
+   <path d="M-34 -18 q34 -16 68 0 l10 82 H-44z" fill="#2E4238"/>
+   <path d="M34 4 q30 10 34 44" stroke="#2E4238" stroke-width="15" stroke-linecap="round" fill="none"/>
+   <rect x="52" y="44" width="46" height="38" rx="7" fill="#6B5742"/>
+   <circle cx="0" cy="-44" r="26" fill="#E7BB93"/>
+   <path d="M-30 -50 q30 -26 60 0 q-6 -22 -30 -24 q-24 2 -30 24z" fill="#3B2E22"/></g></g>`},
+
+/* ---- 7. John Ellison ---- */
+linen:{id:'linen',who:'John Ellison',sub:'Sixmilecross, County Tyrone \u2022 1785',photo:null,
+ title:'Sixmilecross',
+ blurb:'An Ulster linen merchant who emigrated in 1785 \u2014 the deepest named place on Joan\u2019s side.',
+ caps:[[.3,'A linen merchant left Sixmilecross in 1785.'],[2.7,'His people went to Ohio, then Illinois, then Kansas.']],
+ svg:`<defs><linearGradient id="l7" x1="0" y1="0" x2="0" y2="1">
+  <stop offset="0" stop-color="#2E4A66"/><stop offset=".36" stop-color="#7FA3AE"/><stop offset=".66" stop-color="#E4C184"/><stop offset="1" stop-color="#F6DCA8"/></linearGradient>
+  <linearGradient id="h7" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5E8C52"/><stop offset="1" stop-color="#36613A"/></linearGradient></defs>
+ <rect width="1600" height="900" fill="url(#l7)"/>
+ ${[0,1,2,3,4].map(i=>`<ellipse cx="${180+i*340}" cy="${150+(i%3)*54}" rx="${116+i*16}" ry="${24+(i%2)*9}" fill="#fff" opacity=".17"><animateTransform attributeName="transform" type="translate" values="0 0;${40+i*13} 0;0 0" dur="${(11+i*2)}s" repeatCount="indefinite"/></ellipse>`).join('')}
+ <path d="M-40 900 L-40 530 Q300 448 660 500 Q1020 552 1660 470 L1660 900 Z" fill="#4E7A4A"/>
+ <path d="M-40 900 L-40 626 Q380 556 800 606 Q1180 652 1660 584 L1660 900 Z" fill="url(#h7)"/>
+ <g stroke="#2F5634" stroke-width="3" fill="none" opacity=".45">
+  <path d="M-40 672 Q400 612 860 656 Q1240 694 1660 636"/><path d="M-40 742 Q420 686 880 726 Q1250 760 1660 706"/></g>
+ <g transform="translate(222 452) scale(1.18)">
+  <path d="M0 96 h196 v118 H0 z" fill="#F2EEE2"/><path d="M-26 98 L98 8 222 98 z" fill="#4A3A30"/>
+  <rect x="30" y="130" width="40" height="40" rx="3" fill="#3A5A6E"/><rect x="128" y="130" width="40" height="40" rx="3" fill="#3A5A6E"/>
+  <rect x="84" y="152" width="34" height="62" rx="3" fill="#5E4636"/>
+  <g fill="#E8E2D4" opacity=".55">${[0,1,2].map(i=>`<circle cx="${96+i*6}" cy="${-30-i*24}" r="${12+i*5}"><animate attributeName="opacity" values=".55;.05" dur="${(1.8+i*.4).toFixed(1)}s" repeatCount="indefinite"/></circle>`).join('')}</g>
+  <rect x="86" y="-34" width="26" height="36" rx="4" fill="#6B5244"/></g>
+ <g>${[0,1,2,3].map(i=>`<g transform="translate(${560+i*132} ${642+(i%2)*26})">
+   <rect x="-4" y="-78" width="7" height="82" fill="#6B5A44"/><rect x="118" y="-78" width="7" height="82" fill="#6B5A44"/>
+   <path d="M0 -70 q60 ${10+i*4} 120 0" stroke="#8A7558" stroke-width="3" fill="none"/>
+   <rect x="8" y="-66" width="100" height="58" rx="3" fill="#FAF6EC" opacity=".95">
+    <animateTransform attributeName="transform" type="skewX" values="0;${3+i};0;-${2+i};0" dur="${(2.6+i*.4).toFixed(1)}s" repeatCount="indefinite"/></rect></g>`).join('')}</g>
+ <g opacity="0"><animate attributeName="opacity" values="0;0;1;1" keyTimes="0;.5;.66;1" dur="5s" fill="freeze"/>
+  <g transform="translate(1060 452) scale(1.16)">
+   <path d="M0 132 q110 -18 220 0 l-30 48 H30 z" fill="#2B2436"/>
+   <rect x="104" y="-78" width="7" height="210" fill="#4A3A2C"/>
+   <path d="M108 -68 q-70 34 0 68 z" fill="#F4ECDC"/><path d="M111 -68 q68 32 0 66 z" fill="#E2D8C4"/>
+   <path d="M108 20 q-76 36 0 72 z" fill="#EDE4D0"/>
+   <animateTransform attributeName="transform" type="translate" additive="sum" values="0 0;130 -12" dur="5s" fill="freeze"/>
+   <animateTransform attributeName="transform" type="translate" additive="sum" values="0 0;0 10;0 0" dur="3s" repeatCount="indefinite"/></g></g>`},
+
+/* ---- 8. Thomas Delaware Mahon ---- */
+regiment:{id:'regiment',who:'Thomas Delaware Mahon',sub:'2nd Virginia Regiment \u2022 b. 1759',photo:null,
+ title:'Second Virginia',
+ blurb:'A private of the Revolution, born in Pittsylvania County and buried in Illinois under a stone that still says so.',
+ caps:[[.3,'He was a private in the 2nd Virginia Regiment.'],[2.7,'His stone in Illinois still says so.']],
+ svg:`<defs><linearGradient id="l8" x1="0" y1="0" x2="0" y2="1">
+  <stop offset="0" stop-color="#20283F"/><stop offset=".44" stop-color="#4C4659"/><stop offset=".74" stop-color="#A9603F"/><stop offset="1" stop-color="#D98A4E"/></linearGradient>
+  <radialGradient id="sm8"><stop offset="0" stop-color="#D8CFC0" stop-opacity=".5"/><stop offset="1" stop-color="#D8CFC0" stop-opacity="0"/></radialGradient></defs>
+ <rect width="1600" height="900" fill="url(#l8)"/>${stars(18,1600,300,13)}
+ <circle cx="1260" cy="520" r="84" fill="#F2C98A" opacity=".85"/>
+ <path d="M-40 900 L-40 596 Q360 548 760 586 Q1160 624 1660 566 L1660 900 Z" fill="#3A3A3C"/>
+ <path d="M-40 900 L-40 686 Q420 642 880 678 Q1240 708 1660 656 L1660 900 Z" fill="#2A2A2D"/>
+ <g opacity=".5">${[0,1,2,3,4].map(i=>`<ellipse cx="${300+i*260}" cy="${560-i*12}" rx="${150+i*18}" ry="54" fill="url(#sm8)"><animateTransform attributeName="transform" type="translate" values="0 0;${28+i*8} -18;0 0" dur="${(6+i*1.4).toFixed(1)}s" repeatCount="indefinite"/></ellipse>`).join('')}</g>
+ <g opacity=".92">${[0,1,2,3,4,5,6].map(i=>{const x=250+i*172,sc=.82+((i%3)*.07);
+  return `<g transform="translate(${x} ${556+(i%3)*10}) scale(${sc})">
+   <rect x="-3" y="-128" width="7" height="150" rx="3" fill="#15161C" transform="rotate(${-20+(i%4)*5} 0 -54)"/>
+   <path d="M-13 -136 l34 -12 5 15 -34 12z" fill="#2E2318" transform="rotate(${-20+(i%4)*5} 0 -54)"/>
+   <path d="M-22 84 l-5 56 h18 l6 -54z" fill="#121A22"/><path d="M8 84 l7 56 h18 l-9 -56z" fill="#0E151C"/>
+   <path d="M-40 26 q40 -18 80 0 l7 62 H-47z" fill="#1A2630"/>
+   <circle cx="0" cy="-2" r="22" fill="#15161C"/>
+   <path d="M-29 -8 q29 -24 58 0 q-6 -20 -29 -22 q-23 2 -29 22z" fill="#111218"/></g>`}).join('')}</g>
+ <g opacity="0"><animate attributeName="opacity" values="0;0;1;1" keyTimes="0;.5;.7;1" dur="5s" fill="freeze"/>
+  <g transform="translate(800 418) scale(1.12)">
+   <ellipse cx="0" cy="306" rx="150" ry="24" fill="#16161A" opacity=".5"/>
+   <path d="M-112 300 V-10 q112 -104 224 0 V300 Z" fill="#CFC9BC"/>
+   <path d="M-112 300 V-10 q112 -104 224 0 V300 Z" fill="none" stroke="#A8A294" stroke-width="4"/>
+   <text x="0" y="72" text-anchor="middle" font-family="Georgia,serif" font-size="36" fill="#4E4A42" letter-spacing="3">PVT</text>
+   <text x="0" y="132" text-anchor="middle" font-family="Georgia,serif" font-size="32" fill="#4E4A42" letter-spacing="2">2 VA REGMT</text>
+   <text x="0" y="192" text-anchor="middle" font-family="Georgia,serif" font-size="18" fill="#6A6459" letter-spacing=".5">REVOLUTIONARY WAR</text>
+   <animateTransform attributeName="transform" type="translate" additive="sum" values="0 90;0 0" dur="1.1s" begin="2.5s" fill="freeze"/></g></g>`}
 };
-const ORDER=['lewis','trux','eclipse','crossing','merion'];
+const ORDER=['lewis','trux','eclipse','crossing','merion','indenture','linen','regiment'];
 </script>
