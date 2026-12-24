@@ -1,9 +1,9 @@
 # Sixty new names on Joan's side, from the Berger and Battle Creek plots
 
 Laptop session, 24 December 2026. Find a Grave refuses the cloud container, so this is the
-harvest from walking every line upward out of the two family plots. **Roughly sixty people, six
-surnames that were not in this tree at all, three immigrant ancestors and one Revolutionary War
-soldier.**
+harvest from walking every line upward out of the two family plots. **Roughly eighty-five people, a dozen
+surnames that were not in this tree at all, five immigrant ancestors and two Revolutionary War
+soldiers.**
 
 **How to treat this.** Find a Grave family links are supplied by contributors, not records, so
 everything below is `likely` at best. Three things lift it above an ordinary online tree: the
@@ -141,16 +141,124 @@ were already in Franklin and Osage counties waiting.
 
 The two halves meet in Missouri, and Joan is the join.
 
-## 5. Loose ends, cheap ones first
+## 5. Second pass: the Baker line back to Worcestershire
 
+Opening the four wives and their parents added a further twenty people and took one line back
+to England.
+
+### Thomas Hickman Baker and Mary Little
+
+**Thomas Hickman Baker**, 22 December 1800 to 11 March 1890, buried Seaton Cemetery, Maries
+County, Missouri. He was born in Virginia: the memorial quotes the 1880 census for Union,
+Pulaski County, Missouri, where "Hickman Baker, 80, father, wd, VA" is living with his son
+George L. Baker, a blacksmith. His contributor is a third great-granddaughter who corrected the
+death year on the stone itself from 1899 to 1890, from a son's family bible.
+https://www.findagrave.com/memorial/54282035/thomas_hickman-baker
+
+**Mary "Polly" Little**, 22 January 1799 to 31 October 1875, buried with him. Her stone reads
+"Age 76 yr 9 mo 8 da, wife of Thos. H."
+https://www.findagrave.com/memorial/53504779/mary-baker
+
+His brothers: Jacob (1782 to 1835), Esau (1782), Humphrey (1785), Samuel Brown Baker (1790 to
+1872).
+
+### A second Revolutionary soldier, at Kings Mountain
+
+**Rev Robert Baker**, born 17 January 1754 in **Augusta County, Virginia**, died 6 August 1834
+in Montgomery County, Missouri, burial place unknown. His memorial says that he "and his brother
+Ensign John Baker fought at the Battle of Kings Mountain during the American Revolution", and
+notes an approved Sons of the American Revolution application. It also says the sons have been
+**Y-DNA connected** to him, and warns explicitly against two wrong attachments that circulate in
+online trees, a wife Elizabeth Blount and two sons who are not his. That is an unusually careful
+memorial and worth trusting further than most.
+https://www.findagrave.com/memorial/173352746/robert-baker
+
+His wife is recorded only as **Rebecca LNU**, born 1755. His brothers and sisters: Thomas Baker
+Sr (1737 to 1814), John (1740 to 1800), George Baker Sr (1745 to 1831), Francis (1745),
+Alexander (1760), William (died 1779).
+
+### The English indentured servant
+
+**Humphrey Baker**, born **4 May 1713 in Worcestershire, England**, died 1793 in Madison County,
+Kentucky. His memorial says he was baptized at St. Mary's church, and:
+
+> He left England and came to America in 1729 at the age of 16 as an indentured servant to
+> William Burge. He lived in the Prince Georges Co. Maryland area. After serving his term of
+> indenture he removed to Virginia and was the first permanent settler in the present day
+> Washington County, Virginia.
+
+It adds that he appears in *Virginia Colonial Militia, 1751-1776* as a **Captain** from Augusta
+County, and that in 1742 he was in Captain McDowell's company at the first major clash between
+the settlers and the Iroquois, in December 1742 near Balcony Falls of the James River. His wife
+is **Anna**, surname unknown. https://www.findagrave.com/memorial/152840009/humphrey-baker
+
+**This is the deepest and the most vivid thing found all day.** It is also the single line most
+worth testing against real records, because an indentured servant who becomes a militia captain
+is exactly the kind of story that accretes to a name. The militia list is a published source and
+can be checked.
+
+The descent runs: Humphrey Baker (1713, Worcestershire) to Rev Robert (1754, Kings Mountain) to
+Thomas Hickman (1800) to Rebecca Brown Baker (1823) to Mattie Jane Mahon (1855) to Raymond Speed
+Davis (1892) to Joan (1927). **Seven generations from an English indentured servant.**
+
+### The Loughridges, also out of County Tyrone
+
+**Mary A. Loughridge**, born 16 April 1809 in Adams County, Ohio, died 11 May 1869 in Coles
+County, Illinois. https://www.findagrave.com/memorial/37595512/mary_a-ellison
+
+Her parents were **William Loughridge**, born **3 August 1771 in County Tyrone**, died 18
+January 1851, buried in Loughridge Cemetery at Manchester, Adams County, Ohio, with no marker
+found, and **Margaret Anderson** (1774 to 1853).
+https://www.findagrave.com/memorial/53247201/william-loughridge
+
+**The Loughridges came from the same county as the Ellisons and settled in the same Ohio
+township.** Robert Ellison of County Tyrone is buried at Nixon Chapel in Tiffin Township and
+William Loughridge of County Tyrone at Manchester in the same county, and their children
+married. That is chain migration, and it means the two families probably knew each other in
+Ulster.
+
+Her brothers and sisters: Jane Loughridge Fry (1794 to 1855), James (1796 to 1843), Elizabeth
+Loughridge Newell (1799 to 1851), Henry (1804 to 1834), Margaret Loughridge Hyde (1811 to 1836),
+and **Judge Wilson B. Loughridge** (1817 to 1882).
+
+### Two wives whose lines stop
+
+**Rebekah Lockhart**, born 7 September 1781 in **Philadelphia**, died 7 June 1829 at Manchester,
+Clay County, Kentucky, buried at Nixon Chapel in Ohio. No parents listed.
+https://www.findagrave.com/memorial/8524393/rebekah-ellison
+
+**Permealla "Milly" Goodman**, 20 May 1790 to 27 August 1855, Clark-Mahan Cemetery, Linn, Osage
+County, Missouri. No parents listed.
+https://www.findagrave.com/memorial/16084726/permealla-mahon
+
+## 6. Where the immigrants now stand
+
+Joan has **five immigrant ancestors** named on this side, and not one of them was known to this
+tree yesterday:
+
+| | from | arrived | settled |
+|---|---|---|---|
+| Humphrey Baker, b. 1713 | Worcestershire, England | 1729, indentured at 16 | Maryland, then Virginia |
+| John Ellison, b. 1730 | Sixmilecross, County Tyrone | 1785, a linen merchant | Adams County, Ohio |
+| William Loughridge, b. 1771 | County Tyrone | by 1794 | Adams County, Ohio |
+| Christopher Charles Sommers, b. 1832 | Ireland | by 1858 | Fort Scott, Kansas |
+| Julia A. O'Sullivan, b. 1833 | County Cork | by 1858 | Fort Scott, Kansas |
+
+And **two Revolutionary soldiers**: Thomas Delaware Mahon, private in the 2nd Virginia Regiment,
+and Rev Robert Baker, at Kings Mountain with his brother John.
+
+## 7. Loose ends, cheap ones first
 Each of these is one Find a Grave page and would add a generation:
 
-1. **Mary A. Loughridge Ellison** (1809 to 1869) and **Rebekah Lockhart Ellison** (1781 to
-   1829), the two Ellison wives, neither opened yet.
-2. **Thomas Hickman Baker** (1800 to 1890) and **Mary "Polly" Little** (1799 to 1875).
-3. **Permealla "Milly" Goodman** (1790 to 1855), and **John Mahon** and **Jane Byrd or Dial**,
-   who are named in prose on Thomas Delaware Mahon's memorial but may have memorials of
-   their own.
+1. **John Mahon** and **Jane Byrd or Dial**, named only in prose on Thomas Delaware Mahon's
+   memorial, with no memorials linked. Also **Margaret Anderson Loughridge** (1774 to 1853) and
+   **Anna**, wife of Humphrey Baker, and **Rebecca**, wife of Rev Robert Baker, both recorded
+   only as surname unknown.
+2. The **Sommers line above Christopher Charles** (1832 to 1902), which stops at the ocean. An
+   Irish Catholic baptism at Cork would need parish registers, not Find a Grave.
+3. **Humphrey Baker's story**, against *Virginia Colonial Militia, 1751-1776* and the Washington
+   County, Virginia settlement histories. The claim that he was its first permanent settler is
+   checkable and would be worth having right.
 4. **Joseph Michael Sommers's Michigan death record**, 1932. He is not in the Calhoun County
    results, so he died outside the county and is worth a statewide search.
 5. **The 2nd Virginia Regiment pension file** for Thomas Delaware Mahon.
