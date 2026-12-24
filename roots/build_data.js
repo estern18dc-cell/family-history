@@ -1,0 +1,57 @@
+const fs=require('fs');
+// [id, name, dates, note, photo, sex, story?]  — dates and notes taken verbatim from the research tree.
+const F={
+ homans:{label:'Homans family',gens:[
+  [['ismith','Isaac Smith Homans','1807–1874','Founded Bankers’ Magazine','ismith','m'],
+   ['sarahS','Sarah Ann Sheppard','1805–1890','Born in Baltimore, 1805',null,'f'],
+   ['commodore','Thomas Truxtun','1755–1822','One of the Navy’s first six captains','truxtun','m','trux'],
+   ['maryF','Mary Fundran','1759–1823','Married Truxtun in 1775',null,'f']],
+  [['sheppard','Sheppard Homans Sr.','1831–1898','Built the first American mortality table','sheppard','m','eclipse'],
+   ['sally','Sarah Louisa Houston','1836–1910','Born in Washington','sally','f'],
+   ['clarence','Clarence F. Bennett','b. 1872','President of the Stanley Works','bennett','m'],
+   ['blanche','Blanche Hellyar','b. 1880','Born in Palmer, 1880',null,'f']],
+  [['shep','Sheppard Homans Jr.','1870–1952','Princeton All-American, 1890 and 1891','football','m'],
+   ['loraine','Loraine Vanderpool','1872–1956','Born in Newark, 1872',null,'f']],
+  [['gene','Eugene “Gene” Homans','1909–1965','US Amateur finalist, 1930','golf','m','merion'],
+   ['marian','Marian Bennett','1908–2003','Connecticut golf champion at 15','marian','f']]],
+  pairs:[['ismith','sarahS'],['commodore','maryF'],['sheppard','sally'],['clarence','blanche'],['shep','loraine'],['gene','marian']],
+  links:[['ismith','sheppard'],['sarahS','sheppard'],['commodore','sally'],['maryF','sally'],
+         ['sheppard','shep'],['sally','shep'],['clarence','marian'],['blanche','marian'],
+         ['shep','gene'],['loraine','gene']]},
+ lewis:{label:'Livingston & Lewis',gens:[
+  [['TrobElder','Robert Livingston','1654–1728','First Lord of Livingston Manor','firstlord','m'],
+   ['Talida','Alida Schuyler','1656–1727','A trader and manager in her own right',null,'f'],
+   ['TmorganL0','Morgan Lewis','—','Of Newport, Wales',null,'m'],
+   ['TannePett','Anne Pettingale','—','Of Newport, Wales',null,'f']],
+  [['TrobClermont','Robert of Clermont','1688–1775','Sent to Scotland for school at eleven',null,'m'],
+   ['TmargHow','Margaret Howarden','1693–1758','Granddaughter of Isaac Bedlow',null,'f'],
+   ['TfrancisL','Francis Lewis','1713–1802','Signed the Declaration of Independence','signer','m','lewis'],
+   ['TelizAnn','Elizabeth Annesley','d. 1779','Seized by British troops in 1776',null,'f']],
+  [['TjudgeRRL','Judge Robert R. Livingston','1718–1775','Judge of the colony’s supreme court','judgerrl','m'],
+   ['TmargBeek','Margaret Beekman','1724–1800','Rebuilt Clermont after the British burned it','mbeekman','f']],
+  [['TmorganL','Gov. Morgan Lewis','1754–1844','Governor of New York, 1804–1807','governor','m'],
+   ['TgertrudeL','Gertrude Livingston','1757–1833','Sister of the Chancellor',null,'f']]],
+  pairs:[['TrobElder','Talida'],['TmorganL0','TannePett'],['TrobClermont','TmargHow'],['TfrancisL','TelizAnn'],['TjudgeRRL','TmargBeek'],['TmorganL','TgertrudeL']],
+  links:[['TrobElder','TrobClermont'],['Talida','TrobClermont'],['TmorganL0','TfrancisL'],['TannePett','TfrancisL'],
+         ['TrobClermont','TjudgeRRL'],['TmargHow','TjudgeRRL'],['TfrancisL','TmorganL'],['TelizAnn','TmorganL'],
+         ['TjudgeRRL','TgertrudeL'],['TmargBeek','TgertrudeL']]},
+ stern:{label:'Stern family',gens:[
+  [['moses','Moses Stern','c. 1845–c. 1910','A shoemaker in Żuromin',null,'m'],
+   ['hinda','Hinda Taub','c. 1848–1899?','Married in Żuromin, 1865',null,'f'],
+   ['nussen','Nussen Wachenberg','c. 1822–bef. 1896','A trader in Drobin who could not write',null,'m'],
+   ['chaia','Chaia Gutsztadt','c. 1838–aft. 1896','Married a widower at twenty',null,'f']],
+  [['joseph','Joseph Nathan Stern','c. 1875–1934','Landed in 1900 with one dollar','marriage1896','m','crossing'],
+   ['yetta','Yetta Weichenberg','1872–1959','Born in Drobin','birth1872','f','crossing'],
+   ['zelman','Zelman Markusfeld','1868–bef. 1920?','Of Siedlce',null,'m'],
+   ['chaja','Chaja Szlengel','c. 1870–','Of Siedlce',null,'f']],
+  [['august','August Lawrence Stern','1898–1969','Helped found the Newspaper Guild','gus','m'],
+   ['marciaMk','Marcia Markusfeld','1906–1936','Born in Siedlce',null,'f'],
+   ['helenMk','Helen Markusfeld','1907–1984','Studied at Rutgers and in Paris','helen_photo','f']],
+  [['laurence','Laurence Marcus Stern','1929–1979','Washington Post reporter and editor',null,'m']]],
+  pairs:[['moses','hinda'],['nussen','chaia'],['joseph','yetta'],['zelman','chaja'],['august','marciaMk']],
+  links:[['moses','joseph'],['hinda','joseph'],['nussen','yetta'],['chaia','yetta'],
+         ['zelman','marciaMk'],['chaja','marciaMk'],['zelman','helenMk'],['chaja','helenMk'],
+         ['joseph','august'],['yetta','august'],['august','laurence'],['marciaMk','laurence']]}
+};
+fs.writeFileSync('fam.json',JSON.stringify(F));
+console.log('ok',JSON.stringify(F).length,'bytes');

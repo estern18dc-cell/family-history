@@ -3,3 +3,6 @@ index.html
 node_modules/
 *.predig*.js
 *.premerge*.js
+roots/img/
+roots/index.html
+roots/*.png

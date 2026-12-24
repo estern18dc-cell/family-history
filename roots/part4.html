@@ -1,0 +1,188 @@
+<script>
+/* ============ layout constants ============ */
+const CW=148,GAPX=26,PAIRGAP=10,ROWH=226;
+const $=s=>document.querySelector(s);
+let VIEW='tree',FAMKEY='homans',Z=1,PX=0,PY=0;
+
+/* ---------- build one family's positions ---------- */
+function layout(key){
+ const F=FAM[key],pos={},rows=[];
+ F.gens.forEach((gen,gi)=>{
+  // group into couples, keeping order
+  const used=new Set(),units=[];
+  gen.forEach(p=>{if(used.has(p[0]))return;
+   const mate=F.pairs.find(q=>(q[0]===p[0]||q[1]===p[0]));
+   if(mate){const other=gen.find(x=>x[0]===(mate[0]===p[0]?mate[1]:mate[0]));
+    if(other&&!used.has(other[0])){used.add(p[0]);used.add(other[0]);units.push([p,other]);return}}
+   used.add(p[0]);units.push([p])});
+  rows.push(units)});
+ // width of each row, then centre
+ const rw=rows.map(us=>us.reduce((a,u)=>a+u.length*CW+(u.length-1)*PAIRGAP,0)+(us.length-1)*GAPX*2);
+ const maxw=Math.max(...rw);
+ rows.forEach((us,gi)=>{let x=(maxw-rw[gi])/2;
+  us.forEach(u=>{u.forEach((p,i)=>{pos[p[0]]={x,y:gi*ROWH,p};x+=CW+(i<u.length-1?PAIRGAP:0)});x+=GAPX*2})});
+ return {pos,w:maxw,h:rows.length*ROWH-ROWH+190,rows};
+}
+
+/* ---------- render ---------- */
+function drawTree(){
+ const L=layout(FAMKEY),F=FAM[FAMKEY],world=$('#world'),wires=$('#wires');
+ [...world.querySelectorAll('.pc,.ring')].forEach(n=>n.remove());
+ wires.setAttribute('width',L.w+200); wires.setAttribute('height',L.h+200);
+ let path='';
+ // parent -> child wires
+ const byChild={};
+ F.links.forEach(([a,b])=>{(byChild[b]=byChild[b]||[]).push(a)});
+ Object.entries(byChild).forEach(([child,pars])=>{
+  const c=L.pos[child]; if(!c)return;
+  const ps=pars.map(k=>L.pos[k]).filter(Boolean); if(!ps.length)return;
+  const px=ps.reduce((a,q)=>a+q.x+CW/2,0)/ps.length, py=Math.max(...ps.map(q=>q.y))+181;
+  const cx=c.x+CW/2, cy=c.y;
+  const mid=(py+cy)/2;
+  path+=`M${px} ${py} V${mid} H${cx} V${cy} `;
+ });
+ wires.innerHTML=`<path d="${path}" stroke="#BCD2C7" stroke-width="2" fill="none" stroke-linecap="round"/>`;
+ // couple rings
+ F.pairs.forEach(([a,b])=>{const A=L.pos[a],B=L.pos[b];if(!A||!B)return;
+  if(Math.abs(A.y-B.y)>1)return;
+  const left=A.x<B.x?A:B, right=A.x<B.x?B:A;
+  if(right.x-left.x>CW+PAIRGAP+2)return;
+  const d=document.createElement('div');d.className='ring';
+  d.style.left=(left.x+CW+(PAIRGAP-17)/2)+'px';d.style.top=(left.y+56)+'px';
+  d.innerHTML='<svg viewBox="0 0 17 11" fill="none" stroke="#C7A24E" stroke-width="1.5"><circle cx="5.6" cy="5.5" r="4"/><circle cx="11.4" cy="5.5" r="4"/></svg>';
+  world.appendChild(d)});
+ // cards
+ Object.values(L.pos).forEach(({x,y,p})=>{
+  const [id,name,dates,place,photo,sex,story]=p;
+  const film=story&&FILMS[story]?story:null;
+  const el=document.createElement('div');
+  el.className='pc '+(sex==='m'?'m':'f')+(story?' has':'');
+  el.style.left=x+'px'; el.style.top=y+'px';
+  const ini=name.split(/\s+/).filter(w=>/^[A-ZŻ]/.test(w)).slice(0,2).map(w=>w[0]).join('');
+  el.innerHTML=`<div class="band"></div>
+   <div class="av" ${photo?`style="background-image:url(img/${photo}.jpg)"`:''}>
+    ${photo?'':`<span class="ini">${ini}</span>`}
+    ${story?'<span class="play"><svg viewBox="0 0 10 10"><path d="M2 1l6 4-6 4z"/></svg></span>':''}
+   </div>
+   <div class="body"><div class="nm">${name}</div><div class="dt">${dates}</div>
+   <div class="bp">${place}</div></div>`;
+  if(film) el.onclick=e=>{e.stopPropagation();openFilm(ORDER.indexOf(film))};
+  world.appendChild(el)});
+ const nStory=Object.values(L.pos).filter(o=>o.p[6]).length;
+ $('#pill').innerHTML=`<b>${F.gens.length}</b> generations · <b>${Object.keys(L.pos).length}</b> people · <b>${nStory}</b> with films`;
+ // fit
+ const st=$('#stage'),sw=st.clientWidth,sh=st.clientHeight;
+ Z=Math.min(1,Math.min((sw-110)/L.w,(sh-110)/L.h));
+ PX=(sw-L.w*Z)/2; PY=Math.max(30,(sh-L.h*Z)/2);
+ apply();
+}
+function apply(){$('#world').style.transform=`translate(${PX}px,${PY}px) scale(${Z})`;$('#zval').textContent=Math.round(Z*100)+'%'}
+
+/* ---------- pan & zoom ---------- */
+(function(){const st=$('#stage');let d=0,sx,sy,ox,oy;
+ st.addEventListener('pointerdown',e=>{if(e.target.closest('.pc'))return;d=1;sx=e.clientX;sy=e.clientY;ox=PX;oy=PY;st.classList.add('drag');st.setPointerCapture(e.pointerId)});
+ st.addEventListener('pointermove',e=>{if(!d)return;PX=ox+e.clientX-sx;PY=oy+e.clientY-sy;apply()});
+ st.addEventListener('pointerup',e=>{d=0;st.classList.remove('drag')});
+ st.addEventListener('wheel',e=>{e.preventDefault();const r=st.getBoundingClientRect(),mx=e.clientX-r.left,my=e.clientY-r.top;
+  const nz=Math.max(.25,Math.min(2.2,Z*(e.deltaY<0?1.1:1/1.1)));
+  PX=mx-(mx-PX)*(nz/Z);PY=my-(my-PY)*(nz/Z);Z=nz;apply()},{passive:false});
+ const step=f=>{const r=st.getBoundingClientRect(),mx=r.width/2,my=r.height/2;
+  const nz=Math.max(.25,Math.min(2.2,Z*f));PX=mx-(mx-PX)*(nz/Z);PY=my-(my-PY)*(nz/Z);Z=nz;apply()};
+ $('#zin').onclick=()=>step(1.18); $('#zout').onclick=()=>step(1/1.18);
+})();
+
+/* ---------- family menu ---------- */
+(function(){const m=$('#fammenu');
+ m.innerHTML=Object.entries(FAM).map(([k,v])=>`<button data-k="${k}">${v.label}</button>`).join('');
+ $('#famsel').onclick=e=>{e.stopPropagation();m.classList.toggle('open')};
+ document.addEventListener('click',()=>m.classList.remove('open'));
+ m.onclick=e=>{const b=e.target.closest('button');if(!b)return;
+  FAMKEY=b.dataset.k;$('#famname').textContent=FAM[FAMKEY].label;
+  [...m.children].forEach(c=>c.classList.toggle('on',c.dataset.k===FAMKEY));
+  drawTree()};
+})();
+
+/* ---------- view switch ---------- */
+$('#seg').onclick=e=>{const b=e.target.closest('button');if(!b)return;
+ VIEW=b.dataset.v;[...$('#seg').children].forEach(c=>c.classList.toggle('on',c===b));
+ $('#stage').style.display=VIEW==='tree'?'':'none';
+ $('#stories').classList.toggle('on',VIEW==='stories');
+ $('#map').classList.toggle('on',VIEW==='map');
+ if(VIEW==='tree')drawTree()};
+
+/* ---------- stories grid ---------- */
+$('#sgrid').innerHTML=ORDER.map((k,i)=>{const f=FILMS[k];
+ return `<div class="sc" data-i="${i}">
+  <div class="thumb"><svg viewBox="0 0 1600 900" style="width:100%;height:100%;display:block">${f.svg}</svg>
+   <div class="pbig"><svg viewBox="0 0 10 10"><path d="M2 1l6 4-6 4z"/></svg></div></div>
+  <div class="meta"><h3>${f.title}</h3><div class="w">${f.who} · ${f.sub.split('•')[1].trim()}</div>
+   <div class="d">${f.blurb}</div></div></div>`}).join('');
+$('#sgrid').onclick=e=>{const c=e.target.closest('.sc');if(c)openFilm(+c.dataset.i)};
+
+/* ---------- map ---------- */
+(function(){
+ const places=[['Ancrum, Scotland',405,108],['Llandaff, Wales',392,150],['Newport, Wales',395,163],
+  ['Drobin, Poland',520,128],['Żuromin, Poland',515,122],['Siedlce, Poland',536,133],
+  ['Albany, New York',214,186],['Clermont, New York',218,194],['New York',216,203],
+  ['Hempstead, Long Island',226,206],['Baltimore, Maryland',200,214],['Washington, D.C.',196,218],
+  ['Boston, Massachusetts',232,180],['New Milford, Connecticut',224,192],['Palmer, Massachusetts',230,186],
+  ['Newark, New Jersey',212,205],['Englewood, New Jersey',215,200],['New Britain, Connecticut',226,189],
+  ['Rhinebeck, New York',219,190],['New Jersey',210,210]];
+ const s=$('#mapsvg');
+ const land='M60 150 Q120 96 196 104 Q268 112 292 162 Q312 214 276 258 Q232 300 168 282 Q96 262 62 212 Z'
+  +' M352 92 Q408 62 440 86 Q462 112 440 142 Q410 172 374 156 Q346 136 352 92 Z'
+  +' M452 72 Q540 48 606 86 Q648 118 614 158 Q556 196 490 170 Q444 142 452 72 Z';
+ s.innerHTML=`<rect width="900" height="420" fill="#E6E2D2"/>
+  <g opacity=".5" stroke="#CFC8B2" stroke-width="1">${[...Array(9)].map((_,i)=>`<path d="M0 ${i*48} H900"/>`).join('')}${[...Array(16)].map((_,i)=>`<path d="M${i*60} 0 V420"/>`).join('')}</g>
+  <path d="${land}" fill="#CDD9C4" stroke="#AFC0A4" stroke-width="2"/>
+  <path d="M296 196 Q360 150 390 146" stroke="#8FA8BC" stroke-width="2" fill="none" stroke-dasharray="7 7"/>
+  <path d="M296 204 Q400 238 516 150" stroke="#8FA8BC" stroke-width="2" fill="none" stroke-dasharray="7 7"/>
+  ${places.map(([n,x,y])=>`<g class="mdot"><circle class="h" cx="${x}" cy="${y}" r="11"/><circle cx="${x}" cy="${y}" r="4" fill="#1F7A5C"/><title>${n}</title></g>`).join('')}
+  <text class="mlab" x="150" y="320">North America</text><text class="mlab" x="400" y="210">Britain</text><text class="mlab" x="530" y="200">Poland</text>`;
+})();
+
+/* ---------- the player ---------- */
+let CUR=0,T=0,RAF=0,PLAYING=0,LAST=0;const DUR=5;
+function openFilm(i){CUR=(i+ORDER.length)%ORDER.length;const f=FILMS[ORDER[CUR]];
+ $('#scene').innerHTML=`<svg viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice" style="width:100%;height:100%;display:block">${f.svg}</svg>`;
+ $('#ptitle').textContent=f.who; $('#psub').textContent=f.sub;
+ $('#pav').style.backgroundImage=f.photo?`url(img/${f.photo}.jpg)`:'none';
+ $('#pav').textContent=f.photo?'':f.who.split(/[\s&]+/).filter(w=>/^[A-Z]/.test(w)).slice(0,2).map(w=>w[0]).join('');
+ $('#pav').style.cssText+=';display:grid;place-items:center;font:600 12px var(--sans);color:#fff;'
+ $('#player').classList.add('on'); T=0;PLAYING=1;LAST=performance.now();setIcon();
+ cancelAnimationFrame(RAF);RAF=requestAnimationFrame(tick);
+}
+function setIcon(){$('#picon').innerHTML=PLAYING
+ ?'<rect x="3" y="2.5" width="3.4" height="11" rx="1"/><rect x="9.6" y="2.5" width="3.4" height="11" rx="1"/>'
+ :'<path d="M4 2.5l9 5.5-9 5.5z"/>'}
+function tick(now){const dt=(now-LAST)/1000;LAST=now;
+ if(PLAYING){T=Math.min(DUR,T+dt);}
+ const f=FILMS[ORDER[CUR]];
+ let cap='';f.caps.forEach(([t,s])=>{if(T>=t)cap=s});
+ const c=$('#cap');
+ if(c.textContent!==cap){c.textContent=cap}
+ c.classList.toggle('show',!!cap);
+ $('#pfill').style.width=(T/DUR*100)+'%'; $('#pknob').style.left=(T/DUR*100)+'%';
+ $('#ptime').textContent=`0:0${Math.floor(T)} / 0:05`;
+ if(T>=DUR&&PLAYING){PLAYING=0;setIcon()}
+ RAF=requestAnimationFrame(tick);
+}
+function closeFilm(){$('#player').classList.remove('on');PLAYING=0;cancelAnimationFrame(RAF);$('#scene').innerHTML=''}
+$('#pclose').onclick=closeFilm;
+$('#pplay').onclick=()=>{if(T>=DUR){openFilm(CUR);return}PLAYING=!PLAYING;LAST=performance.now();setIcon()};
+$('#pnext').onclick=()=>openFilm(CUR+1);
+$('#pprev').onclick=()=>openFilm(CUR-1);
+$('#pfull').onclick=()=>{const p=$('#player');document.fullscreenElement?document.exitFullscreen():p.requestFullscreen&&p.requestFullscreen()};
+$('#ptrack').onclick=e=>{const r=e.currentTarget.getBoundingClientRect();T=Math.max(0,Math.min(DUR,(e.clientX-r.left)/r.width*DUR));LAST=performance.now()};
+document.addEventListener('keydown',e=>{
+ if(!$('#player').classList.contains('on'))return;
+ if(e.key==='Escape')closeFilm();
+ if(e.key==='ArrowRight')openFilm(CUR+1);
+ if(e.key==='ArrowLeft')openFilm(CUR-1);
+ if(e.key===' '){e.preventDefault();$('#pplay').click()}});
+
+drawTree();
+addEventListener('resize',()=>{if(VIEW==='tree')drawTree()});
+</script>
+</body>
+</html>
