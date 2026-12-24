@@ -70,11 +70,11 @@ Two children, two certificates, two informants, the same surname spelled Mahan a
 maiden name was Mahan.** Gertrude R. is one of the six children the tree lists for Levi, so the
 tree's sibling list is corroborated at the same time.
 
-**And the tree's date for her is wrong, or she did not die in Missouri.** The tree has her dying
-23 May 1923. The only Martha J. Davis in the Missouri index for 1923 died on 21 May 1923 in
-Taney County, aged 88, a widow born in **Georgia**, father named Toney, buried at Oasis,
-certificate 17918. The tree's Martha was born about 1855 in Missouri. Different woman, and the
-two day gap from the tree's date suggests the tree may have taken this record for hers.
+**Correction, later the same day.** This file first said the tree's date for her was wrong,
+because the only Martha J. Davis in the 1923 Missouri index died on 21 May 1923 in Taney County,
+aged 88, a widow born in Georgia, buried at Oasis, certificate 17918. Her gravestone at Berger
+reads 29 March 1855 to 23 May 1923, which is exactly the tree's date, so **the tree was right and
+the Taney County woman is unrelated**. She is simply not findable in that index.
 https://www.sos.mo.gov/images/archives/deathcerts/1923/1923_00020355.PDF
 
 ## Levi Joseph Davis: the tree confirmed two generations up
