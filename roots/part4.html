@@ -119,26 +119,92 @@ $('#sgrid').innerHTML=ORDER.map((k,i)=>{const f=FILMS[k];
    <div class="d">${f.blurb}</div></div></div>`}).join('');
 $('#sgrid').onclick=e=>{const c=e.target.closest('.sc');if(c)openFilm(+c.dataset.i)};
 
-/* ---------- map ---------- */
+/* ---------- crossings ---------- */
+/* Every crossing below is stated in the research tree. Countries are coloured, not flagged. */
+const CC={Poland:'#A8475A',Scotland:'#2E5E8C',Ireland:'#3F7A5E',England:'#7B3F6B',
+          Wales:'#C98A2B',Netherlands:'#B5622B',Germany:'#5A62A8'};
+const CROSS=[
+ ['1628','England','Charlestown, Massachusetts','Simon Hoyt','England'],
+ ['1635','England','Greenwich, Connecticut','William Mead','England'],
+ ['1636','Wales','Springfield, Massachusetts','Thomas Merrick','Wales'],
+ ['1636','Holland','New Netherland','Eva Bradt, a small child','Netherlands'],
+ ['1638','England','Sudbury, Massachusetts','John Bent','England'],
+ ['1638','Yorkshire','Rowley, Massachusetts','Thomas Tenney','England'],
+ ['1639','Bristol','Newbury, Massachusetts','Percival Lowle','England'],
+ ['c. 1640','Holland','New Netherland','Wynant Gerritse Vanderpoel','Netherlands'],
+ ['1673','Greenock, Scotland','Albany, New York','Robert Livingston','Scotland'],
+ ['1687','Edinburgh','Albany, New York','Robert Livingston, \u201cthe Nephew\u201d','Scotland'],
+ ['c. 1725','The north of Ireland','Pequea Valley, Pennsylvania','John Houston','Ireland'],
+ ['1729','Worcestershire','Prince George\u2019s County, Maryland','Humphrey Baker, indentured at sixteen','England'],
+ ['c. 1730','Antrim','Trenton, New Jersey','John Chambers','Ireland'],
+ ['c. 1737','Wales, by way of London','New York','Francis Lewis','Wales'],
+ ['1771','Greenock, Scotland','Boston, 10 September','Alexander Thomson','Scotland'],
+ ['1785','Sixmilecross, County Tyrone','Adams County, Ohio','John Ellison, a linen merchant','Ireland'],
+ ['1790','England','America','Sarah Talbot, with her husband','England'],
+ ['by 1794','County Tyrone','Adams County, Ohio','William Loughridge','Ireland'],
+ ['by 1858','Ireland','Fort Scott, Kansas','Christopher Charles Sommers','Ireland'],
+ ['by 1858','County Cork','Fort Scott, Kansas','Julia A. O\u2019Sullivan','Ireland'],
+ ['1900','Drobin, Poland','New York, on the H.H. Meier','Joseph Stern, with one dollar','Poland'],
+ ['1901','\u017buromin, Poland','New York, from Rotterdam','Moses Stern and two daughters','Poland'],
+ ['1906','Drobin, Poland','New York, on the Bl\u00fccher','Yetta Weichenberg and two children','Poland'],
+ ['1920','Siedlce, Poland','New York, on the Imperator','The Markusfelds','Poland']];
 (function(){
- const places=[['Ancrum, Scotland',405,108],['Llandaff, Wales',392,150],['Newport, Wales',395,163],
-  ['Drobin, Poland',520,128],['Żuromin, Poland',515,122],['Siedlce, Poland',536,133],
-  ['Albany, New York',214,186],['Clermont, New York',218,194],['New York',216,203],
-  ['Hempstead, Long Island',226,206],['Baltimore, Maryland',200,214],['Washington, D.C.',196,218],
-  ['Boston, Massachusetts',232,180],['New Milford, Connecticut',224,192],['Palmer, Massachusetts',230,186],
-  ['Newark, New Jersey',212,205],['Englewood, New Jersey',215,200],['New Britain, Connecticut',226,189],
-  ['Rhinebeck, New York',219,190],['New Jersey',210,210]];
- const s=$('#mapsvg');
- const land='M60 150 Q120 96 196 104 Q268 112 292 162 Q312 214 276 258 Q232 300 168 282 Q96 262 62 212 Z'
-  +' M352 92 Q408 62 440 86 Q462 112 440 142 Q410 172 374 156 Q346 136 352 92 Z'
-  +' M452 72 Q540 48 606 86 Q648 118 614 158 Q556 196 490 170 Q444 142 452 72 Z';
- s.innerHTML=`<rect width="900" height="420" fill="#E6E2D2"/>
-  <g opacity=".5" stroke="#CFC8B2" stroke-width="1">${[...Array(9)].map((_,i)=>`<path d="M0 ${i*48} H900"/>`).join('')}${[...Array(16)].map((_,i)=>`<path d="M${i*60} 0 V420"/>`).join('')}</g>
-  <path d="${land}" fill="#CDD9C4" stroke="#AFC0A4" stroke-width="2"/>
-  <path d="M296 196 Q360 150 390 146" stroke="#8FA8BC" stroke-width="2" fill="none" stroke-dasharray="7 7"/>
-  <path d="M296 204 Q400 238 516 150" stroke="#8FA8BC" stroke-width="2" fill="none" stroke-dasharray="7 7"/>
-  ${places.map(([n,x,y])=>`<g class="mdot"><circle class="h" cx="${x}" cy="${y}" r="11"/><circle cx="${x}" cy="${y}" r="4" fill="#1F7A5C"/><title>${n}</title></g>`).join('')}
-  <text class="mlab" x="150" y="320">North America</text><text class="mlab" x="400" y="210">Britain</text><text class="mlab" x="530" y="200">Poland</text>`;
+ const n={};CROSS.forEach(c=>n[c[4]]=(n[c[4]]||0)+1);
+ $('#cstrip').innerHTML=Object.entries(n).sort((a,b)=>b[1]-a[1])
+  .map(([k,v])=>`<span><i style="background:${CC[k]||'#999'}"></i><b>${v}</b> from ${k}</span>`).join('');
+ $('#clist').innerHTML=CROSS.map(([y,f,t,who,co])=>{const col=CC[co]||'#999';
+  return `<div class="cr"><div class="yr">${y}</div>
+   <div class="from"><span class="pl">${f}</span></div>
+   <div class="arc"><svg viewBox="0 0 76 26" preserveAspectRatio="none">
+     <path d="M2 13 C 26 13 50 13 74 13" stroke="${col}" stroke-width="1.6" fill="none" opacity=".55"/>
+     <circle cx="2" cy="13" r="3.4" fill="${col}"/><path d="M68 9 l7 4 -7 4z" fill="${col}"/></svg></div>
+   <div class="to"><span class="pl">${t}</span><span class="who">${who}</span></div></div>`}).join('');
+})();
+
+/* ---------- search ---------- */
+(function(){
+ const box=$('#srch'),inp=$('#sinput'),res=$('#sres');
+ const all=[];Object.entries(FAM).forEach(([fk,F])=>F.gens.forEach(g=>g.forEach(p=>
+  all.push({id:p[0],n:p[1],d:p[2],note:p[3],photo:p[4],film:p[6],fam:fk,lab:F.label}))));
+ let sel=0,hits=[];
+ const open=()=>{box.classList.add('on');inp.value='';inp.focus();draw('')};
+ const close=()=>box.classList.remove('on');
+ function draw(q){
+  q=q.trim().toLowerCase();
+  hits=(q?all.filter(p=>(p.n+' '+p.note+' '+p.d).toLowerCase().includes(q)):all).slice(0,60);
+  sel=0;
+  res.innerHTML=hits.length?hits.map((p,i)=>{
+   const ini=p.n.split(/\s+/).filter(w=>/^[A-Z\u017b]/.test(w)).slice(0,2).map(w=>w[0]).join('');
+   return `<div class="hit${i===0?' sel':''}" data-i="${i}">
+    <div class="dot" ${p.photo?`style="background-image:url(img/${p.photo}.jpg)"`:''}>${p.photo?'':ini}</div>
+    <div><div class="t">${p.n}</div><div class="s">${p.d}${p.note?' \u00b7 '+p.note:''}</div></div>
+    <div class="fam">${p.lab}</div></div>`}).join(''):'<div class="none">No one of that name in these families.</div>';
+ }
+ function go(i){const p=hits[i];if(!p)return;close();
+  if(VIEW!=='tree'){VIEW='tree';[...$('#seg').children].forEach(c=>c.classList.toggle('on',c.dataset.v==='tree'));
+   $('#stage').style.display='';$('#stories').classList.remove('on');$('#map').classList.remove('on')}
+  FAMKEY=p.fam;$('#famname').textContent=p.lab;drawTree();
+  const card=[...document.querySelectorAll('.pc')].find(el=>el.querySelector('.nm').textContent===p.n);
+  if(card){const st=$('#stage');
+   PX=st.clientWidth/2-(parseFloat(card.style.left)+CW/2)*Z;
+   PY=st.clientHeight/2-(parseFloat(card.style.top)+90)*Z;apply();
+   card.classList.remove('flash');void card.offsetWidth;card.classList.add('flash')}
+ }
+ $('#sbtn').onclick=open;
+ box.onclick=e=>{if(e.target===box)close()};
+ res.onclick=e=>{const h=e.target.closest('.hit');if(h)go(+h.dataset.i)};
+ inp.oninput=()=>draw(inp.value);
+ inp.onkeydown=e=>{
+  if(e.key==='Escape')return close();
+  if(e.key==='Enter')return go(sel);
+  if(e.key==='ArrowDown'||e.key==='ArrowUp'){e.preventDefault();
+   sel=Math.max(0,Math.min(hits.length-1,sel+(e.key==='ArrowDown'?1:-1)));
+   [...res.children].forEach((c,i)=>c.classList.toggle('sel',i===sel));
+   const c=res.children[sel];if(c)c.scrollIntoView({block:'nearest'})}};
+ document.addEventListener('keydown',e=>{
+  if($('#player').classList.contains('on'))return;
+  if(e.key==='/'&&!box.classList.contains('on')){e.preventDefault();open()}
+  if((e.key==='k'||e.key==='K')&&(e.metaKey||e.ctrlKey)){e.preventDefault();open()}});
 })();
 
 /* ---------- the player ---------- */
