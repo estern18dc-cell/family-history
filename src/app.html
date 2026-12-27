@@ -52,7 +52,7 @@ textarea{width:100%;min-height:180px;border:1px solid var(--ln);border-radius:8p
 @media (max-width:760px){.fanfull .pedbox{min-height:calc(100dvh - 148px)}}
 </style></head><body>
 <header class="bar"><div class="brand">Family Tree</div><nav id="nav"></nav><button class="sb" id="sb">Search</button></header>
-<main><div class="v" id="tree"><div class="tools"><div class="seg" id="sd"></div><div class="seg" id="vw" role="group" aria-label="Layout"><button data-vw="tree" aria-pressed="true">Tree</button><button data-vw="rows" aria-pressed="false">Rows</button><button data-vw="fan" aria-pressed="false">Fan</button></div><div class="seg" id="dp" role="group" aria-label="How far back" hidden></div><div class="seg" id="zm" role="group" aria-label="Zoom"><button data-pz="o" aria-label="Zoom out">&minus;</button><button data-pz="f">Fit</button><button data-pz="i" aria-label="Zoom in">+</button></div><div class="key" id="key"></div></div><div class="pedwrap"><p class="pedlede"></p><div class="pedbox"></div></div></div>
+<main><div class="v" id="tree"><div class="tools"><div class="seg" id="sd"></div><div class="seg" id="dp" role="group" aria-label="How far back" hidden></div><div class="seg" id="zm" role="group" aria-label="Zoom"><button data-pz="o" aria-label="Zoom out">&minus;</button><button data-pz="f">Fit</button><button data-pz="i" aria-label="Zoom in">+</button></div><div class="key" id="key"></div></div><div class="pedwrap"><p class="pedlede"></p><div class="pedbox"></div></div></div>
 <div class="v" id="records"><div class="wrap"><h2>Records</h2><p class="lede">Fifty-seven documents and pictures. Twenty-five come from the family report, and thirty-two are ones we found. The ones that matter most are transcribed, and all are linked to the people they show or name.</p><div class="grid"></div><section class="k"><h2>Read the originals</h2><p class="lede">Most of the new ancestors come from town histories and genealogies that are free to read online. The New York City certificates below are also free, from the Municipal Archives.</p><div id="orig"></div></section></div></div>
 <div class="v" id="timeline"><div class="wrap"><h2>Timeline</h2><div class="seg" id="tf" role="group" aria-label="Family"></div><div class="tl"></div></div></div>
 <div class="v" id="places"><div class="map"><svg><g id="mg"></g></svg><div id="pins"></div><div class="mb"><button data-z="i" aria-label="Zoom in">+</button><button data-z="o" aria-label="Zoom out">−</button><button data-g="ne">New England</button><button data-g="ma">New York to Washington</button><button data-g="all">Everything</button><span class="att">Natural Earth, modern borders. Positions are approximate.</span></div></div></div>
@@ -69,7 +69,7 @@ const thumb=r=>r?`<button class="th" data-r="${r}"><img src="${IMG[r]}" alt=""><
 const V=[['tree','Tree'],['records','Records'],['timeline','Timeline'],['places','Places'],['story','Story'],['proof','Proof']];
 $('#nav').innerHTML=V.map(([k,t])=>`<button data-v="${k}">${t}</button>`).join('');
 function show(v){$$('.v').forEach(e=>e.classList.toggle('on',e.id===v));$$('#nav button').forEach(b=>b.setAttribute('aria-current',b.dataset.v===v));closeP();$('main').scrollTop=0;if(v==='places'&&!M.k)go('all')}
-let TROOT='laurence',PZ=1,VIEW='tree',FDEP=innerWidth<760?4:6,RDEP=5;
+let TROOT='laurence',PZ=1,VIEW='fan',FDEP=innerWidth<760?4:6,RDEP=5;
 const ROOTS=[['laurence','Laurence Stern','Your father’s father. The Sterns of Drobin and the Markusfelds of Siedlce, back to about 1720.'],
  ['joan','Joan Jule Davis','Your father’s mother. Her parents are the one gap left in the tree: she was 23 and from St. Louis when she married in 1951, and everything searched for her so far is listed under Notes.'],
  ['Twalter','Walter Gordon Thompson','Your mother’s father. Thompson and Steenrod, Morgan and Hoyt, and through the Lewises and Livingstons to a signer of the Declaration of Independence.'],
@@ -91,7 +91,7 @@ let LKEEP=new Set();
 const fan=id=>{const f=$('.fanbox');f.innerHTML=fanSVG(id);f.scrollLeft=(f.scrollWidth-f.clientWidth)/2};
 const DOPT={fan:[4,5,6,7,8,9,10],rows:[3,4,5,6]};
 function drawDepth(){const d=$('#dp');if(VIEW==='tree'){d.hidden=true;d.innerHTML='';return}const cur=VIEW==='fan'?FDEP:RDEP;d.hidden=false;d.innerHTML='<span class="dplab">Back</span>'+DOPT[VIEW].map(n=>`<button data-dp="${n}" aria-pressed="${n===cur}">${n}</button>`).join('')}
-$('#vw').onclick=e=>{const b=e.target.closest('[data-vw]');if(!b||b.dataset.vw===VIEW)return;VIEW=b.dataset.vw;$$('#vw button').forEach(x=>x.setAttribute('aria-pressed',x.dataset.vw===VIEW));drawPed()};
+
 $('#dp').onclick=e=>{const b=e.target.closest('[data-dp]');if(!b)return;const n=+b.dataset.dp;if(VIEW==='fan')FDEP=n;else RDEP=n;drawPed()};
 function mode(t){drawPed()}
 $('#sd').onclick=e=>{const b=e.target.closest('[data-root]');if(!b)return;TROOT=b.dataset.root;drawPed()};
@@ -122,16 +122,15 @@ $('#proof .wrap').innerHTML=`<h2>How sure is each link?</h2><p class="lede">Ever
 let last;function openP(h){last=document.activeElement;$('#panel').innerHTML=h;$('#panel').classList.add('on');$('#panel').scrollTop=0}function closeP(){$('#panel').classList.remove('on')}
 function person(id,tab='Story'){const p=PEOPLE[id],ev=EV.filter(e=>e[4].includes(id));const T=['Story','Family','Sources','Notes'];let b='';
  if(tab==='Story'){
-   const all=[...(p.bc||[]),...ev.flatMap(e=>e[6]||[])].map(String);
+   const all=[...(p.bc||[]),...bioCites(p),...ev.flatMap(e=>e[6]||[])].map(String);
    const pics=ev.filter(e=>e[7]);
    b=`${p.photo?`<button data-r="${p.photo}" style="padding:0"><img src="${IMG[p.photo]}" alt="${esc(p.n)}" style="width:150px;border-radius:6px"></button>`:''}`
     +`<p>${prose(p.bio)}</p>`
-    +(ev.length?`<p class="life">${ev.map(e=>{const raw=e[3]||'';let t=/^(He|She|They|It|His|Her|Their)\b/.test(raw)?esc(e[2])+' — '+esc(raw):esc(raw||e[2]);if(!/[.!?”"]$/.test(t))t+='.';return `<span class="when">${esc(e[1])}${e[5]?', '+esc(PL[e[5]][0]):''}.</span> ${t}`}).join(' ')}</p>`:'')
     +(pics.length?`<div class="shelf">${pics.map(e=>thumb(e[7])).join('')}</div>`:'')
     +`<p class="srcline">${cites(all)}</p>`;
  }
  if(tab==='Family'){const s=(t,a)=>a.length?`<h3 style="margin:18px 0 8px">${t}</h3><div style="display:flex;flex-wrap:wrap;gap:8px">${a.map(k=>chip(k)).join('')}</div>`:'';const sib=Object.keys(PEOPLE).filter(k=>k!==id&&PEOPLE[k].par.length&&PEOPLE[k].par[0]===p.par[0]&&PEOPLE[k].par[1]===p.par[1]);const pr=PROOF.filter(x=>x[0]===id);b=(s('Parents',p.par)+s('Married',p.sp||[])+s('Children',kids(id))+s('Brothers and sisters',p.par.length?sib:[])||'<p>No relatives recorded.</p>')+pr.map(x=>`<div class="ev" style="margin-top:20px"><span class="vd ${x[2]}">${VN[x[2]]}</span><h3 style="margin-top:12px">${esc(x[3])}</h3><p>${esc(x[4])}</p>${cites(x[5])}</div>`).join('')}
- if(tab==='Sources'){const c=[...new Set([...(p.bc||[]),...ev.flatMap(e=>e[6])].map(String))].sort((a,b)=>(isNaN(a)-isNaN(b))||a-b);b=c.length?`<ul class="src" style="list-style:none;padding:0">${c.map(k=>`<li>${srcOne(k)}<div class="mut" style="font-size:12.5px;margin:2px 0 10px">${link(note(k))}</div></li>`).join('')}</ul>`:'<p>No sources recorded.</p>'}
+ if(tab==='Sources'){const c=[...new Set([...(p.bc||[]),...bioCites(p),...ev.flatMap(e=>e[6])].map(String))].sort((a,b)=>(isNaN(a)-isNaN(b))||a-b);b=c.length?`<ul class="src" style="list-style:none;padding:0">${c.map(k=>`<li>${srcOne(k)}<div class="mut" style="font-size:12.5px;margin:2px 0 10px">${link(note(k))}</div></li>`).join('')}</ul>`:'<p>No sources recorded.</p>'}
  if(tab==='Notes'){let v='';try{v=localStorage.getItem('hb-'+id)||''}catch(e){}b=`<label>Your notes on ${esc(p.n)}<textarea id="nt">${esc(v)}</textarea></label><p class="mut" id="ns">Notes stay in this browser on this device.</p>`}
  openP(`<div class="ph"><button class="x" data-x aria-label="Close">×</button><h2>${esc(p.n)}</h2><div>${esc(p.rel)}${p.dates?', '+esc(p.dates):''}</div>${p.lk?'<div style="margin-top:6px"><span class="vd likely" style="display:inline-block">Likely</span></div>':''}${p.aka?`<div class="mut">${esc(p.aka)}</div>`:''}${DEPTH[id]!==undefined&&p.par.length?`<button class="go" style="margin-top:12px" data-f="${id}">Show this line in the tree</button>`:''}<div class="tabs" role="tablist">${T.map(t=>`<button role="tab" aria-selected="${t===tab}" data-tab="${t}" data-id="${id}">${t}</button>`).join('')}</div></div><div class="pb">${b}</div>`);
  const n=$('#nt');if(n)n.oninput=()=>{try{localStorage.setItem('hb-'+id,n.value);$('#ns').textContent='Saved in this browser.'}catch(e){$('#ns').textContent='This browser would not save the note. Copy it elsewhere before closing.'}}}

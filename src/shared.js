@@ -4,17 +4,28 @@ const LN={mh:'Mahon and Goodman',bk:'Baker and Little',el:'Ellison, Cook and Lou
 const VN={ok:'Confirmed',likely:'Likely',no:'Unproven'};
 const link=s=>esc(s).replace(/https?:\/\/[^\s)]+/g,u=>{const t=u.match(/[.,;?]+$/);const c=t?u.slice(0,-t[0].length):u;return `<a href="${c}" target="_blank" rel="noopener">${c}</a>${t?t[0]:''}`});
 const note=k=>NOTES[k]||OTHER[k];
-const prose=t=>esc(t).replace(/\s*\{[^}]+\}/g,'');
-const srcURL=k=>{const m=String(note(k)||'').match(/https?:\/\/[^\s)]+/);return m?m[0].replace(/[.,;?]+$/,''):''};
-const srcName=k=>{let t=String(note(k)||'').replace(/\s*\(https?:\/\/[^)]*\)?/g,'').replace(/https?:\/\/\S+/g,'').trim();
- const q=t.match(/[“"]([^”"]{4,})[”"]/);if(q)t=q[1];
- else{const parts=t.split(/,\s*/);t=parts[0]||t;if(t.length<24&&parts[1])t+=', '+parts[1]}
- t=t.split(' (')[0].replace(/[.,;:\s]+$/,'');return t.length>58?t.slice(0,57)+'…':t};
-const srcOne=k=>{const n=esc(srcName(k)),u=srcURL(k),f=esc(String(note(k)||''));
- return u?`<a class="fn" href="${u}" target="_blank" rel="noopener" title="${f}">${n}</a>`:`<span class="fn nolink" title="${f}">${n}</span>`};
+const prose=t=>esc(t).replace(/\s*\{[^}]+\}/g,'').replace(/&lt;(\/?(?:i|b|em|strong))>/g,'<$1>');
+const srcURL=k=>{const m=String(note(k)||'').match(/https?:\/\/[^\s)"'<>]+/);return m?m[0].replace(/[.,;?]+$/,''):''};
+const cparts=t=>{const o=[];let b='',q=false;
+ for(const c of t){if(c==='“'||c==='”'||c==='"')q=!q;
+  if(c===','&&!q){o.push(b.trim());b=''}else b+=c}
+ if(b.trim())o.push(b.trim());return o};
+const srcName=k=>{let t=String(note(k)||'').replace(/<[^>]*>/g,' ').replace(/\s*\(https?:\/\/[^)]*\)?/g,'').replace(/https?:\/\/\S+/g,'').replace(/\s+/g,' ').trim();
+ const m=t.match(/^[“"]([^”"]{4,})[”"]/);
+ if(m)t=m[1];
+ else{const p=cparts(t);t=p[0]||t;let i=1;while(t.length<34&&p[i]){t+=', '+p[i];i++}}
+ t=t.split(' (')[0].replace(/[.,;:\s]+$/,'');
+ if(t.length>58)t=t.slice(0,57)+'…';
+ if((t.match(/[“”"]/g)||[]).length%2)t=t.replace(/[“”"]/g,'');
+ return t.replace(/\s+([,…])/g,'$1').trim()};
+const srcHost=u=>{const p=u.replace(/^https?:\/\//,'').replace(/^www\./,'').split(/[?#]/)[0].split('/').filter(Boolean);
+ let t=p[0]||u;if(p.length>1){let l=decodeURIComponent(p[p.length-1]);if(l.length>34)l=l.slice(0,33)+'…';t+='/'+l}
+ return t};
+const srcOne=k=>{const u=srcURL(k);return u?`<a class="fn" href="${u}" target="_blank" rel="noopener">${esc(srcHost(u))}</a>`:''};
+const bioCites=p=>{const o=[];String(p.bio||'').replace(/\{([^}]+)\}/g,(_,c)=>c.split(',').forEach(x=>o.push(x.trim())));return o};
 const cites=c=>{if(!(c||[]).length)return '';const seen=new Set(),out=[];
- [...new Set(c.map(String))].forEach(k=>{const n=srcName(k);if(seen.has(n))return;seen.add(n);out.push(srcOne(k))});
- return `<span class="cites">Source${out.length>1?'s':''}: ${out.join(' · ')}</span>`};
+ [...new Set(c.map(String))].forEach(k=>{const u=srcURL(k);if(!u||seen.has(u))return;seen.add(u);out.push(srcOne(k))});
+ return out.length?`<span class="cites">${out.join(' · ')}</span>`:''};
 function wedge(cx,cy,r0,r1,a0,a1){const p=(r,a)=>[cx+r*Math.sin(a),cy-r*Math.cos(a)].map(v=>v.toFixed(1)).join(' ');return `M${p(r0,a0)}L${p(r1,a0)}A${r1} ${r1} 0 ${+(a1-a0>Math.PI)} 1 ${p(r1,a1)}L${p(r0,a1)}A${r0} ${r0} 0 ${+(a1-a0>Math.PI)} 0 ${p(r0,a0)}Z`}
 const RINGS=5,CR=88,R=[88,192,300,408,520,634];
 const MW=8000,merc=(a,b)=>[(b+180)/360*MW,MW/2-(MW/(2*Math.PI))*Math.log(Math.tan(Math.PI/4+a*Math.PI/360))];
