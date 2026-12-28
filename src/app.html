@@ -50,9 +50,17 @@ textarea{width:100%;min-height:180px;border:1px solid var(--ln);border-radius:8p
 .fanfull .pedbox{padding:0;display:flex;align-items:center;justify-content:center}
 .fanfull .pedbox>svg{margin:auto}
 @media (max-width:760px){.fanfull .pedbox{min-height:calc(100dvh - 148px)}}
+/* full tree */
+@media (max-width:760px){#sd{flex-wrap:wrap}}
+#tree:not(.fanfull) .pedlede{display:none}
+.ped .tnm{font:600 14px/1 "Instrument Sans",sans-serif;fill:var(--ink)}.ped .tdt{font:12.5px/1 "Instrument Sans",sans-serif;fill:#566370}
+.pbx.rt .tnm{fill:#fff}.pbx.rt .tdt{fill:#C3CCD4}#tree:not(.fanfull) .ped .gh{font-size:12px;fill:#566370}
+.pedbox.pinned .pbx.on .bx{stroke-width:3}.ped .pln.on{stroke:#1D2B36;stroke-width:3}
+.lineage{display:flex;flex-wrap:wrap;align-items:center;gap:2px 6px;margin:0 18px 10px;font-size:14px;max-height:112px;overflow:auto}.lineage[hidden]{display:none}
+.lineage button{padding:4px 6px;border-radius:6px;font-weight:600;text-align:left}.lineage button:hover{background:#DDE4E8}.lineage .lclr{font-weight:400;color:var(--mut);text-decoration:underline}
 </style></head><body>
 <header class="bar"><div class="brand">Family Tree</div><nav id="nav"></nav><button class="sb" id="sb">Search</button></header>
-<main><div class="v" id="tree"><div class="tools"><div class="seg" id="sd"></div><div class="seg" id="dp" role="group" aria-label="How far back" hidden></div><div class="seg" id="zm" role="group" aria-label="Zoom"><button data-pz="o" aria-label="Zoom out">&minus;</button><button data-pz="f">Fit</button><button data-pz="i" aria-label="Zoom in">+</button></div><div class="key" id="key"></div></div><div class="pedwrap"><p class="pedlede"></p><div class="pedbox"></div></div></div>
+<main><div class="v" id="tree"><div class="tools"><div class="seg" id="sd"></div><div class="seg" id="dp" role="group" aria-label="How far back" hidden></div><div class="seg" id="zm" role="group" aria-label="Zoom"><button data-pz="o" aria-label="Zoom out">&minus;</button><button data-pz="f">Fit</button><button data-pz="i" aria-label="Zoom in">+</button></div><div class="key" id="key"></div></div><div class="pedwrap"><p class="pedlede"></p><div class="lineage" id="lineage" hidden></div><div class="pedbox"></div></div></div>
 <div class="v" id="records"><div class="wrap"><h2>Records</h2><p class="lede">Ninety-three documents, oldest first. Click any one to read it.</p><div class="seg" id="rf" role="group" aria-label="Kind of record" style="flex-wrap:wrap;margin:0 0 4px;width:fit-content;max-width:100%"></div><div id="recs"></div><section class="k"><h2>Read the originals</h2><p class="lede">Every book behind this tree, free to read.</p><div id="orig"></div></section></div></div>
 <div class="v" id="timeline"><div class="wrap"><h2>Timeline</h2><div class="seg" id="tf" role="group" aria-label="Family"></div><div class="tl"></div></div></div>
 <div class="v" id="places"><div class="map"><svg><g id="mg"></g></svg><div id="pins"></div><div class="mb"><button data-z="i" aria-label="Zoom in">+</button><button data-z="o" aria-label="Zoom out">−</button><button data-g="ne">New England</button><button data-g="ma">New York to Washington</button><button data-g="gb">Britain</button><button data-g="pl">Poland</button><button data-g="all">Everything</button><span class="att">Natural Earth, modern borders. Positions are approximate.</span></div></div></div>
@@ -66,35 +74,44 @@ const col=id=>LC[PEOPLE[id].line];const kids=id=>Object.keys(PEOPLE).filter(k=>P
 const DIR=['emmett','bettina',...Object.keys(DEPTH)];
 const chip=(id,x)=>`<button class="chip ${DIR.includes(id)?'dir':''}" data-p="${id}" style="--c:${col(id)[0]};--t:${col(id)[1]}">${esc(PEOPLE[id].n)}<small>${esc(x||PEOPLE[id].dates||PEOPLE[id].rel)}</small></button>`;
 const thumb=r=>r?`<button class="th" data-r="${r}"><img src="${IMG[r]}" alt=""><span>${esc(REC[r].t)}</span></button>`:'';
-const V=[['tree','Tree'],['records','Records'],['timeline','Timeline'],['places','Places'],['story','Story'],['proof','Proof']];
+const V=[['tree','Fan chart'],['full','Full tree'],['records','Records'],['timeline','Timeline'],['places','Places'],['story','Story'],['proof','Proof']];
 $('#nav').innerHTML=V.map(([k,t])=>`<button data-v="${k}">${t}</button>`).join('');
-function show(v){$$('.v').forEach(e=>e.classList.toggle('on',e.id===v));$$('#nav button').forEach(b=>b.setAttribute('aria-current',b.dataset.v===v));closeP();$('main').scrollTop=0;if(v==='places'&&!M.k)go('all')}
-let TROOT='laurence',PZ=1,VIEW='fan',FDEP=innerWidth<760?4:6,RDEP=5;
+/* small branches open whole; big ones open at five generations, All is one click */
+function treeStart(){const s=new Set();(function w(i){if(!PEOPLE[i]||s.has(i))return;s.add(i);(PEOPLE[i].par||[]).forEach(w)})(TROOT);return s.size>80?5:99}
+function show(v){const el=v==='full'?'tree':v;$$('.v').forEach(e=>e.classList.toggle('on',e.id===el));if(el==='tree'){const w=v==='full'?'tree':'fan';if(VIEW!==w){VIEW=w;if(w==='fan'&&TROOT==='emmett')TROOT='laurence';TDEP=treeStart();drawPed()}}$$('#nav button').forEach(b=>b.setAttribute('aria-current',b.dataset.v===v));closeP();$('main').scrollTop=0;if(v==='places'&&!M.k)go('all')}
+let TROOT='laurence',PZ=1,VIEW='fan',FDEP=innerWidth<760?4:6,RDEP=5,TDEP=99;
 const ROOTS=[['laurence','Laurence Stern','Your father’s father. The Sterns of Drobin and the Markusfelds of Siedlce, back to about 1720.'],
  ['joan','Joan Jule Davis','Your father’s mother. Her parents are the one gap left in the tree: she was 23 and from St. Louis when she married in 1951, and everything searched for her so far is listed under Notes.'],
  ['Twalter','Walter Gordon Thompson','Your mother’s father. Thompson and Steenrod, Morgan and Hoyt, and through the Lewises and Livingstons to a signer of the Declaration of Independence.'],
  ['helen','Helen Vanderpool Homans','Your mother’s mother. Homans and Gunnison back to Boston in 1634, with Bennett, Tiffany, Vanderpool and Commodore Truxtun.']];
 const ROOTN=Object.fromEntries(ROOTS.map(r=>[r[0],r]));
-$('#sd').innerHTML=ROOTS.map((r,i)=>`<button data-root="${r[0]}" aria-pressed="${i===0}">${esc(PEOPLE[r[0]].n.split(' ')[0]+' '+PEOPLE[r[0]].n.split(' ').slice(-1))}</button>`).join('');
+ROOTN.emmett=['emmett','','Every line, starting from you.'];
+$('#sd').innerHTML='<button data-root="emmett" id="rall" hidden>Everyone</button>'+ROOTS.map((r,i)=>`<button data-root="${r[0]}" aria-pressed="${i===0}">${esc(PEOPLE[r[0]].n.split(' ')[0]+' '+PEOPLE[r[0]].n.split(' ').slice(-1))}</button>`).join('');
 const pedb=()=>$('.pedbox');
-function setPZ(z){const sv=pedb().querySelector('svg');if(!sv)return;const vb=sv.viewBox.baseVal;PZ=Math.max(.10,Math.min(VIEW==='fan'?4:2.5,z));sv.setAttribute('width',Math.round(vb.width*PZ));sv.setAttribute('height',Math.round(vb.height*PZ));pinH()}
+function setPZ(z){const sv=pedb().querySelector('svg');if(!sv)return;const vb=sv.viewBox.baseVal;PZ=Math.max(VIEW==='tree'?.03:.10,Math.min(VIEW==='fan'?4:2.5,z));sv.setAttribute('width',Math.round(vb.width*PZ));sv.setAttribute('height',Math.round(vb.height*PZ));pinH()}
 function narrow(){return innerWidth<760}
 function fitPed(){const b=pedb(),sv=b.querySelector('svg');if(!sv)return;const v=sv.viewBox.baseVal;
  if(VIEW==='fan'){const f=Math.min((b.clientWidth-10)/v.width,(b.clientHeight-10)/v.height);
   setPZ(narrow()?Math.max(f,.78):f);toRoot();return}
- const f=Math.min((b.clientWidth-38)/v.width,(b.clientHeight-24)/v.height);setPZ(narrow()?Math.max(f,.86):f);toRoot()}
+ const f=Math.min((b.clientWidth-38)/v.width,(b.clientHeight-24)/v.height);setPZ(VIEW==='tree'?Math.min(1,f):narrow()?Math.max(f,.86):f);toRoot()}
+function readable(){setPZ(narrow()?.9:1);toRoot()}
 function fitWide(){const b=pedb(),sv=b.querySelector('svg');if(!sv)return;const f=(b.clientWidth-38)/sv.viewBox.baseVal.width;setPZ(Math.min(1.8,narrow()?Math.max(f,.86):f));toRoot()}
 function toRoot(){const b=pedb();if(VIEW==='fan'){b.scrollLeft=(b.scrollWidth-b.clientWidth)/2;b.scrollTop=b.scrollHeight;pinH();return}if(VIEW==='rows'){const c=b.querySelector('.pbx.rt rect');b.scrollLeft=c?Math.max(0,parseFloat(c.getAttribute('x'))*PZ-b.clientWidth/2):(b.scrollWidth-b.clientWidth)/2;b.scrollTop=b.scrollHeight;pinH();return}const g=b.querySelector('.pbx.rt rect');if(!g)return;const y=parseFloat(g.getAttribute('y'))*PZ;b.scrollTop=Math.max(0,y-b.clientHeight/2);b.scrollLeft=0;pinH()}
 function pinH(){const b=pedb(),h=b.querySelector('.ghs');if(h&&PZ)h.setAttribute('transform','translate(0,'+(b.scrollTop/PZ)+')')}
-function drawPed(){document.getElementById('tree').classList.toggle('fanfull',VIEW==='fan');const b=pedb(),h=ROOTN[TROOT],lim=h[3];LKEEP=new Set();(function w(i,seen,d){if(seen.has(i)||(lim!==undefined&&d>lim))return;seen.add(i);LKEEP.add(PEOPLE[i].line);(PEOPLE[i].par||[]).forEach(q=>w(q,seen,d+1))})(TROOT,new Set(),0);const cap=lim===undefined?Infinity:lim;b.innerHTML=VIEW==='fan'?fanSVG(TROOT,Math.min(FDEP,cap)):VIEW==='rows'?rowsSVG(TROOT,Math.min(RDEP,cap)):treeSVG(TROOT,lim);$('.pedlede').textContent=h[2];drawDepth();(VIEW==='tree'?fitWide:fitPed)();$$('#sd button').forEach(x=>x.setAttribute('aria-pressed',x.dataset.root===TROOT));$('#key').innerHTML=Object.keys(LN).filter(l=>LKEEP.has(l)).map(l=>`<span><i style="background:${LC[l][0]}"></i>${LN[l]}</span>`).join('')+'<span>White: confirmed. Tinted and dashed: likely</span>'}
+function drawPed(){document.getElementById('tree').classList.toggle('fanfull',VIEW==='fan');const b=pedb(),h=ROOTN[TROOT],lim=h[3];LKEEP=new Set();(function w(i,seen,d){if(seen.has(i)||(lim!==undefined&&d>lim))return;seen.add(i);LKEEP.add(PEOPLE[i].line);(PEOPLE[i].par||[]).forEach(q=>w(q,seen,d+1))})(TROOT,new Set(),0);const cap=lim===undefined?Infinity:lim;b.innerHTML=VIEW==='fan'?fanSVG(TROOT,Math.min(FDEP,cap)):VIEW==='rows'?rowsSVG(TROOT,Math.min(RDEP,cap)):treeSVG(TROOT,TDEP<99?TDEP:undefined);$('#rall').hidden=VIEW!=='tree';setLine(null);$('.pedlede').textContent=h[2];drawDepth();(VIEW==='tree'?readable:fitPed)();$$('#sd button').forEach(x=>x.setAttribute('aria-pressed',x.dataset.root===TROOT));$('#key').innerHTML=Object.keys(LN).filter(l=>LKEEP.has(l)).map(l=>`<span><i style="background:${LC[l][0]}"></i>${LN[l]}</span>`).join('')+'<span>White: confirmed. Tinted and dashed: likely</span>'}
 let LKEEP=new Set();
 const fan=id=>{const f=$('.fanbox');f.innerHTML=fanSVG(id);f.scrollLeft=(f.scrollWidth-f.clientWidth)/2};
-const DOPT={fan:[4,5,6,7,8,9,10],rows:[3,4,5,6]};
-function drawDepth(){const d=$('#dp');if(VIEW==='tree'){d.hidden=true;d.innerHTML='';return}const cur=VIEW==='fan'?FDEP:RDEP;d.hidden=false;d.innerHTML='<span class="dplab">Back</span>'+DOPT[VIEW].map(n=>`<button data-dp="${n}" aria-pressed="${n===cur}">${n}</button>`).join('')}
+const DOPT={tree:[3,5,7,9,99],fan:[4,5,6,7,8,9,10],rows:[3,4,5,6]};
+function drawDepth(){const d=$('#dp');const cur=VIEW==='fan'?FDEP:VIEW==='tree'?TDEP:RDEP;d.hidden=false;d.innerHTML='<span class="dplab">Back</span>'+DOPT[VIEW].map(n=>`<button data-dp="${n}" aria-pressed="${n===cur}">${n===99?'All':n}</button>`).join('')}
+/* the line from the start of the tree to one person, spelled out and lit */
+function setLine(path){const e=$('#lineage'),b=pedb();b.classList.toggle('pinned',!!path);b.querySelectorAll('.pbx.on,.pln.on').forEach(x=>x.classList.remove('on'));if(!path||VIEW!=='tree'){e.hidden=true;e.innerHTML='';return}
+ const ids=path.split(' ');b.querySelectorAll('.pbx').forEach(x=>{if((path+' ').startsWith(x.dataset.path+' '))x.classList.add('on')});b.querySelectorAll('.pln[data-line]').forEach(x=>{if((path+' ').startsWith(x.dataset.line+' '))x.classList.add('on')});
+ e.hidden=false;e.innerHTML='<span class="mut">This line:</span> '+ids.map(i=>`<button data-p="${i}">${esc(PEOPLE[i].n)}</button>`).join('<span class="mut">›</span>')+'<button class="lclr" data-lclr aria-label="Clear this line">Clear</button>'}
+document.addEventListener('click',e=>{if(e.target.closest('[data-lclr]')){setLine(null);return}const g=e.target.closest('.pedbox .pbx');if(g&&VIEW==='tree')setLine(g.dataset.path)});
 
-$('#dp').onclick=e=>{const b=e.target.closest('[data-dp]');if(!b)return;const n=+b.dataset.dp;if(VIEW==='fan')FDEP=n;else RDEP=n;drawPed()};
+$('#dp').onclick=e=>{const b=e.target.closest('[data-dp]');if(!b)return;const n=+b.dataset.dp;if(VIEW==='fan')FDEP=n;else if(VIEW==='tree')TDEP=n;else RDEP=n;drawPed()};
 function mode(t){drawPed()}
-$('#sd').onclick=e=>{const b=e.target.closest('[data-root]');if(!b)return;TROOT=b.dataset.root;drawPed()};
+$('#sd').onclick=e=>{const b=e.target.closest('[data-root]');if(!b)return;TROOT=b.dataset.root;TDEP=treeStart();drawPed()};
 $('#zm').onclick=e=>{const b=e.target.closest('[data-pz]');if(!b)return;b.dataset.pz==='f'?fitPed():setPZ(PZ*(b.dataset.pz==='i'?1.35:.74))};
 {const b=pedb();let dn=false,sx,sy,cl,ct;
  b.addEventListener('pointerdown',e=>{if(e.target.closest('.pbx'))return;dn=true;sx=e.clientX;sy=e.clientY;cl=b.scrollLeft;ct=b.scrollTop;b.classList.add('drag');b.setPointerCapture(e.pointerId)});
@@ -196,8 +213,8 @@ $('#q').oninput=find;$('#sb').onclick=()=>{$('#dlg').showModal();$('#q').value='
 document.addEventListener('click',e=>{const t=e.target.closest('[data-n],[data-p],[data-r],[data-pl],[data-v],[data-x],[data-tab],[data-lx],[data-h],[data-lz],[data-ln],[data-z],[data-g],[data-f]');if(!t||!t.dataset.n)$('#pop').classList.remove('on');if(!t)return;const d=t.dataset;
  if(d.n){e.preventDefault();const p=$('#pop');p.innerHTML=`<b>${d.n}</b> ${link(note(d.n))}`;p.classList.add('on');const r=t.getBoundingClientRect();p.style.left=Math.max(10,Math.min(innerWidth-p.offsetWidth-10,r.left-40))+'px';p.style.top=(r.bottom+p.offsetHeight+16>innerHeight?Math.max(8,r.top-p.offsetHeight-8):r.bottom+8)+'px';return}
  if($('#dlg').open)$('#dlg').close();
- if(d.v)show(d.v);else if('x'in d)closeP();else if('lx'in d)$('#lb').classList.remove('on');else if(d.tab)person(d.id,d.tab);else if(d.p){$('#lb').classList.remove('on');person(d.p)}else if(d.r)rec(d.r);else if(d.h)hot(+d.h);else if(d.lz)d.lz==='f'?fit(1):zoomL(d.lz==='i'?1.4:.7);else if(d.ln){const K=Object.keys(REC);rec(K[(K.indexOf(L.id)+ +d.ln+K.length)%K.length])}else if(d.z)zoomM(d.z==='i'?1.6:.62);else if(d.g)go(d.g);else if(d.f){const t=ROOTS.map(r=>r[0]).find(rt=>{let ok=false;(function w(i,seen){if(seen.has(i)||ok)return;seen.add(i);if(i===d.f){ok=true;return}(PEOPLE[i].par||[]).forEach(q=>w(q,seen))})(rt,new Set());return ok});if(t){TROOT=t;show('tree');drawPed();setTimeout(()=>{const g=pedb().querySelector(`.pbx[data-p="${d.f}"] rect`);if(g){const b=pedb();b.scrollTop=Math.max(0,parseFloat(g.getAttribute('y'))*PZ-b.clientHeight/2);b.scrollLeft=Math.max(0,parseFloat(g.getAttribute('x'))*PZ-b.clientWidth/2);pinH()}},60)}}
+ if(d.v)show(d.v);else if('x'in d)closeP();else if('lx'in d)$('#lb').classList.remove('on');else if(d.tab)person(d.id,d.tab);else if(d.p){$('#lb').classList.remove('on');person(d.p)}else if(d.r)rec(d.r);else if(d.h)hot(+d.h);else if(d.lz)d.lz==='f'?fit(1):zoomL(d.lz==='i'?1.4:.7);else if(d.ln){const K=Object.keys(REC);rec(K[(K.indexOf(L.id)+ +d.ln+K.length)%K.length])}else if(d.z)zoomM(d.z==='i'?1.6:.62);else if(d.g)go(d.g);else if(d.f){const t=ROOTS.map(r=>r[0]).find(rt=>{let ok=false;(function w(i,seen){if(seen.has(i)||ok)return;seen.add(i);if(i===d.f){ok=true;return}(PEOPLE[i].par||[]).forEach(q=>w(q,seen))})(rt,new Set());return ok});if(t){TROOT=t;TDEP=99;VIEW='tree';show('full');drawPed();setTimeout(()=>{const g=pedb().querySelector(`.pbx[data-p="${d.f}"] rect`);if(g){const b=pedb();b.scrollTop=Math.max(0,parseFloat(g.getAttribute('y'))*PZ-b.clientHeight/2);b.scrollLeft=Math.max(0,parseFloat(g.getAttribute('x'))*PZ-b.clientWidth/2);setLine(g.parentNode.dataset.path);pinH()}},60)}}
  else if(d.pl){const ks=d.pl.split(',');if(!$('#places').classList.contains('on')){show('places')}place(ks)}});
 document.addEventListener('keydown',e=>{if(e.key==='Escape'){if($('#pop').classList.contains('on'))$('#pop').classList.remove('on');else if($('#lb').classList.contains('on'))$('#lb').classList.remove('on');else closeP()}if((e.metaKey||e.ctrlKey)&&e.key==='k'){e.preventDefault();$('#sb').click()}if((e.key==='Enter'||e.key===' ')&&e.target.matches('g.w,g.pbx')){e.preventDefault();const g=e.target.dataset;g.f?fan(g.f):person(g.p)}if($('#lb').classList.contains('on')&&/Arrow(Left|Right)/.test(e.key))$(`[data-ln="${e.key==='ArrowLeft'?-1:1}"]`).click()});
-show('tree');drawPed();addEventListener('resize',()=>{if(!$('.pedwrap').hidden&&PZ<=1)fitPed()});
+show('tree');drawPed();addEventListener('resize',()=>{if(VIEW==='fan'&&!$('.pedwrap').hidden&&PZ<=1)fitPed()});
 </script></body></html>
