@@ -9,4 +9,4 @@ link to child: proved
 x-bc: ["497"]
 ---
 
-A yeoman of Kings Langley in Hertfordshire, born about 1584 and buried there on 11 July 1633. He made his will on 30 June 1633, eleven days before he was buried, and it was proved on 18 July: he asked “to be Inter[r]ed in the Church yerd of Langley”, left twenty pounds to his eldest son John at twenty-four and ten pounds apiece to nine more children, and made his “Dere and Loving wiffe Judith Goulde” his sole executrix. His parentage is now established, and so is a connection worth having: he was a brother of Zaccheus Gould, the immigrant who settled Topsfield in Massachusetts. {609}
+John Gould was a yeoman of Kings Langley in Hertfordshire, born about 1584, the son of Richard Gould of Bovingdon. He was a brother of Zaccheus Gould, the immigrant who settled Topsfield in Massachusetts. In his will of 30 June 1633 he asked “to be Inter[r]ed in the Church yerd of Langley”, left twenty pounds to his eldest son John at twenty-four and ten pounds apiece to nine more children, and made his “Dere and Loving wiffe Judith Goulde” his sole executrix. He was buried at Kings Langley eleven days later, on 11 July. {609}

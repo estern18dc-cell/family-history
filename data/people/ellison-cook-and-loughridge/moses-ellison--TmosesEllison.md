@@ -9,4 +9,4 @@ link to child: likely
 x-bc: ["574"]
 ---
 
-Born 31 January 1808, died 2 April 1889 in Coles County, Illinois, buried at Pleasant Grove Cemetery, North Okaw Township. {574}
+Moses Ellison was born on 31 January 1808, the son of Robert Ellison and Rebekah Lockhart, and married Mary A. Loughridge. He died on 2 April 1889 in Coles County, Illinois, and is buried at Pleasant Grove Cemetery in North Okaw Township. {574}

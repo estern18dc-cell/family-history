@@ -8,4 +8,4 @@ branch: gq
 link to child: likely
 ---
 
-Of Cumberland and then Bucks County in Pennsylvania. Cope has him as the man who was born in Cumberland and emigrated; the Wilmington Friends’ own history of 1938 puts the crossing a generation earlier and has him born in 1704, which would make him a child on the voyage. Both agree he married Rebecca Janney{739,749}.
+Joseph Poole was the son of William Poole and Jeannott Twentyman of Cumberland, and was born in 1704. He came to Pennsylvania, possibly as a child, and lived in Bucks County. He married Rebecca Janney. {739,749}

@@ -7,4 +7,4 @@ branch: k
 link to child: likely
 ---
 
-First wife of Miles Morgan and mother of David. The Springfield record calls her only Prudence; the surname Gilbert, and the story that he sent to Beverly for her, come from the family genealogy. {1005}
+Prudence Gilbert was the first wife of Miles Morgan of Springfield and the mother of David. Her surname, and the story that Miles sent to Beverly for her, come from family tradition. {1005}

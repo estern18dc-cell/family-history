@@ -9,4 +9,4 @@ link to child: proved
 x-bc: ["262"]
 ---
 
-Of Baltimore. Known only as Sarah’s father.
+Thomas Sheppard lived in Baltimore. He married Nancy Weary and was the father of Sarah Ann Sheppard.

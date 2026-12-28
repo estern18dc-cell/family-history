@@ -9,4 +9,4 @@ link to child: proved
 x-bc: ["294","295"]
 ---
 
-Gene’s brother, who lived just over a year.
+Sheppard Homans was born in 1905, the son of Shep Homans and brother of Gene. He lived just over a year.

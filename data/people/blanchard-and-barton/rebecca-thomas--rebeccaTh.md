@@ -6,4 +6,4 @@ branch: a
 link to child: likely
 ---
 
-Wife of George Thomas of Boston. She appears only as the mother in her children’s birth entries; no maiden surname is given. {598}
+Rebecca Thomas was the wife of George Thomas of Boston and the mother of his children. {598}

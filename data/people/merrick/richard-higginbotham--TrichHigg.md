@@ -7,4 +7,4 @@ branch: k
 x-bc: ["502"]
 ---
 
-Of Stamford, father of the Hannah Higginbotham who married John Gold. His wife Elizabeth had been married twice before.
+Richard Higginbotham lived at Stamford and was the father of the Hannah Higginbotham who married John Gold. His wife, Elizabeth Munson, had been married twice before.

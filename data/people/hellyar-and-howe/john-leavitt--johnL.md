@@ -9,4 +9,4 @@ link to child: proved
 x-bc: ["279","116"]
 ---
 
-A tailor, and a deacon of the Hingham church. The town twice sent him to the General Court.
+John Leavitt was born about 1608 and died in 1691. He was a tailor and a deacon of the Hingham church, and the town twice sent him to the General Court.

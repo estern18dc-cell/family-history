@@ -6,4 +6,4 @@ branch: l
 link to child: proved
 ---
 
-Of Newtown in Queens County, on the Hellgate side, where he held about fifty acres on the river under a brief of 1653 or 1654 and sold the plantation in 1657. He is the “——— Janse” of the Albany genealogies, whose forename those books left blank; the Newtown historian had printed it all along. {620} {621}
+Lieven Jansen lived at Newtown in Queens County, on the Hellgate side, where he held about fifty acres on the river under a grant of 1653 or 1654. He sold the plantation in 1657. He was probably the father of Anna Lievens. {620} {621}

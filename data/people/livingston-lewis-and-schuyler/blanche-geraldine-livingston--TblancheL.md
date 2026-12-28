@@ -9,4 +9,4 @@ link to child: proved
 x-bc: ["107","163"]
 ---
 
-Married Lydig Hoyt in 1842. Geraldine was named for her.
+Blanche Geraldine Livingston was born in 1822 and married Lydig Monson Hoyt in 1842. Geraldine was named for her. She died in 1897.

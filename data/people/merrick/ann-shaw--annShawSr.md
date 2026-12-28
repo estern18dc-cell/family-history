@@ -7,4 +7,4 @@ branch: k
 link to child: proved
 ---
 
-Wife of Joshua Shaw of Brimfield, named as the mother of six children entered in the town births between 1726 and 1745. Her maiden name is not given. {1010}
+Ann Shaw was the wife of Joshua Shaw of Brimfield and the mother of six children entered in the town births between 1726 and 1745. Her maiden name is unknown. {1010}

@@ -8,4 +8,4 @@ branch: k
 link to child: proved
 ---
 
-Daughter of John and Mary Clark, married to David Morgan at Springfield on 16 January 1672 and dead on 22 April 1755, eighty-three years after her wedding. {1005}
+Mary Clark was the daughter of John and Mary Clark. She married David Morgan at Springfield on 16 January 1672 and died on 22 April 1755, eighty-three years after her wedding. {1005}

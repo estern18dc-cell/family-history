@@ -7,4 +7,4 @@ branch: gq
 link to child: proved
 ---
 
-Addressed by name in the Mendenhalls’ letter of 1716 — “Beloved Friends, Owen Roberts and Mary his wife” — and given no maiden name there or anywhere else found{759}.
+Mary Roberts was the wife of Owen Roberts and the mother of Lydia. The Mendenhalls’ letter of 1716 about their son’s courtship of Lydia greets the couple as “Beloved Friends, Owen Roberts and Mary his wife”. {759}

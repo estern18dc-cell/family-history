@@ -10,4 +10,4 @@ link to child: likely
 x-bc: ["1"]
 ---
 
-Recorded as Hana, daughter of Hersz. One of her sons was also called Hersz.
+Hana was the daughter of Hersz and the wife of Mosze, son of Icyk. One of her sons was also called Hersz.

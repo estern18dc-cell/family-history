@@ -8,4 +8,4 @@ branch: a
 link to child: likely
 ---
 
-Daughter of Richard Leversedge and wife of John Lowle of Portbury. {1030,1031}
+Apolyn Leversedge was the daughter of Richard Leversedge and the wife of John Lowle of Portbury. She was living in 1547. {1030,1031}

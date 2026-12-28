@@ -9,4 +9,4 @@ link to child: proved
 x-bc: ["93","94"]
 ---
 
-A Revolutionary officer from Trenton who lived to 94. The local genealogy makes him colonel of a Hunterdon regiment. A pension file may show he was a captain.
+Col. David Chambers was a Revolutionary officer from Trenton, said to have been colonel of a Hunterdon regiment, though he may have been a captain. He married Ruth Clark and lived to 94.

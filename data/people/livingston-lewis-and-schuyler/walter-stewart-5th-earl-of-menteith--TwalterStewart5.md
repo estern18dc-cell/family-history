@@ -6,4 +6,4 @@ branch: l
 link to child: likely
 ---
 
-Earl of Menteith in right of his wife, and the head of the house from which this branch descends. {583}
+Walter Stewart was Earl of Menteith in right of his wife, and was living in the 1260s. {583}

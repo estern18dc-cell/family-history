@@ -9,4 +9,4 @@ link to child: proved
 x-bc: ["394","395"]
 ---
 
-Married Samuel Stickney on 18 February 1653/4 and bore him four children at Rowley before dying in her father’s lifetime. Samuel’s freehold on Holmes Street is described in the records as lying near his father-in-law Richard Swan’s.
+Julian Swan was the daughter of Richard and Ann Swan of Rowley. She married Samuel Stickney on 18 February 1653/4 and bore him four children at Rowley before dying in her father’s lifetime. The couple’s home on Holmes Street was near her father’s.

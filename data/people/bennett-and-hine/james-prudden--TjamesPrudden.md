@@ -9,4 +9,4 @@ link to child: likely
 x-bc: ["501"]
 ---
 
-One of the first settlers at Milford in 1639, and before that, if the identification holds, of Kings Walden in Hertfordshire, where a James Prudden married Sibil Mitchell on 7 April 1608 and had a daughter Anna baptised in February 1617/8. The genealogist who found those entries was careful about what they proved: the parentage “is not disclosed by these records; nor is he mentioned in any Prudden wills which have been searched,” and the identity of the Kings Walden man with the Milford planter rests on the name being uncommon and on both having a daughter Anna.
+James Prudden was one of the first settlers at Milford in 1639. He was probably the James Prudden of Kings Walden in Hertfordshire who married Sibil Mitchell on 7 April 1608 and had a daughter Anna baptised in February 1617/8. He died in 1648.

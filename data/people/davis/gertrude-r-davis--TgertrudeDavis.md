@@ -7,4 +7,4 @@ branch: dv
 link to child: likely
 ---
 
-Born about 1886. One of the two unnamed Berger births in the Franklin County register, 6 November 1885 or 1 January 1887, is probably hers; the register straddles her year and does not name either child. {532,548}
+Gertrude R. Davis was the daughter of Levi J. Davis and Mattie Jane Mahon. She was born about 1886, probably at Berger, Missouri, on either 6 November 1885 or 1 January 1887. {532,548}

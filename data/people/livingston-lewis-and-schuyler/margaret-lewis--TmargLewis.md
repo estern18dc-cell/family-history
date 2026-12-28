@@ -9,4 +9,4 @@ link to child: proved
 x-bc: ["107"]
 ---
 
-Only child of Governor Lewis. She joined the Lewis and Livingston lines by marrying a distant Livingston cousin.
+Margaret Lewis was born in 1780, the only child of Governor Morgan Lewis and Gertrude Livingston. She married Maturin Livingston, a distant Livingston cousin, and died in 1860.

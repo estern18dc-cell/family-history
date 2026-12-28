@@ -8,4 +8,4 @@ branch: mc
 x-bc: ["429"]
 ---
 
-Of Georgia, and sixty-nine when his son Tolleson Jefferson was born in 1874. Born about 1805, he fits as a brother of our Tolleson Kirby of about 1813, which would put them both among Richard Kirby’s sons — but the relationship is inferred from dates and from the shared Tolleson name, not from a record.
+Stephen Kirby was born about 1805 and lived in Georgia. He married Mary Ann Mann, and was sixty-nine when their son Tolleson Jefferson was born in 1874. He was probably a brother of Tolleson Kirby, and so a son of Richard Kirby.

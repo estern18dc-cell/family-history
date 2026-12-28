@@ -10,4 +10,4 @@ link to child: likely
 x-bc: ["1"]
 ---
 
-Lost his father at about six. He made his life in Britain and became a citizen there. His grandson’s copy of the certificate helped connect this branch.
+Nathan Leib Guter was born in 1887, the son of Naftali Mendel Guter and Esther Rifka Wachenberg, and lost his father at about six. He made his life in Britain and became a citizen there. He died in 1957.

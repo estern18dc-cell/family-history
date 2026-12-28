@@ -8,4 +8,4 @@ branch: h
 x-bc: []
 ---
 
-Daughter of Helen and Walter. The report was made as a gift for her.
+Bettina is the daughter of Helen Vanderpool Homans and Walter Gordon Thompson. She married Christopher Stern.

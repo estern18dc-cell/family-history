@@ -7,4 +7,4 @@ branch: m
 link to child: likely
 ---
 
-Of Durham. Her daughter carried her name{720}.
+Thankful Merriman lived at Durham and was the wife of Daniel Dimock. Their daughter Thankful was named after her. {720}

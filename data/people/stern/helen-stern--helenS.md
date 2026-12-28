@@ -8,4 +8,4 @@ branch: st
 x-bc: ["16","20","21"]
 ---
 
-Born about 12 weeks after her father sailed, so she probably first met him at five. She was taken to the hospital when the ship landed in 1906. Her father’s citizenship in 1920 also made her a citizen.
+Helen Stern was born in 1901, the daughter of Joseph and Yetta Stern, about 12 weeks after her father sailed for America. She probably first met him when she was five. She was taken to the hospital when the family’s ship landed in 1906. She became a citizen through her father in 1920.

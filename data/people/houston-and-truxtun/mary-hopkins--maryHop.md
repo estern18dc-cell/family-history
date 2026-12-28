@@ -9,4 +9,4 @@ link to child: likely
 x-bc: ["139","450"]
 ---
 
-Named in this tree as Sarah Hopkins’s mother, but on no authority that has been traced. The county history gives Sarah only as “Sarah, daughter of John Hopkins,” and names no wife for him. She is kept as a placeholder, and her surname here is her husband’s, not her own. The authority for her name is a county history: Samuel Houston “married Sarah, daughter of John and Mary Hopkins, in the year 1787.” Her surname is unknown. {1042}
+Mary Hopkins was the wife of John Hopkins. Their daughter Sarah married Samuel Houston in 1787. Mary’s maiden name is not known. {1042}

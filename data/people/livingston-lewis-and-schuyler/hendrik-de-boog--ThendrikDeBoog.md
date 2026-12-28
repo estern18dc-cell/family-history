@@ -8,4 +8,4 @@ link to child: likely
 x-bc: ["517"]
 ---
 
-Named in the Record as the father of Catalina de Boog, who married Wilhelmus Beekman. His wife is given only by her surname, Slagboom.
+Hendrik De Boog married a daughter of the Slagboom family. Their daughter Catalina married Wilhelmus Beekman.

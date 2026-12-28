@@ -7,4 +7,4 @@ branch: k
 x-bc: ["486","489"]
 ---
 
-Named with her husband in each of their children’s Salem birth entries, and identifiable by her unusual forename, which her granddaughter’s family carried on — Nicholas and Hannah Groves called a son Freeborn. Widowed in 1663, she married a Black at Beverly the following July. Her father was Peter Woolfe of Beverly, whose will of 1675 leaves a heifer to “my two Granchildren Mary & Sarah Solace” — Sallows — and names the same man as “my son Black.”
+Freeborn Woolfe was the daughter of Peter Woolfe of Beverly and the wife of Robert Sallows. She was widowed in 1663 and married a Black at Beverly the following July. Her father’s will of 1675 left a heifer to “my two Granchildren Mary & Sarah Solace”, meaning Sallows. Her unusual forename was carried on in the family when Nicholas and Hannah Groves called a son Freeborn.

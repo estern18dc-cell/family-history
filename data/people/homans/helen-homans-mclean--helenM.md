@@ -9,4 +9,4 @@ link to child: proved
 x-bc: ["97"]
 ---
 
-Shep’s sister. She won the United States women’s singles tennis title in 1906.
+Helen Homans McLean was born in 1877, the daughter of Sheppard Homans Sr. and sister of Shep. She won the United States women’s singles tennis title in 1906.

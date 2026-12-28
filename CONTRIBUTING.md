@@ -23,7 +23,7 @@ branch: k
 link to child: proved
 ---
 
-Of Brimfield, born in February 1679 and married to Deborah Colton in 1703. {1013}
+He was born at Brimfield in February 1679 and married Deborah Colton in 1703. {1013}
 ```
 
 | Line | Meaning |
@@ -53,8 +53,8 @@ Then cite it in a biography as `{1047}`.
 ## Rules the family has kept so far
 
 1. Nothing goes in without a source you have read yourself. A tree on another website is a lead, not a source.
-2. If two sources disagree, say so in the biography and leave both visible.
-3. If a link is a good guess, mark it `likely` and say why it is a guess.
+2. Write biographies as plain life stories: who they were, where they lived, whom they married, what they did. How something was found, and which source is right, belongs in `research/` or on the Proof tab. Use “probably” or “about” where something is not certain.
+3. If a link is a good guess, mark it `likely` and say why on the Proof tab or in `research/`.
 4. Living people: names and relationships only. No birth dates, addresses or anything else.
 
 ## Did my change work?

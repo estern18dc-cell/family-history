@@ -9,4 +9,4 @@ link to child: proved
 x-bc: ["364"]
 ---
 
-The Judge’s second son, killed leading his command at the battle of Allegheny Mountain on 13 December 1861. Our Lewis Steenrod Thompson, born four years later, carried his name.{364}
+Lewis Steenrod Thompson was the second son of Judge George Western Thompson and Elizabeth Steenrod. He was killed leading his command at the battle of Allegheny Mountain on 13 December 1861. A nephew born four years later was given his name. {364}

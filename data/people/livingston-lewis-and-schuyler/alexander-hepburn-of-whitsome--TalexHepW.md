@@ -6,4 +6,4 @@ branch: l
 x-bc: ["466"]
 ---
 
-Who sued his daughter’s father-in-law in 1501 over the land settlement promised at her wedding, and in doing so left the record that proves the marriage.
+Alexander Hepburn of Whitsome was the father of Agnes Hepburn. In 1501 he sued her father-in-law, Lord Livingston, over the land settlement promised at her wedding.

@@ -9,4 +9,4 @@ link to child: likely
 x-bc: ["87","88"]
 ---
 
-Born in New Amsterdam. She married Melgert in 1668, had eight children, and died before she was fifty.
+Ariaantje Verplanck was born in New Amsterdam. She married Melgert Wynantse Vanderpoel in 1668, had eight children, and died before she was fifty.

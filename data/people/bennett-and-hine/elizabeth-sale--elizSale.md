@@ -7,4 +7,4 @@ branch: b
 link to child: proved
 ---
 
-Baptised at Chesham on 8 June 1590, married there to William Preston in 1613, and buried there on 22 February 1634, before the family emigrated. {998}
+Elizabeth Sale was baptised at Chesham on 8 June 1590 and married William Preston there in 1613. She was buried at Chesham on 22 February 1634, before the family emigrated. {998}

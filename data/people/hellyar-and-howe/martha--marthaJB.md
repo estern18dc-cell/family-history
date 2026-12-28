@@ -9,4 +9,4 @@ link to child: proved
 x-bc: ["118"]
 ---
 
-Wife of John Bent. Her surname is blank in all three places it might have been recorded: the 1638 passenger list of the Confidence, which enters “John Bent of Penton in the County of South’ Husbandman. Martha his wife,” the family genealogy of 1900, and the Framingham history.
+Martha was the wife of John Bent. She sailed with him and their children on the Confidence in 1638, when the passenger list entered them as “John Bent of Penton in the County of South’ Husbandman. Martha his wife.” She died in 1679.

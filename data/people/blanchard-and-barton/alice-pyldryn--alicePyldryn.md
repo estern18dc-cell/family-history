@@ -7,4 +7,4 @@ branch: a
 link to child: proved
 ---
 
-Wife of John Pyldryn of Durley. Chester could not find who she was. {1032}
+Alice Pyldryn was the wife of John Pyldryn of Durley. She was living in 1574. {1032}

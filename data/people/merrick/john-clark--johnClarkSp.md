@@ -7,4 +7,4 @@ branch: k
 link to child: likely
 ---
 
-Named in the Springfield record only as the father of Mary. Not traced further. {1005}
+John Clark of Springfield was the father of Mary Clark, who married David Morgan. {1005}

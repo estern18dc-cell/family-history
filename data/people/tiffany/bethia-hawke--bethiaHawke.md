@@ -8,4 +8,4 @@ branch: f
 link to child: likely
 ---
 
-She married Benjamin Stetson at Hingham on 15 August 1665, and the printed sources disagree about who she was. The Scituate record calls the bride “Bethia Lincoln”; the Hingham history, twice, makes her Bethia Hawke, born 21 January 1643/4, daughter of Matthew Hawke. The date is the same in both. Hawke is preferred here because it places her in a named family with a birth date, and no Bethia Lincoln of that age has turned up — but it is a choice between two printed readings, and her father’s will of 1684 would decide it. {1017,1016}
+Bethia Hawke was probably the daughter of Matthew Hawke of Hingham, born on 21 January 1643/4. She married Benjamin Stetson at Hingham on 15 August 1665. The Scituate entry for the marriage calls the bride “Bethia Lincoln”, so her family name is not certain. {1017,1016}

@@ -9,4 +9,4 @@ link to child: proved
 x-bc: ["419"]
 ---
 
-Of Philadelphia; she married Goold Hoyt II on 19 January 1809. The name Lydig, which runs down the family afterwards, is her mother’s maiden surname — the couple gave it to their son Lydig Monson Hoyt, which is the internal evidence that her parents are right.
+Sabina Sheaff of Philadelphia was born in 1780, the daughter of Henry Sheaff and Sabina Lydig. She married Goold Hoyt II on 19 January 1809, and they gave her mother’s maiden name to their son Lydig Monson Hoyt. She died in 1860.

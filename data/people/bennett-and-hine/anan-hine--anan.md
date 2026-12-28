@@ -8,4 +8,4 @@ branch: b
 x-bc: ["104"]
 ---
 
-Mill owner, merchant and maker of fire-brick at New Milford, and one of the first directors of the Housatonic Railroad.
+Anan Hine (1789–1860) was a mill owner, merchant and maker of fire-brick at New Milford, and one of the first directors of the Housatonic Railroad. He married Almira Marsh.

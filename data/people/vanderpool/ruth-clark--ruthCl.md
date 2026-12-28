@@ -9,4 +9,4 @@ link to child: proved
 x-bc: ["93"]
 ---
 
-Married David Chambers and had twelve or more children. Several died young.
+Ruth Clark, the daughter of Daniel Clark, married David Chambers and had twelve or more children. Several died young.

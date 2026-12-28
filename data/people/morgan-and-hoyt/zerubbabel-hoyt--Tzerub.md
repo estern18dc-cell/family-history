@@ -9,4 +9,4 @@ link to child: proved
 x-bc: ["132"]
 ---
 
-Deacon and town drummer of Norwalk. In 1680 he was paid to beat the drum for meetings and to call out stray horses.
+Zerubbabel Hoyt was born about 1652, the son of Walter Hoyt. He was a deacon and the town drummer of Norwalk. In 1680 he was paid to beat the drum for meetings and to call out stray horses.

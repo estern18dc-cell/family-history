@@ -9,4 +9,4 @@ link to child: proved
 x-bc: ["289"]
 ---
 
-Shep’s brother, also in insurance.
+Isaac Smith Homans was Shep’s brother. He graduated from Princeton in 1896 and, like Shep, worked in insurance.

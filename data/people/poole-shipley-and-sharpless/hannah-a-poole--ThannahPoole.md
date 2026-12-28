@@ -9,4 +9,4 @@ link to child: likely
 x-bc: ["393"]
 ---
 
-Born at Wilmington on 10 October 1798, the daughter of William Poole, a silversmith there, and Sarah Sharpless of Middletown. The note in this tree that she came of a well-recorded family of Delaware Quakers turns out to be an understatement: the Wilmington meeting’s register carries her, her parents, her grandparents and her great-grandparents, and her sisters married into the Bancroft, Sellers, Canby and Wilson families. She married William Edward George at the West Street meeting in Wilmington on <b>23 May</b> 1833 — this tree had March, from a misread of the American month-first dating in the printed abstract{726}.
+Hannah A. Poole was born at Wilmington on 10 October 1798, the daughter of William Poole, a silversmith there, and Sarah Sharpless of Middletown. Her family had been Delaware Quakers for generations, and her sisters married into the Bancroft, Sellers, Canby and Wilson families. She married William Edward George at the West Street meeting in Wilmington on 23 May 1833. {726} She died in 1873.

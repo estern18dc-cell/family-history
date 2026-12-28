@@ -7,4 +7,4 @@ branch: b
 link to child: likely
 ---
 
-Of Stadhaugh and then of the parish of St James, South Elmham in Suffolk. By the account in the Fiske genealogy he fled to Geneva for religion’s sake under Queen Mary, came back, and died at St James; his will is given as dated 10 April 1590 and proved 28 July 1600. If that is right he was a Marian exile, one of the few hundred English Protestants who got out and sat out the reign abroad. It is a good story and it may well be true, but it comes from a compiled genealogy rather than from a document, and the same book puts his father’s death twenty years before his own birth{715}.
+Robert Fiske lived at Stadhaugh and then in the parish of St James, South Elmham, in Suffolk. He is said to have fled to Geneva for religion’s sake under Queen Mary and to have come home again to St James, where he died. His will is said to have been dated 10 April 1590 and proved on 28 July 1600. He married Sybil Gould. {715}

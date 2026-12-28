@@ -7,4 +7,4 @@ branch: t
 link to child: likely
 ---
 
-A bricklayer, in New York until at least 1718 and at Perth Amboy by 1722, where administration on his estate went to “his widow Catherin Islestein” on 21 December 1725. Four children were baptised in the Dutch church at New York between 1703 and 1718, among them the Marytje and Matheus who reappear as Islestines at Perth Amboy. Deborah is not in that register and was presumably born after the move. No record names her parents; she is placed here because this is the only Islestine household there was. {1041}
+Jacob Yselsteyn was a bricklayer. He lived in New York until at least 1718 and was at Perth Amboy by 1722. He and his wife, Catlyntje Van Deursen, had four children baptised in the Dutch church at New York between 1703 and 1718, among them Marytje and Matheus. Deborah was probably their daughter too, born after the move. He died in 1725, and on 21 December that year administration of his estate went to “his widow Catherin Islestein”. {1041}

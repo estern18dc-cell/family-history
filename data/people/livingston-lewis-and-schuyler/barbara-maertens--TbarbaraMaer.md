@@ -7,4 +7,4 @@ branch: l
 link to child: likely
 ---
 
-Daughter of Maerten Alberts, formerly burgomaster of Kampen, and the mother of Willem Baudartius’s nine children. She died at Zutphen in 1612 after the ninth was born. {617}
+Barbara Maertens was the daughter of Maerten Alberts, formerly burgomaster of Kampen. She married the Rev. Willem Baudartius and had nine children. She died at Zutphen in 1612, after the birth of the ninth. {617}

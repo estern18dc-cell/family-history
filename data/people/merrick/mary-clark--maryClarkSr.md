@@ -7,4 +7,4 @@ branch: k
 link to child: likely
 ---
 
-Wife of John Clark and mother of the Mary who married David Morgan. {1005}
+Mary Clark was the wife of John Clark and the mother of the Mary who married David Morgan. {1005}

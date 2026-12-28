@@ -8,4 +8,4 @@ branch: b
 link to child: likely
 ---
 
-A cordwainer of Newport, born in 1659 and dead on 16 July 1709; freeman in 1682, constable in 1687 and sheriff in 1698. He married Godsgift Arnold, and Austin lists their three sons as Jireh in 1682, Benjamin in 1685 and “Benedict, 1687, May 1.” When the eldest died at the Cape Verde Islands in 1709, administration went “to Benjamin and Benedict Bull, brothers of deceased.” That this Benedict is the one who came to Milford is an identification, not a record: it rests on the birth year matching, on Milford’s own tradition that he came from Newport, and on his naming sons Jireh and Benjamin. {1000}
+Jireh Bull was a cordwainer of Newport, born in 1659, the son of Jireh Bull of Kings Town. He was a freeman in 1682, constable in 1687 and sheriff in 1698. He married Godsgift Arnold, and they had three sons: Jireh, born in 1682, Benjamin, born in 1685, and Benedict, born on 1 May 1687, who was probably the Benedict Bull who came to Milford. The eldest son died at the Cape Verde Islands in 1709, and his estate went “to Benjamin and Benedict Bull, brothers of deceased” to administer. Jireh himself died on 16 July 1709. {1000}

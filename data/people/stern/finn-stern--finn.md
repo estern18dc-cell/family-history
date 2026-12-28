@@ -9,4 +9,4 @@ living: yes
 x-bc: ["250"]
 ---
 
-One of Christopher and Bettina’s three children, with Emmett and August.
+Finn Stern is one of Christopher and Bettina’s three children, with Emmett and August.

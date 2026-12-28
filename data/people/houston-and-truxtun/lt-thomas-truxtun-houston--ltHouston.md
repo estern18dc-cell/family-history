@@ -9,4 +9,4 @@ link to child: proved
 x-bc: ["83","84"]
 ---
 
-Sally’s brother. A navy officer, lost at sea.
+Thomas Truxtun Houston, Sally Houston’s brother, was a navy lieutenant. He was lost at sea in 1860.

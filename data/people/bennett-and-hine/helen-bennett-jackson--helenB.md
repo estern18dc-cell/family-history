@@ -9,4 +9,4 @@ link to child: proved
 x-bc: ["103"]
 ---
 
-Marian’s sister. She married John Gillespie Jackson Jr.
+Helen Bennett Jackson was the sister of Marian Bennett. She married John Gillespie Jackson Jr.

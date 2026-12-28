@@ -8,4 +8,4 @@ branch: b
 link to child: proved
 ---
 
-Daughter of John and Tabitha Thomas, born about 1640, married to William Wilmot in 1658 and dead at the end of December 1711 aged seventy-two. Her brother Joseph’s daughter Deborah later married her own grandson. {998}
+Sarah Thomas was born about 1640, the daughter of John and Tabitha Thomas. She married William Wilmot in 1658 and died at the end of December 1711, aged seventy-two. Her brother Joseph’s daughter Deborah later married Sarah’s grandson. {998}

@@ -7,4 +7,4 @@ branch: v
 x-bc: ["413"]
 ---
 
-Of Amsterdam. Named with his wife at the baptism of their daughter Tryntje in the Oude Kerk on 16 June 1619, and again at the baptism of a son Kasper in the Nieuwe Kerk in 1614. A Melchior Rocholt bought a house on the Korsjespoortsteeg in 1609 — the same street where his daughter would later sell an eighth share of a house as an heir{690}. The surname is also written Rocholt and Rochols.
+Melchior Rochals lived in Amsterdam with his wife, Neeltje Cornelis. Their son Kasper was baptised in the Nieuwe Kerk in 1614 and their daughter Tryntje in the Oude Kerk on 16 June 1619. He was probably the Melchior Rocholt who bought a house on the Korsjespoortsteeg in 1609, the same street where Tryntje later sold an eighth share of a house as an heir. The surname was also written Rochols. {690}

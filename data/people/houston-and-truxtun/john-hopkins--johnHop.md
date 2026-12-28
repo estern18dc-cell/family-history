@@ -9,4 +9,4 @@ link to child: proved
 x-bc: ["139"]
 ---
 
-Of Lancaster County. A John Hopkins kept the White Horse in Salisbury township during the Revolution and sat in the Pennsylvania legislature from 1787; he may be this man or his son, and the county histories seem to have run two Johns together. A Lancaster County will would separate them. {1042}
+John Hopkins lived in Lancaster County, Pennsylvania, and was the husband of Mary Hopkins. He, or perhaps his son of the same name, kept the White Horse in Salisbury township during the Revolution and sat in the Pennsylvania legislature from 1787. {1042}

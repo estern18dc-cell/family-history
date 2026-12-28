@@ -7,4 +7,4 @@ branch: f
 link to child: proved
 ---
 
-The ruling elder of the Pilgrim church at Scrooby, at Leiden and at Plymouth, and a passenger in the Mayflower in 1620. Until a minister arrived in 1629 he was the colony’s only preacher. The descent to this family runs through his eldest son Jonathan, Jonathan’s daughter Mary, and the Turners and Jameses of Scituate; it is stated in print as far back as 1831. {1014}
+Elder William Brewster was born about 1566. He was the ruling elder of the Pilgrim church at Scrooby, at Leiden and at Plymouth, and a passenger in the Mayflower in 1620. Until a minister arrived in 1629 he was the colony’s only preacher. He died in 1644. The family descends from him through his eldest son Jonathan, Jonathan’s daughter Mary, and the Turners and Jameses of Scituate. {1014}

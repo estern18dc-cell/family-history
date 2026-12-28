@@ -6,4 +6,4 @@ branch: a
 link to child: proved
 ---
 
-Of Great Yarmouth in Norfolk, where the register of St. Nicholas has two sons baptised to him — “Arthur, bapt. Aug. 28, 1597” and “William, bapt. March 18, 1598(9)” — and his marriage to Margaret Walden on 1 September 1600. The first boy is entered as son of John and Alice and the second as son of John and Elizabeth, so either the clerk slipped or there were two wives, and William’s mother is left blank. He was never a freeman of the town. {1033}
+John Towne lived at Great Yarmouth in Norfolk, where two of his sons were baptised at St. Nicholas: Arthur on 28 August 1597 and William on 18 March 1598/9. Arthur’s mother is named as Alice and William’s as Elizabeth, so he may have had two wives by then. He married Margaret Walden on 1 September 1600. {1033}

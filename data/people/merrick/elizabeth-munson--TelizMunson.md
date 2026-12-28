@@ -7,4 +7,4 @@ branch: k
 x-bc: ["502"]
 ---
 
-Married first a Cooper and then Richard Higginbotham. Her three surnames are how the Fairfield genealogy identifies her — “Elizabeth (Munson) (Cooper) Higginbothom.”
+Elizabeth Munson married first a Cooper and then Richard Higginbotham. Hannah Higginbotham was her daughter.

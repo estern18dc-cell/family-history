@@ -9,4 +9,4 @@ link to child: proved
 x-bc: ["123","474"]
 ---
 
-“A rare godly woman,” in her son-in-law’s words, and one of four sisters who all married into the same world: Elizabeth to the Rev. Richard Dickson, minister at the West Church of Edinburgh and then at Kinneil; Barbara to John Mein, merchant in Edinburgh; and Beatrix to the Rev. Robert Blair, minister of Bangor. That last marriage is why this family exists at all in America — Blair was John Livingston’s close friend, and it was his introduction that brought about the match with Marion’s daughter.
+Marion Hamilton was the wife of Bartholomew Fleming, and “A rare godly woman,” in the words of her son-in-law, the Rev. John Livingstone. She was one of four sisters. Elizabeth married the Rev. Richard Dickson, minister at the West Church of Edinburgh and then at Kinneil; Barbara married John Mein, a merchant in Edinburgh; and Beatrix married the Rev. Robert Blair, minister of Bangor. Blair was a close friend of John Livingstone, and it was he who introduced him to Marion’s daughter Janet.

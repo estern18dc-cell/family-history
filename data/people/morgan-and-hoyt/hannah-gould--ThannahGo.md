@@ -9,4 +9,4 @@ link to child: proved
 x-bc: ["502","503"]
 ---
 
-Married James Hoyt of Norwalk by 1733, and died on 31 December 1778 aged sixty-three. Her father died when she was about four, and what fixes her parentage is an ordinary piece of estate business: on 20 February 1732/3 her husband signed a receipt for his wife’s portion to Hannah Seymour, “his wife’s mother and guardian.” In the Fairfield records the surname is spelled Gold, which is why she is hard to find under Gould.
+Hannah Gould was born about 1715, the daughter of John Gold and Hannah Higginbotham. Her father died when she was about four, and her mother, later Hannah Seymour, was her guardian. She married James Hoyt of Norwalk by 1733, when he signed a receipt to her mother for her portion. She died on 31 December 1778, aged sixty-three.

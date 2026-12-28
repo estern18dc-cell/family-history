@@ -9,4 +9,4 @@ link to child: proved
 x-bc: ["111","112"]
 ---
 
-Cabin boy in 1822, captain by 1831, owner of the Black X packet line between New York and London. Dickens was a close friend. Thackeray, Turner and Landseer knew him too.
+Elisha Ely Morgan went to sea as a cabin boy in 1822 and was a captain by 1831. He owned the Black X packet line, which ran between New York and London. Dickens was a close friend, and he also knew Thackeray, Turner and Landseer. He died in 1864.

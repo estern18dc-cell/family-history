@@ -8,4 +8,4 @@ branch: gq
 link to child: proved
 ---
 
-Born at Concord in 1703, and in 1729 she became the second wife of John Bartram{747}.
+Ann Mendenhall was born at Concord in 1703, the daughter of Benjamin Mendenhall and Ann Pennell. In 1729 she became the second wife of John Bartram. {747}

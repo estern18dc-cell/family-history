@@ -7,4 +7,4 @@ spouses: TrobertHill
 branch: hb
 ---
 
-Joel Halbert’s daughter, married to Robert Hill. The marriage is firmly published and is part of a triple alliance between the two families — “Two sons of William Hill, Sr., married two daughters of Joel Halbert and the only daughter of William Hill, Sr., married William Halbert, a son of Joel Halbert. William Hill, Jr., married Elizabeth Halbert; Robert Hill married Martha Halbert; and Elizabeth Hill married William Halbert.” The dates the Ancestry tree gives her, born 1749 and dead 1833, are not in any source that could be reached and should be treated as unsourced. {538}
+Martha Halbert was the daughter of Joel Halbert and Elizabeth F. Jones. She married Robert Hill, in one of three marriages between the two families: her sister Elizabeth married William Hill junior, and her brother William married Elizabeth Hill. {538}

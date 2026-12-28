@@ -8,4 +8,4 @@ branch: l
 x-bc: ["463"]
 ---
 
-Married Dr. Thomas Tillotson of the American army, afterwards Secretary of State of New York.
+Margaret Livingston, a sister of Gertrude Livingston, married Dr. Thomas Tillotson of the American army, afterwards Secretary of State of New York. She died in 1823.

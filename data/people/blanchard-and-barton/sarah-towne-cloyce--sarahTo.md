@@ -10,4 +10,4 @@ link to child: likely
 x-bc: ["118","120"]
 ---
 
-Accused at Salem in 1692 with her sisters, Rebecca Nurse and Mary Eastey. They were hanged. She was held for months, and lived.
+Sarah Towne Cloyce was accused at Salem in 1692 with her sisters, Rebecca Nurse and Mary Eastey. Her sisters were hanged. Sarah was held for months, and survived.

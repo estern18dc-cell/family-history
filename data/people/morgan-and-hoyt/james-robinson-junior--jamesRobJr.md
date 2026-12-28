@@ -7,4 +7,4 @@ branch: m
 link to child: likely
 ---
 
-Of Durham, married there to Thankful Dimock on 16 March 1785. His own father cannot be named with any confidence: the town baptised two sons called James to the same couple seven years apart, and the “junior” was in use by two generations at once{719,721}.
+James Robinson junior lived at Durham, where he married Thankful Dimock on 16 March 1785. {719,721}

@@ -7,4 +7,4 @@ spouses: TmarthaHalbert
 branch: hb
 ---
 
-Son of William Hill senior of Caroline County, and “a captain in the Revolutionary Army” by the family history. He married Martha, a daughter of Joel Halbert, one of three marriages between the two households in the same generation. The dates in the Ancestry tree, 1752 to 1835, are unsourced. {538}
+Robert Hill was a son of William Hill senior and Susanna Smithers of Caroline County, Virginia. Family history remembers him as “a captain in the Revolutionary Army”. He married Martha Halbert, a daughter of Joel Halbert, one of three marriages between the two households in the same generation. {538}

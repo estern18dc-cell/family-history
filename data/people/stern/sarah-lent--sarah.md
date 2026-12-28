@@ -8,4 +8,4 @@ branch: st
 x-bc: ["298","17","19","192"]
 ---
 
-Crossed on the Rotterdam in 1901 with her father and Gussie. She worked for a tailor, and married Nathan Lent in 1910. A birth record in Żuromin for Sura Dwojra, 1879, is probably hers.
+Sarah Lent was the daughter of Moses Stern and Hinda Taub. She was probably the Sura Dwojra born in Żuromin in 1879. She crossed on the Rotterdam in 1901 with her father and her sister Gussie, worked for a tailor, and married Nathan Lent in 1910.

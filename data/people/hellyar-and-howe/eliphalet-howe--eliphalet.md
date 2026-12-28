@@ -9,4 +9,4 @@ link to child: proved
 x-bc: ["116","286","115"]
 ---
 
-Born in Brookfield, lived in Warren.
+Eliphalet Howe was born in Brookfield in 1767, the son of Joseph and Hepzibah Howe. He lived in Warren and died in 1848.

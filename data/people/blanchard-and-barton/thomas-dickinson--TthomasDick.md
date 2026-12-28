@@ -9,4 +9,4 @@ link to child: proved
 x-bc: ["394"]
 ---
 
-Of Rowley by 1640. His origin is unknown; the Yorkshire birthplace often given for him has no record behind it.
+Thomas Dickinson was living in Rowley by 1640 with his wife, Jenet. Where he came from in England is unknown.

@@ -7,4 +7,4 @@ branch: b
 link to child: proved
 ---
 
-Of New Haven, dead on 15 December 1671. He is an ancestor twice over: his son Joseph was the father of Deborah Thomas, and his daughter Sarah was the mother of Ann Wilmot, whose son John Carrington then married Deborah. No English origin is known for him. {998}
+John Thomas lived in New Haven with his wife Tabitha and died on 15 December 1671. His son Joseph was the father of Deborah Thomas, and his daughter Sarah was the mother of Ann Wilmot. Ann’s son John Carrington later married Deborah, so the family descends from John Thomas twice. {998}

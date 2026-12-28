@@ -9,4 +9,4 @@ link to child: likely
 x-bc: ["241"]
 ---
 
-Married Joseph in January 1679.
+Mary Camp was born in 1660, the daughter of Nicholas Camp Jr. and Mary Beard. She married Joseph Peck in January 1679.

@@ -9,4 +9,4 @@ link to child: proved
 x-bc: ["407"]
 ---
 
-Of Newbury; the name is also written Thorley.
+Mary Tharly, whose name is also written Thorley, lived in Newbury. She married John Woollcutt in 1653.

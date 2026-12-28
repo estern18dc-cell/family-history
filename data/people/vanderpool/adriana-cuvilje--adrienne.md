@@ -10,4 +10,4 @@ link to child: proved
 x-bc: ["89"]
 ---
 
-From Valenciennes. She outlived Guleyn Vigne, married Jan Jansen Damen, and died in 1655 — and it is under her name, not her first husband’s, that the family appears acting together in the New Amsterdam court in 1657, as “the heirs of dec<sup>d</sup> Aryaentie Cuvilje”. Her surname is spelled Cuvilje, Cuvellier, Cuvel and Cuveille in different hands. {622} A father named Jean Cuvellier has been proposed for her in print, on the strength of a man called “brother” in her second husband’s will; the proposal was challenged when it was made and is not entered here. {1043}
+Adriana Cuvilje came from Valenciennes. She outlived her first husband, Guleyn Vigne, then married Jan Jansen Damen, and died in 1655. In 1657 her family appeared together in the New Amsterdam court as “the heirs of dec<sup>d</sup> Aryaentie Cuvilje”. Her surname was also spelled Cuvellier, Cuvel and Cuveille. {622} Her father may have been a Jean Cuvellier, but this is disputed. {1043}

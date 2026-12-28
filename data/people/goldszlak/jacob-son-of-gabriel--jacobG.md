@@ -9,4 +9,4 @@ link to child: likely
 x-bc: ["1"]
 ---
 
-Known from his son Lewek’s death record of 1819, which also names his father, Gabriel. That makes Gabriel the oldest name on the Goldszlak side. The record is Płock 50/347/0/-/18, death 90 of 1819{705}.
+Jacob, son of Gabriel, was born before about 1725. He was the husband of Hai and the father of Lewek, who died in 1819. His father, Gabriel, is the earliest known member of the Goldszlak family. {705}

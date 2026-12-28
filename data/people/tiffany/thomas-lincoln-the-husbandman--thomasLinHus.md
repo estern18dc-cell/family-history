@@ -7,4 +7,4 @@ branch: f
 link to child: proved
 ---
 
-One of four Thomas Lincolns among the first settlers of Hingham, told apart by their trades. The family historians found the town’s eight Lincoln settlers “not interrelated” so far as could be learned, so this is not the line of Samuel the weaver, from whom the President came. {1017}
+Thomas Lincoln “the husbandman” was one of four Thomas Lincolns among the first settlers of Hingham, told apart by their trades. He married Margaret Langer. He was not known to be related to Samuel Lincoln the weaver, the ancestor of President Lincoln. {1017}

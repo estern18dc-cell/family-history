@@ -9,4 +9,4 @@ link to child: likely
 x-bc: ["575"]
 ---
 
-Born 16 April 1809 in Adams County, Ohio, died 11 May 1869 in Coles County, Illinois. {575}
+Mary A. Loughridge was born on 16 April 1809 in Adams County, Ohio, the daughter of William Loughridge and Margaret Anderson. She married Moses Ellison and died on 11 May 1869 in Coles County, Illinois. {575}

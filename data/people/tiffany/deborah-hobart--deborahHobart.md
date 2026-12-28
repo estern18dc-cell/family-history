@@ -8,4 +8,4 @@ branch: f
 link to child: proved
 ---
 
-Baptised at Hingham on 12 September 1647, daughter of Capt. Joshua and Ellen (Ibrook) Hobart, and dead on 29 November 1684 aged thirty-seven. Her granddaughter was named for her. {1017}
+Deborah Hobart was baptised at Hingham on 12 September 1647, the daughter of Capt. Joshua Hobart and Ellen Ibrook. She married Joshua Lincoln and died on 29 November 1684, aged thirty-seven. Her granddaughter was named for her. {1017}

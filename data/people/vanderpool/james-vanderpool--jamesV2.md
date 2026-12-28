@@ -10,4 +10,4 @@ x-bc: ["91","277","92"]
 x-q: 1
 ---
 
-A leading man in early Newark: county freeholder, bank director, and a promoter of the Morris and Essex Railroad, which Beach helped found.
+James Vanderpool was a leading man in early Newark: county freeholder, bank director, and a promoter of the Morris and Essex Railroad, which his son Beach helped found. He married Sarah Ellison.

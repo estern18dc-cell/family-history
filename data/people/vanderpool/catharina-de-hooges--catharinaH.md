@@ -9,4 +9,4 @@ link to child: likely
 x-bc: ["87","134"]
 ---
 
-Born in Ulster County, New York. She married Wynant in the Albany Dutch church in 1706.
+Catharina De Hooges was born in Ulster County, New York. She married Wynant Vanderpoel in the Albany Dutch church in 1706.

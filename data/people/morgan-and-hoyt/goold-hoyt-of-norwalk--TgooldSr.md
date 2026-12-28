@@ -9,4 +9,4 @@ link to child: proved
 x-bc: ["132"]
 ---
 
-He sat on the town committee that enforced Congress’s boycott of British goods in 1774.
+Goold Hoyt of Norwalk, born in 1738, sat on the town committee that enforced Congress’s boycott of British goods in 1774. He died in 1803.

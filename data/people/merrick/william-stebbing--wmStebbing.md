@@ -6,4 +6,4 @@ branch: k
 link to child: likely
 ---
 
-Of Black Notley in Essex, where an Edward Stebbing was baptised on 24 February 1594/5 as his son. The standard modern account says that Edward is “probably” the Hartford deacon, and that Editha “was a younger sister of Edward Stebbins.” Both steps are probable rather than proved, and no baptism for Editha herself is quoted. {1009}
+William Stebbing lived at Black Notley in Essex, where his son Edward was baptised on 24 February 1594/5. Edward was probably the man who became a deacon at Hartford, and Editha Stebbins was probably Edward’s younger sister. {1009}

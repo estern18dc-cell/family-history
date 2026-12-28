@@ -7,4 +7,4 @@ branch: el
 link to child: likely
 ---
 
-Born in Ireland on 28 September 1767 and married there to John Ellison; the county history says she “died in Manchester in her one hundreth year,” spelling and all, which would put her death about 1866. She and her husband “had eight children who grew to maturity and eight who died in infancy.” {986}
+Mary Bratton was born in Ireland on 28 September 1767 and married John Ellison there. They “had eight children who grew to maturity and eight who died in infancy.” She is said to have “died in Manchester in her one hundreth year,” which would have been about 1866. {986}

@@ -9,4 +9,4 @@ link to child: proved
 x-bc: ["116"]
 ---
 
-Born on 16 August 1714, the daughter of Jonathan Morse and Mary Stow, and married Eliphalet Howe; their children were all born at Rutland{978}. Her death is dated only by her husband’s remarriage: the genealogy says she “died prior to 1765”, and the intention for his second marriage was entered on 9 November of that year. No death record has been found{978}. Her daughter Hepzibah, who married a Howe cousin, carried the name on.
+Hepzibah Morse was born on 16 August 1714, the daughter of Jonathan Morse and Mary Stow. She married Eliphalet Howe, and their children were all born at Rutland. She died before November 1765, when her husband’s intention to marry again was entered. {978} Her daughter Hepzibah married a Howe cousin.

@@ -9,4 +9,4 @@ link to child: proved
 x-bc: ["394","476"]
 ---
 
-Born at Boston in December 1687 and dead at twenty-nine, on Christmas Day 1716; buried in the Granary. The Boston record gives him exactly: “Joseph of Samuel & Susanna Gray born Dec. 6,” among the births of 1687, which is where this tree had already placed his birth from another source. He had four recorded siblings — Elizabeth, Susanna, Rebecca and John.
+Joseph Gray was born at Boston on 6 December 1687, the son of Samuel Gray and Susannah Langdon. He had four known siblings, Elizabeth, Susanna, Rebecca and John. He married Rebecca Sears. He died at twenty-nine, on Christmas Day 1716, and was buried in the Granary.

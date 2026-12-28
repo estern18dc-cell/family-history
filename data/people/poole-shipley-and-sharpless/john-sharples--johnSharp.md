@@ -8,4 +8,4 @@ branch: gq
 link to child: proved
 ---
 
-The emigrant. Baptised at Wybunbury in Cheshire on 15 August 1624 and always described in the Friends’ registers as of Hatherton, a yeoman. He had a grant of land from William Penn on 5 April 1682, made his will a month later, and landed at Chester on 14 August of that year with his whole family — all but his son Thomas, who died on the voyage. He himself was dead within three years. His will held a tenement at Blakenhall on a ninety-nine-year lease from Sir Thomas Delves of Dodington, and was proved at Chester in 1685, the year he died in Pennsylvania{745}.
+John Sharples was baptised at Wybunbury in Cheshire on 15 August 1624, the son of Jeffrey Sharples and Margaret Ashley. He was a yeoman of Hatherton and a Friend. He had a grant of land from William Penn on 5 April 1682 and made his will a month later. On 14 August of that year he landed at Chester with his family, except for his son Thomas, who had died on the voyage. He died in Pennsylvania in 1685. His will, proved at Chester that year, included a tenement at Blakenhall held on a ninety-nine-year lease from Sir Thomas Delves of Dodington. {745}

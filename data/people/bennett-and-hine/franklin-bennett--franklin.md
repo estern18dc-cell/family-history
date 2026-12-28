@@ -9,4 +9,4 @@ link to child: proved
 x-bc: ["104","103"]
 ---
 
-Of New Milford. He and Almira had nine children. Twins Harriet and Charles died within two weeks of each other in March 1868. Franklin died on 20 March 1876, and his son Orrin, 18, nine days later. Clarence was three.
+Franklin Bennett of New Milford was born in 1827, the son of Orrin Bennett. He and his wife, Almira Hine, had nine children. Twins Harriet and Charles died within two weeks of each other in March 1868. Franklin died on 20 March 1876, and his son Orrin, 18, nine days later. Clarence was three.

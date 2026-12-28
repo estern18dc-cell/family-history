@@ -8,4 +8,4 @@ branch: b
 link to child: proved
 ---
 
-Daughter of Joshua and Mary Allen, early settlers of Mansfield, married to Ebenezer Abbe in 1707 and dead in 1766. {1002}
+Mary Allen was the daughter of Joshua and Mary Allen, early settlers of Mansfield. She married Ebenezer Abbe in 1707 and died in 1766. {1002}

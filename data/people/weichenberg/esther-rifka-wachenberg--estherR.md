@@ -9,4 +9,4 @@ link to child: likely
 x-bc: ["1"]
 ---
 
-Married at 18 to a 19-year-old who died the same year. She then married Mendel Guter and had at least two children, and was widowed again at about 30.
+Esther Rifka Wachenberg, probably a sister of Yetta Weichenberg, married at 18 a 19-year-old who died the same year. She then married Mendel Guter and had at least two children, and was widowed again at about 30.

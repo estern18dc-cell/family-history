@@ -10,4 +10,4 @@ link to child: likely
 x-bc: ["1"]
 ---
 
-Married Mosze Goldberg in 1822, when both were 18. They lived in her father’s house, number 17, where their son Fiszel was born two years later.
+Ester Malka Goldberg was born about 1804, the daughter of Leyzor Gutsztadt and Frajda. She married Mosze Goldberg in 1822, when both were 18. They lived in her father’s house, number 17, where their son Fiszel was born two years later.

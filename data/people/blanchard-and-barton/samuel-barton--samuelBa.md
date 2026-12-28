@@ -9,4 +9,4 @@ link to child: likely
 x-bc: ["117","118","119","410"]
 ---
 
-In 1692 he testified on behalf of Elizabeth Proctor, on trial for her life as a witch. Clara Barton was his great-great-granddaughter. The parentage usually printed for him — Matthew, son of Edward — comes from a family compilation, not from a record, and the standard history of Oxford gives him no parents at all. His wife Hannah is called there, with care, “perhaps dau. of Edmund Bridges, Jr., of Salem.” That “perhaps” is kept here. His parentage was an open question in 1913, when a query about it was printed in the Register, and it is still open.
+Samuel Barton was born about 1664. In 1692 he testified on behalf of Elizabeth Proctor, on trial for her life as a witch. His wife, Hannah, was perhaps the daughter of Edmund Bridges Jr. of Salem. He died in 1732. Clara Barton was his great-great-granddaughter.

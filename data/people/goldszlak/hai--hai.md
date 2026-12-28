@@ -9,4 +9,4 @@ link to child: likely
 x-bc: ["1"]
 ---
 
-Known only from her son Lewek’s death record. The name is a form of Chaia, meaning life.
+Hai was the wife of Jacob, son of Gabriel, and the mother of Lewek. She was born before about 1725. Her name is a form of Chaia, meaning life.

@@ -8,4 +8,4 @@ branch: b
 link to child: proved
 ---
 
-Born 31 July 1683 in Salem Village, taken to Windham in Connecticut as a boy, and dead there on 5 December 1758. He married Mary Allen at Mansfield on 28 October 1707. His will of 1750 names ten children, among them “Zeruiah Marsh.” {1002}
+Ebenezer Abbe was born on 31 July 1683 in Salem Village, the son of Samuel Abbe and Mary Knowlton, and was taken to Windham in Connecticut as a boy. He married Mary Allen at Mansfield on 28 October 1707. His will of 1750 names ten children, among them “Zeruiah Marsh.” He died at Windham on 5 December 1758. {1002}

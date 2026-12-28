@@ -8,4 +8,4 @@ branch: f
 link to child: likely
 ---
 
-Born at Hingham on 25 November 1682 and settled at Scituate, where he married Hannah Stetson on 25 April 1705 and, as an old man in 1742, a Boston widow. His daughter “Deborah, d. Solomon, Feb. 29, 1716” — a leap-day child — is the only Deborah Lincoln of the right age in the Scituate births, and she was married in the same church that baptised her. No document calls Israel Turner’s wife Solomon’s daughter, so the link is entered as likely. These are the Lincolns of Thomas “the husbandman,” not the President’s family. {1016,1017}
+Solomon Lincoln was born at Hingham on 25 November 1682, the son of Joshua Lincoln and Deborah Hobart, and settled at Scituate. He married Hannah Stetson there on 25 April 1705 and, as an old man in 1742, a Boston widow. His daughter Deborah, born on 29 February 1716, was probably the wife of Israel Turner. His family was not that of President Lincoln. {1016,1017}

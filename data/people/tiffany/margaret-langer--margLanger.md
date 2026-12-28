@@ -8,4 +8,4 @@ branch: f
 link to child: proved
 ---
 
-Wife of Thomas Lincoln the husbandman: “His w. was Margaret, dau. of Richard Langer.” {1017}
+Margaret Langer was the daughter of Richard Langer and the wife of Thomas Lincoln “the husbandman” of Hingham. {1017}

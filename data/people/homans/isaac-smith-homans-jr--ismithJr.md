@@ -9,4 +9,4 @@ link to child: proved
 x-bc: ["290","76","151"]
 ---
 
-He published Bankers’ Magazine after his father died in 1874, with his cousin Benjamin.
+Isaac Smith Homans Jr. was born in 1833. After his father died in 1874 he published Bankers’ Magazine with his cousin Benjamin. He died in 1879.

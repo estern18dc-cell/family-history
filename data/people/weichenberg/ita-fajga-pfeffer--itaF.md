@@ -10,4 +10,4 @@ link to child: likely
 x-bc: ["1"]
 ---
 
-Married Perec Pfeffer, 23, in 1844, when she was 19. Their son Jonas was born in 1856.
+Ita Fajga Pfeffer was a sister of Nussen Lewek Wachenberg. In 1844, when she was 19, she married Perec Pfeffer, who was 23. Their son Jonas was born in 1856.

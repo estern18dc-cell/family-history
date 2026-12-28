@@ -9,4 +9,4 @@ link to child: likely
 x-bc: ["393"]
 ---
 
-Born 18 April 1788, the son of Amos and Rebecca George, and died 22 December 1863 in Lower Merion Township in Montgomery County, buried at Merion Station in the Friends’ ground there. A Welsh Quaker of the Welsh Tract; he married Hannah Poole at the West Street meeting in Wilmington on 23 May 1833. The Radnor Township birthplace this tree carried is doubtful and is left here only as a possibility: the family was seated in Blockley Township in Philadelphia County, and Merion’s births were recorded under <i>Radnor Monthly Meeting</i>, which is the likelier thing the word “Radnor” is pointing at{726,729}.
+William Edward George was born on 18 April 1788, the son of Amos and Rebecca George, a Quaker family of the Welsh Tract who lived in Blockley Township in Philadelphia County. He may have been born in Radnor Township, though this is doubtful. He married Hannah Poole at the West Street meeting in Wilmington on 23 May 1833. He died on 22 December 1863 in Lower Merion Township, Montgomery County, and was buried in the Friends’ ground at Merion Station. {726,729}

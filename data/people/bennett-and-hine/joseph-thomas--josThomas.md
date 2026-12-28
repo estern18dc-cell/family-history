@@ -8,4 +8,4 @@ branch: b
 link to child: proved
 ---
 
-Baptised at New Haven on 9 November 1661 and dead on 10 April 1739 aged seventy-eight. He married Abigail Preston on 21 March 1687/8. {998}
+Joseph Thomas was baptised at New Haven on 9 November 1661, the son of John and Tabitha Thomas. He married Abigail Preston on 21 March 1687/8 and died on 10 April 1739, aged seventy-eight. {998}

@@ -7,4 +7,4 @@ branch: b
 x-bc: ["444"]
 ---
 
-Of Milford. Mary was his only known child.
+Samuel Coley Jr. of Milford was the son of Samuel Coley and Ann Prudden. Mary was his only known child.

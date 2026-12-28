@@ -9,4 +9,4 @@ link to child: likely
 x-bc: ["573"]
 ---
 
-Born 19 August 1841, died 9 May 1918. Her memorial carries her obituary from the Independence (Kansas) Daily Reporter of 10 May 1918, which names her surviving daughters — among them “Mrs. J. M. Summers of Nevada, Mo.” — and says the family came to Independence from the Farm Ridge neighbourhood about sixteen years earlier. {573}
+Mary R. Ellison was born on 19 August 1841, the daughter of Moses Ellison and Mary A. Loughridge, and married Hugh Cook. They moved to Independence, Kansas, from the Farm Ridge neighbourhood about sixteen years before her death on 9 May 1918. Her obituary in the Independence Daily Reporter named among her surviving daughters “Mrs. J. M. Summers of Nevada, Mo.” {573}

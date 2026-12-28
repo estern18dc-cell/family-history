@@ -8,4 +8,4 @@ branch: st
 x-bc: ["16","299"]
 ---
 
-The youngest known child, also recorded as Anne. She was born when her father was nearly 40 and her brother August was almost 16.
+Annie Stern, also called Anne, was born in 1914, the youngest known child of Joseph Nathan Stern and Yetta Weichenberg. Her father was then nearly 40, and her brother August was almost 16.

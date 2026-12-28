@@ -9,4 +9,4 @@ branch: mh
 x-bc: ["560"]
 ---
 
-Levi Davis's wife and Joan's grandmother. Born 29 March 1855 and died 23 May 1923, buried beside him at Saint Johns, Berger; the two married on 14 September 1880 in Osage County, Missouri. {560} Her surname is spelled Mahan on her daughter Gertrude's death certificate, Mahon on her son Joseph's and on her gravestone. She is not findable in the Missouri death index for 1923, so the stone is the record for her.
+Mattie Jane Mahon was born on 29 March 1855, the daughter of Thomas Jefferson Mahon and Rebecca Brown Baker. She married Levi J. Davis on 14 September 1880 in Osage County, Missouri, and was the grandmother of Joan Jule Davis. She died on 23 May 1923 and was buried beside Levi at Saint Johns, Berger. {560} The family name was spelled both Mahon and Mahan; her gravestone has Mahon.

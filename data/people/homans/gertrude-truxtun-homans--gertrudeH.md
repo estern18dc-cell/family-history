@@ -9,4 +9,4 @@ link to child: proved
 x-bc: ["288"]
 ---
 
-Shep’s older sister. She married Samuel Parsons in 1889.
+Gertrude Truxtun Homans was born in 1867, the daughter of Sheppard Homans Sr., and was Shep’s older sister. She married Samuel Parsons in 1889.

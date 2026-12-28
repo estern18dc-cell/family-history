@@ -10,4 +10,4 @@ link to child: likely
 x-bc: ["1"]
 ---
 
-Assistant rabbi of Drobin, and a witness or official in many of its records. His own death was the first one registered in 1850. His grandson was the rabbi of Sierpc.
+Jacob Goldszlak was born about 1771, the son of Lewek, son of Jacob, and Fajgl Szrabra. He was assistant rabbi of Drobin and often served as a witness or official there. He died in 1850. His grandson was the rabbi of Sierpc.

@@ -9,4 +9,4 @@ link to child: likely
 x-bc: ["1"]
 ---
 
-Born in Kosów, in the Sokołów district. He moved to Drobin, married the young widow Esther Rifka, and died there at about 34.
+Naftali Mendel Guter was born in 1859 in Kosów, in the Sokołów district. He moved to Drobin, married the young widow Esther Rifka Wachenberg, and died there in 1893, at about 34.

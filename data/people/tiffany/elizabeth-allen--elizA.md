@@ -9,4 +9,4 @@ link to child: proved
 x-bc: ["99"]
 ---
 
-Born at Attleborough in 1704 and married there to James Tiffany on 11 November 1725{826}. She died at Attleborough on 1 August 1796, in her ninety-third year and some sixty-four years after her husband{826}. Her parents are not named in anything found; the surname Allen is the register’s.
+Elizabeth Allen was born at Attleborough in 1704 and married James Tiffany there on 11 November 1725. She died at Attleborough on 1 August 1796, in her ninety-third year and some sixty-four years after her husband. {826}

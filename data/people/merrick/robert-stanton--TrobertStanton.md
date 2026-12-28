@@ -8,4 +8,4 @@ branch: k
 x-bc: ["508"]
 ---
 
-Born in 1653, a son of Thomas Stanton the interpreter, and married Joanna Gardiner on 12 November 1677.
+Robert Stanton was born in 1653, a son of Thomas Stanton the interpreter. He married Joanna Gardiner on 12 November 1677.

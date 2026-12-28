@@ -9,4 +9,4 @@ link to child: proved
 x-bc: ["193","154","183","115"]
 ---
 
-Born in Warren. He read law, then opened a dry goods store in Palmer, “Hellyar’s Bargain Store,” and ran it for 36 years. He managed the town baseball club, served as a selectman, and died of angina, “of unfailing good nature.”
+Samuel H. Hellyar was born in Warren in 1856, the son of Martha Winter Howe. He read law, then opened a dry goods store in Palmer, “Hellyar’s Bargain Store,” and ran it for 36 years. He managed the town baseball club and served as a selectman. He died of angina in 1915, “of unfailing good nature.”

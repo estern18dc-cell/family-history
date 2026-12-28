@@ -7,4 +7,4 @@ branch: b
 link to child: proved
 ---
 
-The first governor of Rhode Island under the royal charter of 1663, and for years the richest man in the colony. He was the great-grandfather of the Benedict Arnold who went over to the British. He enters this tree through his daughter Godsgift, on the strength of the identification of her son with Benedict Bull of Milford. {1000}
+Gov. Benedict Arnold was born in 1615 and was the first governor of Rhode Island under the royal charter of 1663. For years he was the richest man in the colony. He married Damaris Westcott, and their daughter Godsgift married Jireh Bull. He died in 1678. He was the great-grandfather of the Benedict Arnold who went over to the British. {1000}

@@ -9,4 +9,4 @@ link to child: likely
 x-bc: ["1"]
 ---
 
-Caretaker of the Drobin synagogue. He died in 1811, and his son Nachman reported the death.
+Jacob, son of Jonas, was born about 1742, the son of Jonas of Drobin and Dwojra. He was caretaker of the Drobin synagogue and died in 1811. He had a son named Nachman.

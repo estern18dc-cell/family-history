@@ -9,4 +9,4 @@ link to child: likely
 x-bc: ["104"]
 ---
 
-Cleared land on Candlewood Mountain from a one-window log house. He fought at Saratoga and told of Benedict Arnold straining “as a chained tiger.”
+Stephen Hine was born in 1754, the son of Stephen Hine and Elizabeth Carrington, and married Naomi Peck. He cleared land on Candlewood Mountain, living in a log house with one window. He fought at Saratoga and told of Benedict Arnold straining “as a chained tiger.” He died in 1833.

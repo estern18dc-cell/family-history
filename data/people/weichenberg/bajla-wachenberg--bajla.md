@@ -9,4 +9,4 @@ link to child: likely
 x-bc: ["1"]
 ---
 
-Born in Drobin. She married Szlama Lajb Plocker there in 1898, and their son Albert, born in 1902, later changed his surname to Platt. A grandson of his says she was known as Gitl.
+Bajla Wachenberg was born in Drobin in 1871, the daughter of Eliasz Wachenberg. She married Szlama Lajb Plocker there in 1898. Their son Albert, born in 1902, later changed his surname to Platt. According to one of his grandsons, she was known as Gitl.

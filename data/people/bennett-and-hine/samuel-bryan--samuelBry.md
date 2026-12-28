@@ -8,4 +8,4 @@ branch: b
 link to child: likely
 ---
 
-Of Milford, baptised in 1659, married 25 December 1683 to Martha, daughter of the Rev. John Whiting of Hartford{657}. His parents are now in the tree: Richard Bryan of Milford and Mary Pantry of Hartford, with his grandfather Alexander Bryan, the merchant, above them. He died in 1698 with an inventory taken in New York that calls him Captain. {996}
+Samuel Bryan of Milford was baptised in 1659, the son of Richard Bryan and Mary Pantry and the grandson of the merchant Alexander Bryan. On 25 December 1683 he married Martha Whiting, daughter of the Rev. John Whiting of Hartford. {657} He died in 1698, and an inventory taken in New York calls him Captain. {996}

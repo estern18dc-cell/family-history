@@ -10,4 +10,4 @@ link to child: likely
 x-bc: ["1"]
 ---
 
-Born in his father’s house, number 17, though nobody registered him until he was about four. He married Marya Wachenberg, and their daughter Chaia was Yetta’s mother.
+Meyer Gutsztadt was born in 1813 in his father’s house, number 17 in Drobin, the son of Leyzor Gutsztadt and Frajda. His birth was not registered until he was about four. He married Marya Wachenberg, and their daughter Chaia was Yetta’s mother.

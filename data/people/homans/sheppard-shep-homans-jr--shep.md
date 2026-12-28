@@ -10,4 +10,4 @@ photo: football
 x-bc: ["168","95","96","259","224"]
 ---
 
-All-American fullback for Princeton in 1890 and 1891, then founder of the insurance firm Prosser & Homans.
+Sheppard “Shep” Homans Jr. was born in 1870, the son of Sheppard Homans Sr. He was an All-American fullback for Princeton in 1890 and 1891 and later founded the insurance firm Prosser & Homans.

@@ -9,4 +9,4 @@ link to child: proved
 x-bc: ["99"]
 ---
 
-Born in 1750 and married to James Tiffany at Attleborough; she died at South Brimfield on 18 March 1823, seven days before her husband{828}. No link to the Howes of Sudbury who come into this tree on another line has been found, and the genealogy gives her no parents — only the name, the birth year and the two Massachusetts towns{828}. The place of her marriage is wrong here. A local address given at Wales in 1862 says that James Tiffany junior “came here with his father” from Douglas about 1780 and “was here married in 1781, to Mary Howe” — at South Brimfield, that is, not Attleborough. Her birth year of 1750 also deserves suspicion, since it would make her ten years older than her husband. {1023}
+Mary Howe is said to have been born in 1750, though that would make her ten years older than her husband. She married James Tiffany in 1781, probably at South Brimfield, now Wales, Massachusetts. {1023} She died there on 18 March 1823, seven days before him. {828}

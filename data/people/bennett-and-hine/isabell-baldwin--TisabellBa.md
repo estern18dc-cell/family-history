@@ -8,4 +8,4 @@ link to child: likely
 x-bc: ["441"]
 ---
 
-Wife of Richard Baldwin of Cholesbury, named in his will of 1630 as the recipient of a third of his goods. Her given name is from the will and is certain as far as it goes; the surname Harding, and a Cholesbury marriage of 31 May 1598, circulate online with no record cited for either and are not accepted here.
+Isabell Baldwin was the wife of Richard Baldwin of Cholesbury, who left her a third of his goods in his will of 1630. Her maiden name is not known.

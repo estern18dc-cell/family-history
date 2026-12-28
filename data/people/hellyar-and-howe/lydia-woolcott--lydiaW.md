@@ -9,4 +9,4 @@ link to child: proved
 x-bc: ["116"]
 ---
 
-Ebenezer’s first wife, and Joseph’s mother by the dates.
+Lydia Woolcott was the daughter of John Woolcott and Joanna Emerson. She was Ebenezer Howe’s first wife and the mother of Joseph.

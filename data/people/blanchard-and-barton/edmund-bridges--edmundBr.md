@@ -9,4 +9,4 @@ link to child: likely
 x-bc: ["118"]
 ---
 
-Of Topsfield, then Salem.
+Edmund Bridges was born about 1637, the son of Edmund Bridges Sr. and his wife Alice. He lived at Topsfield and then at Salem, and married Sarah Towne Cloyce. He died in 1682.

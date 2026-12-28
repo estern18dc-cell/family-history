@@ -9,4 +9,4 @@ link to child: likely
 x-bc: ["497","498"]
 ---
 
-Of Fairfield, one of the wealthiest men in the colony and a magistrate of it. He married first the widow Martha Harvey, and by May 1660 a young widow, Sarah Yeo, born Phippen, who was almost certainly the mother of his children — though which of them bore Deborah has never been settled.
+Major Nathan Gold of Fairfield was a magistrate and one of the wealthiest men in the colony. He married first the widow Martha Harvey, and by May 1660 a young widow, Sarah Yeo, born Phippen, who was almost certainly the mother of his children. He died in 1694.

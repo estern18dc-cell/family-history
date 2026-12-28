@@ -9,4 +9,4 @@ link to child: likely
 x-bc: ["400","395"]
 ---
 
-She is not the Mayflower passenger of the same name, and that is settled rather than arguable: the Mayflower Elizabeth Tilley was John Howland’s wife from 1621 until his death in 1673 and his widow until 1687, so she cannot have married Thomas Merrick at Springfield in 1653, and she outlived this woman by three years. A study published in 2022 instead identifies her as a daughter of John Tilley of Dorchester, and says in its own abstract that no connection to the Mayflower family was found.
+Elizabeth Tilley was born about 1631, the daughter of John Tilley of Dorchester and Edith Moorecock. She married Thomas Merrick at Springfield in 1653 and died in 1684. She was not the Mayflower passenger of the same name, who was the wife of John Howland, and no connection to the Mayflower family is known.

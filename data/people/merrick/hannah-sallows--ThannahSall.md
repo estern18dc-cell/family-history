@@ -9,4 +9,4 @@ link to child: likely
 x-bc: ["486","489"]
 ---
 
-Born at Salem on 9 September 1654, daughter of Robert and Freeborn Sallows, and nine when her father drowned. She and Nicholas Groves named their fifth child Freeborn, after her mother.
+Hannah Sallows was born at Salem on 9 September 1654, the daughter of Robert and Freeborn Sallows, and was nine when her father drowned. She married Nicholas Groves, and they named their fifth child Freeborn, after her mother.

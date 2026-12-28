@@ -9,4 +9,4 @@ link to child: likely
 x-bc: ["216","197","228"]
 ---
 
-Born in New Rochelle, the second son of Joseph and Mary Markusfeld. The town, the surname and the parents’ names all fit Marcia’s brother Joseph and his wife, Mascha.
+Hersh A. Markusfeld was born in New Rochelle in 1937, the second son of Joseph and Mary Markusfeld, who were probably Marcia’s brother Joseph and his wife, Mascha. He died in 2024.

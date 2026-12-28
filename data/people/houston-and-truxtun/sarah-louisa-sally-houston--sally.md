@@ -10,4 +10,4 @@ photo: sally
 x-bc: ["162","83","86","189","84"]
 ---
 
-Born in Washington, granddaughter of Commodore Truxtun. She helped found Englewood Hospital and was its first president.
+Sarah Louisa “Sally” Houston was born in Washington in 1836, a granddaughter of Commodore Truxtun. She married Sheppard Homans Sr. She helped found Englewood Hospital and was its first president.

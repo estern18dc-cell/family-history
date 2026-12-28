@@ -9,4 +9,4 @@ link to child: proved
 x-bc: ["394"]
 ---
 
-Born at Boston on 27 June 1706 and married Rebecca West there on 22 August 1728. He is buried in the Granary Burying Ground.
+Joseph Gray was born at Boston on 27 June 1706, the son of Joseph Gray and Rebecca Sears. He married Rebecca West there on 22 August 1728. He died in 1762 and is buried in the Granary Burying Ground.

@@ -9,4 +9,4 @@ link to child: proved
 x-bc: ["163","132","107"]
 ---
 
-Built Hoyt House above the Hudson at Staatsburg. Calvert Vaux, who helped design Central Park, was his architect.
+Lydig Monson Hoyt, born in 1821, built Hoyt House above the Hudson at Staatsburg. His architect was Calvert Vaux, who helped design Central Park. He died in 1868.

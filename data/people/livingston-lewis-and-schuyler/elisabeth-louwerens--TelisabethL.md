@@ -8,4 +8,4 @@ link to child: likely
 x-bc: ["415"]
 ---
 
-Of New York.
+Elisabeth Louwerens lived in New York and was the wife of Jacobus Kierstede.

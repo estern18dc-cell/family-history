@@ -9,4 +9,4 @@ link to child: likely
 x-bc: ["502","504"]
 ---
 
-Baptised at Fairfield on 18 March 1704/5 and dead on 28 May 1746 in his forty-second year, as his gravestone says. He took his degree at Yale and was for some years sheriff of the county. His will was made on 1 May 1746, three weeks before he died, and proved on 1 July.
+Ebenezer Dimon was baptised at Fairfield on 18 March 1704/5, the son of Capt. Moses Dimon and Jane Pinkney. He took his degree at Yale and was for some years sheriff of the county. He married Mary Burr. He made his will on 1 May 1746 and died on 28 May, in his forty-second year.

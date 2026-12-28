@@ -7,4 +7,4 @@ branch: h
 link to child: proved
 ---
 
-Married John Webster at Newbury on 13 June 1653. {1027}
+Anne Batt married John Webster at Newbury on 13 June 1653. {1027}

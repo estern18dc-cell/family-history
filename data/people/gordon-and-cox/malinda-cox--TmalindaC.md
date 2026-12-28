@@ -9,4 +9,4 @@ link to child: likely
 x-bc: ["366","425"]
 ---
 
-One of the eleven children of Ichabod Cox and Mary Rowan, born in 1802, and the one through whom this line runs. She married Zachariah Herndon Gordon in Talbot County in April 1826 and was the mother of General John Brown Gordon. She is buried at Linwood Cemetery in Columbus.
+Malinda Cox was born in 1802, one of the eleven children of Ichabod Cox and Mary Rowan. She married Zachariah Herndon Gordon in Talbot County in April 1826 and was the mother of General John Brown Gordon. She died in 1867 and is buried at Linwood Cemetery in Columbus.

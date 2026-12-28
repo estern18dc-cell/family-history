@@ -8,4 +8,4 @@ branch: gd
 x-bc: ["374","375","376","366"]
 ---
 
-Lieutenant general in the Confederate army, afterwards Governor of Georgia and United States senator. He is not a direct ancestor but a brother of one: the 1850 census of Walker County finds him at seventeen, in the same house as his two-year-old brother Walter, the ancestor of this line{679}. That is the connection on a federal record rather than on anybody’s compiled tree.
+John Brown Gordon was born in 1832, the son of Zachariah Herndon Gordon and Malinda Cox. In 1850, at seventeen, he was living in Walker County, Georgia, in the same house as his two-year-old brother Walter. {679} He became a lieutenant general in the Confederate army, and afterwards Governor of Georgia and a United States senator. He died in 1904.

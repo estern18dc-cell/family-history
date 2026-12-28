@@ -7,4 +7,4 @@ branch: f
 link to child: likely
 ---
 
-Daughter of Peter Disbrow of Rye and wife of Peter Brown, who made her an executor of his will and left a legacy to “the child that my wife goes with now.” {1021,1022}
+Martha Disbrow was the daughter of Peter Disbrow of Rye and the wife of Peter Brown. In his will Peter made her an executor and left a legacy to “the child that my wife goes with now.” {1021,1022}

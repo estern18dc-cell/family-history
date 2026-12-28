@@ -9,4 +9,4 @@ link to child: likely
 x-bc: ["87","88"]
 ---
 
-Albany gunstock maker, sawmill owner and fur trader. He was an assistant alderman under the city’s 1686 charter. His estate included two enslaved people.
+Melgert Wynantse Vanderpoel was an Albany gunstock maker, sawmill owner and fur trader. He was an assistant alderman under the city’s 1686 charter. He married Ariaantje Verplanck. His estate included two enslaved people.

@@ -7,4 +7,4 @@ branch: gq
 link to child: likely
 ---
 
-Of Leicestershire, and he never saw America — he died in England in 1715, ten years before his widow took the family across{743}.
+Robert Tatnall lived in Leicestershire and never saw America. He died in England in 1715, ten years before his widow Ann took the family across. {743}

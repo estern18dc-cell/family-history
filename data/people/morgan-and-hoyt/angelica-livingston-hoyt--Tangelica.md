@@ -9,4 +9,4 @@ link to child: proved
 x-bc: ["107","110"]
 ---
 
-Married William on 31 October 1868. Two of her other daughters, Ruth and Margaret, were suffragists and reformers too.
+Angelica Livingston Hoyt was born in 1847 and married William Dare Morgan on 31 October 1868. Besides Geraldine, two of her daughters, Ruth and Margaret, were suffragists and reformers.

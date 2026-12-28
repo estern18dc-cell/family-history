@@ -9,4 +9,4 @@ link to child: likely
 x-bc: ["424"]
 ---
 
-Named Tolleson for his mother’s family, which is how the connection is traceable at all.
+Tolleson Kirby was born about 1813, the son of Richard Kirby and Lovicy Tolleson, and was named for his mother’s family.

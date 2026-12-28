@@ -9,4 +9,4 @@ link to child: proved
 x-bc: ["99"]
 ---
 
-Wife of the Rev. Mr. Mead.
+Eliza Baxter was the wife of the Rev. William Cooper Mead.

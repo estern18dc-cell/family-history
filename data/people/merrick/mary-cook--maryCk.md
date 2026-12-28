@@ -9,6 +9,4 @@ link to child: likely
 x-bc: ["394"]
 ---
 
-Married Robert Moulton at Salem on 17 July 1672, the register entering her as Mary Cooke{794}. She was his widow in 1732{794}.
-
-She is given here as a daughter of Henry Cook of Salem, and the fit is good — Henry’s probate of 1662 lists a daughter Mary aged twelve, which would make her about twenty-three at this marriage, in the right town and the right year. But no document found names her father. Perley writes only “married Mary Cook”. The link is likely and no more. What would settle it is a probate receipt or deed from the 1662 order, which gave each of Henry’s younger children twelve pounds “at age or time of marriage” — a receipt signed by a husband would name him.
+Mary Cook was born about 1650, probably the daughter of Henry Cook of Salem, who had a daughter Mary aged twelve when his estate was settled in 1662. She married Robert Moulton at Salem on 17 July 1672 and was his widow in 1732. {794}

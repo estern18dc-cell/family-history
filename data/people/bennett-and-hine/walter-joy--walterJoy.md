@@ -9,4 +9,4 @@ link to child: proved
 x-bc: ["106","444"]
 ---
 
-Of Milford by 1650, and his wife was treated by John Winthrop in 1657. Jacobus could not connect him to the Hingham Joys or to Peter Joy of Salem, and reconstructed his family from the 1675 probate of Isaac Joy and the 1690 will of Joseph Joy, concluding that his wife was Deborah — who was 27 and in Essex County with him in 1652, and who married second Thomas French of Guilford. His children were Jacob, Joseph, Abraham, Isaac and the daughter who married Lt. James Bennett about 1667. A marriage of 1708 has been attached to him in some trees and cannot be his: the only other Walter Joy on record is his grandson, born at Killingworth in 1677, who was dead by February 1691/2 at about fourteen.
+Walter Joy was living in Milford by 1650. His wife was probably the Deborah who was 27 and living with him in Essex County in 1652, and who later married Thomas French of Guilford. John Winthrop treated Walter’s wife in 1657. His children were Jacob, Joseph, Abraham, Isaac and a daughter who married Lt. James Bennett about 1667.

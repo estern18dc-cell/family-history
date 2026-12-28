@@ -7,4 +7,4 @@ branch: v
 x-bc: ["413"]
 ---
 
-Of Amsterdam, named with her husband at their children’s baptisms in 1614 and 1619{690}.
+Neeltje Cornelis lived in Amsterdam and was the wife of Melchior Rochals. Their children were baptised there in 1614 and 1619. {690}

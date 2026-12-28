@@ -8,4 +8,4 @@ branch: f
 x-bc: ["509"]
 ---
 
-Daughter of John Turner senior of Scituate, married to John James in 1675 and widowed within about a year. Her parents are now wired: John Turner senior and Mary Brewster, which makes her a great-granddaughter of Elder William Brewster of the Mayflower. She was born in 1652, and after John James died she married William Barrell in 1680. {1014}
+Lydia Turner was born in 1652, the daughter of John Turner senior of Scituate and Mary Brewster, and a great-granddaughter of Elder William Brewster of the Mayflower. She married John James in 1675 and was widowed within about a year. In 1680 she married William Barrell. {1014}

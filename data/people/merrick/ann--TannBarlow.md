@@ -7,4 +7,4 @@ branch: k
 link to child: likely
 ---
 
-Wife of the elder John Barlow of Fairfield, named in his will of 1674. No surname is recorded. {581}
+Ann was the wife of the elder John Barlow of Fairfield, and is named in his will of 1674. Her maiden name is unknown. {581}

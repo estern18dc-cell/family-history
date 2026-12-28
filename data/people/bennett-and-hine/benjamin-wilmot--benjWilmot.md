@@ -7,4 +7,4 @@ branch: b
 link to child: proved
 ---
 
-Born about 1590 and dead at New Haven on 18 August 1669. No English origin is given for him. {998}
+Benjamin Wilmot was born about 1590 and died at New Haven on 18 August 1669. His wife was named Ann. {998}

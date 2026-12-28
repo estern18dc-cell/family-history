@@ -9,4 +9,4 @@ link to child: proved
 x-bc: ["99","167","276"]
 ---
 
-Born in Brooklyn, a print-works manager’s daughter. She married Eugene on 13 May 1869 in a double wedding with her sister Loraine at the Vanderpool house in Newark. Her youngest child, Beach, died as a baby.
+Eleanor Banker Tiffany was born in Brooklyn, the daughter of the print-works manager Samuel Slater Tiffany. She married Eugene Vanderpool on 13 May 1869 in a double wedding with her sister Loraine at the Vanderpool house in Newark. Her youngest child, Beach, died as a baby.

@@ -9,4 +9,4 @@ link to child: proved
 x-bc: ["294"]
 ---
 
-Gene’s older sister.
+Loraine Homans Davis was born in 1903. She was the daughter of Shep Homans and Gene’s older sister.

@@ -8,4 +8,4 @@ branch: k
 link to child: likely
 ---
 
-Born in England and dead at Northampton on 8 May 1688. Jacobus prints her as “Sarah [Slye?],” and the reason is a will made in Maryland: Robert Slye, in January 1670, left “my plantation called Lapworth to my nephew Timothy Cooper, and Norwood, Lapworth Lodge and Clear Doubt to my nephew Thomas Cooper, both of Springfield in New England.” Her sons were his nephews, so she was very probably his sister. {1012}
+Sarah Cooper was born in England and was the wife of Lt. Thomas Cooper of Springfield. She was very probably a sister of Robert Slye of Maryland, who in January 1670 left “my plantation called Lapworth to my nephew Timothy Cooper, and Norwood, Lapworth Lodge and Clear Doubt to my nephew Thomas Cooper, both of Springfield in New England.” Timothy and Thomas were her sons. She died at Northampton on 8 May 1688. {1012}

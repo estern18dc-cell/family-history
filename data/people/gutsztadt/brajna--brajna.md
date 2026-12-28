@@ -9,4 +9,4 @@ link to child: likely
 x-bc: ["1"]
 ---
 
-Known only from her son Mosze’s death record. She would have been born about three hundred years ago.
+Brajna was the wife of Icyk, son of Abraham, and the mother of Mosze. She was born before about 1720.

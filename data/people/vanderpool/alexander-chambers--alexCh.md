@@ -9,4 +9,4 @@ link to child: proved
 x-bc: ["93","94"]
 ---
 
-Born in Ireland. He made chairs and spinning wheels in Trenton and was one of the first trustees of its Presbyterian church. He was a trustee of that church for forty-two years and its treasurer for thirty, and left it £30 by his will{847}.
+Alexander Chambers was born in Ireland in 1716, the son of John Chambers. He made chairs and spinning wheels in Trenton and married Rose Craig. He was one of the first trustees of Trenton’s Presbyterian church, serving for forty-two years and as treasurer for thirty, and left it £30 by his will. He died in 1798. {847}

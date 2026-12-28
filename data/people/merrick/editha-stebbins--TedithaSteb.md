@@ -9,4 +9,4 @@ link to child: proved
 x-bc: ["401"]
 ---
 
-Robert Day’s second wife, named in his will as “my beloued wife Edatha Day,” and sister of Deacon Edward Stebbins of Hartford. She married thirdly, in 1658, Elizur Holyoke of Springfield. Her father was probably William Stebbing of Black Notley in Essex, by way of her brother: Edward is “probably the Edward Stebbing baptized at Black Notley, Essex, 24 February 1594/5, son of William Stebbing,” and she is called his younger sister. {1009}
+Editha Stebbins was the second wife of Robert Day, who named her in his will as “my beloued wife Edatha Day”. She was the sister of Deacon Edward Stebbins of Hartford, and probably the daughter of William Stebbing of Black Notley in Essex. She married thirdly, in 1658, Elizur Holyoke of Springfield, and died in 1688. {1009}

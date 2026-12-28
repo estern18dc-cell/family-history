@@ -8,4 +8,4 @@ link to child: likely
 x-bc: ["415"]
 ---
 
-Of the Netherlands; named as Goosen’s father in the Albany records.
+Gerrit Van Schaick lived in the Netherlands. He married Maritie Barentse and was the father of Goosen Gerritse Van Schaick.

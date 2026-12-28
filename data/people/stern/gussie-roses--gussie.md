@@ -8,4 +8,4 @@ branch: st
 x-bc: ["298","17","19","192","220"]
 ---
 
-Crossed with her father and Sarah in 1901, when she was about 18. She worked in the jewelry trade and married Harry Roses in 1911. She died in the Bronx in April 1945, by her own hand.
+Gussie Roses was born about 1883, the youngest known daughter of Moses Stern. She crossed with her father and sister Sarah in 1901, aged about 18. She worked in the jewelry trade and married Harry Roses in 1911. She died in the Bronx in April 1945, by her own hand.

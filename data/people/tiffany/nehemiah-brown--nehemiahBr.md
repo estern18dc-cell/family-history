@@ -8,4 +8,4 @@ branch: f
 link to child: likely
 ---
 
-Of Rye and Greenwich, a minor when his father made his will in 1733 and dead in 1775. The historian of Greenwich, correcting his own earlier book, lists Nehemiah’s children as “Martha, m. Nathaniel Mead, b. March 7, 1746” and Elizabeth. Martha named her first son Nehemiah. {1021,1022}
+Nehemiah Brown of Rye and Greenwich was the son of Peter Brown and Martha Disbrow, and was still a minor when his father made his will in 1733. He had two daughters, Martha, who married Nathaniel Mead, and Elizabeth. Martha named her first son Nehemiah. He died in 1775. {1021,1022}

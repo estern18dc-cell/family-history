@@ -7,4 +7,4 @@ branch: st
 x-bc: ["28","27"]
 ---
 
-Born in a tenement on Watkins Street, Brooklyn. He died of enterocolitis, a bowel infection, at 11 months.
+Sam Stern was born in 1908 in a tenement on Watkins Street, Brooklyn, the son of Joseph Nathan Stern and Yetta Weichenberg. He died of enterocolitis, a bowel infection, at 11 months.

@@ -8,4 +8,4 @@ branch: tm
 x-bc: ["472"]
 ---
 
-Of Bedford, married to Alexander Thomson on 21 October 1817. She died there on 11 March 1824, leaving three small children — Mary, Alexander and James.
+Abigail Blythe of Bedford married Alexander Thomson on 21 October 1817. She died at Bedford on 11 March 1824, leaving three small children, Mary, Alexander and James.

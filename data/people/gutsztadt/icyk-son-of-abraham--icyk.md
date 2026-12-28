@@ -9,4 +9,4 @@ link to child: likely
 x-bc: ["1"]
 ---
 
-Known from his son’s death record of 1820, which also names his father, Abraham. That makes Abraham the oldest name on the Gutsztadt side. The record is Płock 50/347/0/-/20, death 26 of 1820{706}.
+Icyk, son of Abraham, was born before about 1720. He was the husband of Brajna and the father of Mosze, who died in 1820. His father, Abraham, is the earliest known member of the Gutsztadt family. {706}

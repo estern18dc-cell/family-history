@@ -9,4 +9,4 @@ link to child: likely
 x-bc: ["1"]
 ---
 
-Married Nussen Lewek in the town of Bieżuń in 1843 and had Eliasz there the next year. The family later moved to Drobin, where hers was the first death registered in 1858.
+Itta Blima Osierowicz was born about 1821. She married Nussen Lewek Wachenberg in the town of Bieżuń in 1843 and had their son Eliasz there the next year. The family later moved to Drobin, where she died early in 1858.

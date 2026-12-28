@@ -9,4 +9,4 @@ link to child: likely
 x-bc: ["1"]
 ---
 
-Married Szajna Posner in 1822, when he was about 22. The record calls him Srebro, the Polish word for silver. By his death in 1863 he was Jonas Goldszlak.
+Jonas Goldszlak was born about 1799, the son of Lewek, son of Jacob, and Fajgl Szrabra. He married Szajna Posner in 1822, when he was about 22. At that time he was called Srebro, the Polish word for silver. By his death in 1863 he was using the name Goldszlak.

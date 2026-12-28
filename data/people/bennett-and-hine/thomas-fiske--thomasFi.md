@@ -7,4 +7,4 @@ branch: b
 link to child: likely
 ---
 
-Named as Phineas’s father in a printed genealogy of 1867 that Pierce reprinted in 1896, and nowhere else that has been checked here. He stayed in England{714}.
+Thomas Fiske is said to have been the father of Phineas Fiske and the son of Robert Fiske and Sybil Gould. He stayed in England. {714}

@@ -8,4 +8,4 @@ branch: w
 x-bc: []
 ---
 
-One of Walter’s four children.
+Ben Thompson is one of Walter Gordon Thompson’s four children, and Bettina’s half-sibling.

@@ -6,4 +6,4 @@ branch: b
 link to child: proved
 ---
 
-Born in England about 1613 and dead at Salem about 1689–90. The family’s genealogists say outright that his birthplace “is unknown.” {1002}
+John Abbe was born in England about 1613 and died at Salem about 1689–90. His birthplace is not known. {1002}

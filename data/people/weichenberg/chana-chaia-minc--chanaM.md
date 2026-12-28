@@ -10,4 +10,4 @@ link to child: likely
 x-bc: ["180"]
 ---
 
-Known from her daughter’s marriage record of 1901, when she and Eliasz were living in Drobin.
+Chana Chaia Minc was the wife of Eliasz Wachenberg. They were living in Drobin in 1901, when their daughter married.

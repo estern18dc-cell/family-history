@@ -9,4 +9,4 @@ link to child: proved
 x-bc: ["130","107"]
 ---
 
-She died the year her daughter Margaret was born.
+Janet Livingston was born in 1703 and married Col. Henry Beekman. She died in 1724, the year her daughter Margaret was born.

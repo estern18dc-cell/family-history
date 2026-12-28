@@ -9,4 +9,4 @@ link to child: proved
 x-bc: ["99"]
 ---
 
-Of Attleborough, a son of James Tiffany and his second wife Elizabeth. He married Elizabeth Allen at Attleborough on 11 November 1725 and had seven children there{826}. The family scattered in the next generation about as widely as a Massachusetts family could — one son died at Attleborough on the homestead, one at Ancaster in Ontario, one at Randolph in Vermont{826}.
+James Tiffany of Attleborough was a son of the elder James Tiffany. He married Elizabeth Allen at Attleborough on 11 November 1725 and had seven children there. Their sons scattered widely: one died at Attleborough on the homestead, one at Ancaster in Ontario, and one at Randolph in Vermont. {826}

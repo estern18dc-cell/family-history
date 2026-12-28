@@ -7,4 +7,4 @@ branch: st
 x-bc: ["16","299"]
 ---
 
-Born in New York, the first daughter after the family was reunited. She was ten when her father became a citizen.
+Rose Stern was born in New York in 1910, the first daughter of Joseph and Yetta Stern after the family was reunited. She was ten when her father became a citizen.

@@ -9,4 +9,4 @@ link to child: likely
 x-bc: ["394","395"]
 ---
 
-Of Rowley, and one of the company admitted to Boston First Church with William Stickney in January 1638/9 before all of them were dismissed to Rowley.
+Richard Swan was admitted to the First Church in Boston with William Stickney in January 1638/9, as one of the company that went on to settle Rowley. He and his first wife, Ann, were the parents of Julian Swan. He died in 1678.

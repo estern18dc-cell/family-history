@@ -8,4 +8,4 @@ branch: b
 x-bc: ["501"]
 ---
 
-Baptised at Kings Walden in Hertfordshire on 8 February 1617/8 if the English identification is right, married Samuel Coley at Milford on 14 February 1640/1, and died there in October 1689. Her will of February 1688/9 names her children Peter, Samuel, Thomas, Sarah Baldwin, Abilene Chapin, Mary and Hannah. Her mother is not established: Sibil Mitchell, whom James Prudden married in 1608, is possible but unproven.
+Ann Prudden was the daughter of James Prudden, and was probably baptised at Kings Walden in Hertfordshire on 8 February 1617/8. Her mother may have been Sibil Mitchell. Ann married Samuel Coley at Milford on 14 February 1640/1 and died there in October 1689. Her will of February 1688/9 names her children Peter, Samuel, Thomas, Sarah Baldwin, Abilene Chapin, Mary and Hannah.

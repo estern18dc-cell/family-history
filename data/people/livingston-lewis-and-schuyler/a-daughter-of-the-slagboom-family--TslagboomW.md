@@ -8,4 +8,4 @@ link to child: likely
 x-bc: ["517"]
 ---
 
-Wife of Hendrik De Boog. The printed source gives her surname and no forename.
+A daughter of the Slagboom family, whose first name is not known, was the wife of Hendrik De Boog.

@@ -9,4 +9,4 @@ link to child: proved
 x-bc: ["279","116"]
 ---
 
-Samuel’s second wife, the widow of Nehemiah Clapp of Hingham.
+Sarah Leavitt was born in 1659, the daughter of John Leavitt. She was the widow of Nehemiah Clapp of Hingham when she married Samuel Howe.

@@ -7,4 +7,4 @@ branch: f
 x-bc: ["434"]
 ---
 
-Son of the immigrant, and head of what the family genealogy calls the John line.
+John Mead was the son of William Mead, the immigrant, and head of the John branch of the Mead family.

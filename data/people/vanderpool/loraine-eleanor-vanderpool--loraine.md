@@ -9,4 +9,4 @@ link to child: proved
 x-bc: ["98","178","226","99"]
 ---
 
-Born in Newark on 5 August 1872. She married Shep in Trinity Church, Newark, in 1901.
+Loraine Eleanor Vanderpool was born in Newark on 5 August 1872. She married Sheppard “Shep” Homans Jr. in Trinity Church, Newark, in 1901.

@@ -9,4 +9,4 @@ link to child: proved
 x-bc: ["421"]
 ---
 
-Born at Durham in Connecticut on 5 December 1785, the son of James Robinson junior and Thankful Dimock, who had married in the same town nine months earlier. Three younger brothers follow him on the page — Henry in 1787, Israel in 1789 and James in 1791{719}.
+Samuel Robinson was born at Durham in Connecticut on 5 December 1785, the son of James Robinson junior and Thankful Dimock. He had three younger brothers: Henry, born in 1787, Israel in 1789 and James in 1791. {719} He married Ruth Camp and died in 1837.

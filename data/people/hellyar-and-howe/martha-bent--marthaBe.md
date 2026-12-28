@@ -9,4 +9,4 @@ link to child: proved
 x-bc: ["116","118"]
 ---
 
-Samuel Howe’s first wife.
+Martha Bent was the daughter of John and Martha Bent and the first wife of Samuel Howe. She died in 1680.

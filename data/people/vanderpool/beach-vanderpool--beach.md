@@ -10,4 +10,4 @@ x-bc: ["90","277","92"]
 x-q: 1
 ---
 
-Mayor of Newark from 1846 to 1848 and a founder of the Morris and Essex Railroad.
+Beach Vanderpool was mayor of Newark from 1846 to 1848 and a founder of the Morris and Essex Railroad. He married Susan Chambers Fisher.

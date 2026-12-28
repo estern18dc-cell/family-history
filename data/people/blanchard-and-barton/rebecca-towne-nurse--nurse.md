@@ -9,4 +9,4 @@ link to child: likely
 x-bc: ["120"]
 ---
 
-Sarah’s sister. Hanged at Salem on 19 July 1692.
+Rebecca Towne Nurse was the daughter of William Towne and Joanna Blessing, and the sister of Sarah Cloyce. She was hanged at Salem on 19 July 1692.

@@ -9,4 +9,4 @@ link to child: likely
 x-bc: ["124"]
 ---
 
-Sailed from Holland as a small child in 1636. Her second husband, Roeloff Swartwout, founded Kingston, New York.
+Eva Bradt sailed from Holland as a small child in 1636. She married first Anthony de Hooges. Her second husband, Roeloff Swartwout, founded Kingston, New York.

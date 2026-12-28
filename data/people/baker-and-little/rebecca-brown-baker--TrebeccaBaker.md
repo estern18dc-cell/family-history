@@ -9,4 +9,4 @@ link to child: likely
 x-bc: ["562"]
 ---
 
-Born 26 September 1823 in Franklin County, Missouri, died 16 November 1886 at Chamois and buried at Oakland Cemetery there, row 4 stone 10, with her husband at stone 11. Her birth in Franklin County in 1823 puts her family in the Davises' own county two generations before the Davises reached it. {562}
+Rebecca Brown Baker was born on 26 September 1823 in Franklin County, Missouri, the daughter of Thomas Hickman Baker and Mary “Polly” Little. She married Thomas Jefferson Mahon. She died on 16 November 1886 at Chamois and is buried beside her husband at Oakland Cemetery there. The Davis family came to Franklin County two generations after her birth. {562}

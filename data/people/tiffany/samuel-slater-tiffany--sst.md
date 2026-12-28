@@ -9,4 +9,4 @@ link to child: proved
 x-bc: ["99"]
 ---
 
-Merchant, then manager of the Merrimac Print Works at Lowell. Named for his father’s partner, Samuel Slater.
+Samuel Slater Tiffany was the son of Bela Tiffany and was named for his father’s partner, Samuel Slater. He was a merchant, then manager of the Merrimac Print Works at Lowell.

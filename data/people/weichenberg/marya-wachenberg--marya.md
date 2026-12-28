@@ -10,4 +10,4 @@ link to child: likely
 x-bc: ["1"]
 ---
 
-Born in house 38. She was three years younger than her husband Meyer. She appears to be both Nussen Lewek’s older sister and his mother-in-law, since Jewish law permits a man to marry his niece.
+Marya Wachenberg was born in house 38 in 1816. She was three years younger than her husband, Meyer Gutsztadt. She was probably both the older sister and the mother-in-law of Nussen Lewek Wachenberg, since Jewish law permits a man to marry his niece.

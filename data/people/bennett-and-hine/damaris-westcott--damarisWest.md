@@ -7,4 +7,4 @@ branch: b
 link to child: proved
 ---
 
-Wife of Governor Benedict Arnold and mother of Godsgift. {1000}
+Damaris Westcott was the wife of Governor Benedict Arnold and the mother of Godsgift. {1000}

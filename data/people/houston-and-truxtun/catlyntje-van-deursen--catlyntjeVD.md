@@ -7,4 +7,4 @@ branch: t
 link to child: likely
 ---
 
-Wife of Jacob Yselsteyn, named with him at four New York baptisms, and his administratrix at Perth Amboy in 1725. {1041}
+Catlyntje Van Deursen was the wife of Jacob Yselsteyn. Four of their children were baptised in New York, and in 1725 she administered his estate at Perth Amboy. {1041}

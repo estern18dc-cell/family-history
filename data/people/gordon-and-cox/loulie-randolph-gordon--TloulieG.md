@@ -9,4 +9,4 @@ link to child: likely
 x-bc: ["366"]
 ---
 
-Born at Atlanta — she swore to it herself in 1897, when she was seventeen and applying for a passport, and gave the date as 1 August 1880, a year earlier than this tree has carried. The Governor of Georgia vouched for her identity at the courthouse{685}. She married Walter Smith Thomson and was the mother of Loulie Josephine Thomson. She died on 2 September 1955 at Lower Merion in Montgomery County, Pennsylvania, under Pennsylvania state certificate 80579{686}.
+Loulie Randolph Gordon was born at Atlanta, the daughter of Walter Scott Gordon and Loulie McClendon. When she applied for a passport in 1897 she gave her birth date as 1 August 1880, though 1881 is also given, and the Governor of Georgia vouched for her identity at the courthouse. {685} She married Walter Smith Thomson and was the mother of Loulie Josephine Thomson. She died on 2 September 1955 at Lower Merion in Montgomery County, Pennsylvania. {686}

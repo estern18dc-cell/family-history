@@ -10,4 +10,4 @@ photo: szajna
 x-bc: ["3","1","180","300"]
 ---
 
-Born in Bieżuń, the son of Nussen Lewek’s first wife. He was about 13 when she died. We take him to be the Eliasz raising daughters in Drobin by 1871 and still there in 1901. Ancestry trees call him Yetta’s father, but her birth and marriage records rule that out.
+Eliasz Wachenberg was born in Bieżuń in 1844, the son of Nussen Lewek Wachenberg and his first wife, Itta Blima Osierowicz. He was about 13 when his mother died. He was probably the Eliasz who was raising daughters in Drobin by 1871 with his wife, Chana Chaia Minc, and was still there in 1901. If so, he was a half-brother of Yetta Weichenberg.

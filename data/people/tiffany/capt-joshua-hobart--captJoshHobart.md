@@ -7,4 +7,4 @@ branch: f
 link to child: proved
 ---
 
-Of Hingham, and a brother of its first minister, the Rev. Peter Hobart. He was Speaker of the Massachusetts House of Deputies in 1674. {1017}
+Capt. Joshua Hobart lived at Hingham and was a brother of its first minister, the Rev. Peter Hobart. He was Speaker of the Massachusetts House of Deputies in 1674. {1017}

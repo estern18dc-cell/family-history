@@ -10,4 +10,4 @@ link to child: likely
 x-bc: ["1"]
 ---
 
-Named in his daughter Fajgl’s death record. The author of the Drobin study thinks he was Rabbi Jonathan Ajbeszyc of Drobin, by tradition a nephew of the famous Rabbi Jonathan Eybeschütz. Neither step is proved.
+Jonas of Drobin was born about 1720 and died about 1768. He was the husband of Dwojra and the father of Fajgl. He may have been Rabbi Jonathan Ajbeszyc of Drobin, by tradition a nephew of the famous Rabbi Jonathan Eybeschütz.

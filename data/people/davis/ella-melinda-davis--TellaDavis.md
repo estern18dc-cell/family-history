@@ -7,4 +7,4 @@ branch: dv
 link to child: likely
 ---
 
-The eldest, born 10 February 1883 in Missouri and dead 31 January 1951. Melinda for her grandmother Anna Malinda Speas. She married a Diehl. {555}
+Ella Melinda Davis was born in Missouri on 10 February 1883, the eldest child of Levi J. Davis and Mattie Jane Mahon. Her middle name came from her grandmother, Anna Malinda Speas. She married a Mr. Diehl and died on 31 January 1951. {555}

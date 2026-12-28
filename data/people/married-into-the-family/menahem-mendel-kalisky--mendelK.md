@@ -9,4 +9,4 @@ link to child: likely
 x-bc: ["1"]
 ---
 
-Born in Sierpc, where Dwojra’s distant cousin was the rabbi. He died in German-occupied Piotrków in October 1941, by Geni’s account.
+Menahem Mendel Kalisky was born about 1865 in Sierpc, where a distant cousin of his wife, Dwojra, was the rabbi. He is said to have died in German-occupied Piotrków in October 1941.

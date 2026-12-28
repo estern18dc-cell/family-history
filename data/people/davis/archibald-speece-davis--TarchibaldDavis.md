@@ -7,4 +7,4 @@ branch: dv
 link to child: likely
 ---
 
-Born 4 May 1894 at Berger and dead 2 March 1948 at Kansas City. His middle name is his grandmother’s surname Speas, spelt as it sounded — the same thing his brother Raymond carried as Speed. Those two middle names are the best internal evidence that this Missouri family really is descended from the Speas family of the Yadkin. {555}
+Archibald Speece Davis was born on 4 May 1894 at Berger, Missouri, the son of Levi J. Davis and Mattie Jane Mahon. His middle name was his grandmother’s surname, Speas, spelt as it sounded. His brother Raymond carried the same name as Speed. He died on 2 March 1948 at Kansas City. {555}

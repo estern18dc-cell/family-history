@@ -9,4 +9,4 @@ link to child: likely
 x-bc: ["521"]
 ---
 
-Richard Swan had two wives and both were named Ann, which is a standing trap in this family. The Rowley deaths bury one on 4 April 1658 and another on 23 July 1678. This is the first, the mother of his children. The second, who died in 1678, had been married twice before, to a Hopkinson and a Trumble — so the surname Trumble, which is sometimes attached to the earlier wife, belongs to the later one and not to her. Her own surname is unknown.
+Ann Swan was the first wife of Richard Swan of Rowley and the mother of his children. She was buried at Rowley on 4 April 1658. Her maiden name is not known. Richard’s second wife was also named Ann.

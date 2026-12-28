@@ -7,4 +7,4 @@ branch: a
 link to child: likely
 ---
 
-Of Portbury and Clevedon in Somerset. The pedigree marries him to “Apolyn, d. of Richard Leversedg,” and his will is said to name her and their son Richard — said, because the wills are reported at second hand from the <i>Heraldic Journal</i> and no one quotes where they are recorded. {1030,1031}
+John Lowle lived at Portbury and Clevedon in Somerset. He married Apolyn, the daughter of Richard Leversedge, and his will is said to name her and their son Richard. {1030,1031}

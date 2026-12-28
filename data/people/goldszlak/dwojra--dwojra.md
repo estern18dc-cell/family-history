@@ -10,4 +10,4 @@ link to child: likely
 x-bc: ["1"]
 ---
 
-Named in the death records of two of her children, Fajgl and Eyzyk. One of them adds that she was the daughter of Jacob.
+Dwojra was the wife of Jonas of Drobin and the mother of Fajgl and Eyzyk. Her father was called Jacob.

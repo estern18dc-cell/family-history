@@ -7,4 +7,4 @@ branch: k
 x-bc: ["508"]
 ---
 
-Married Thomas Stanton the younger in 1658; both were of Stonington. She died on 19 December 1701, eight months after the wedding of her son William.
+Sarah Denison of Stonington married Thomas Stanton the younger, also of Stonington, in 1658. She died on 19 December 1701, eight months after the wedding of her son William.

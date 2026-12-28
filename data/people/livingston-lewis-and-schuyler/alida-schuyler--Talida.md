@@ -9,4 +9,4 @@ link to child: proved
 x-bc: ["107","131"]
 ---
 
-A trader and manager in her own right. She was the widow of Robert’s employer, Nicholas Van Rensselaer.
+Alida Schuyler was a trader and manager in her own right. She was the widow of Nicholas Van Rensselaer when she married Robert Livingston, who had been his employee.

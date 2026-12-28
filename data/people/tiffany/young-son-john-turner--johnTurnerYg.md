@@ -8,4 +8,4 @@ branch: f
 link to child: proved
 ---
 
-The second of Humphrey Turner’s two sons named John — “so named probably at request of a godfather,” Deane guessed — and called “young son John” in his father’s will to tell them apart. He married Ann James on 25 April 1649 and had, among others, Philip in 1673. {1014,1015}
+John Turner was the second of Humphrey Turner’s two sons named John, “so named probably at request of a godfather,” and was called “young son John” in his father’s will to tell them apart. He married Ann James on 25 April 1649. Their children included Philip, born in 1673. He died in 1687. {1014,1015}

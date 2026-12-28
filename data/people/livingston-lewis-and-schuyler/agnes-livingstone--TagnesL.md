@@ -9,4 +9,4 @@ link to child: proved
 x-bc: ["417"]
 ---
 
-Her father is named in her brother John Livingstone’s own autobiography, which is as good a source as this generation offers: Alexander Livingston, portioner of Falkirk.
+Agnes Livingstone was the daughter of Alexander Livingston, portioner of Falkirk, and the wife of the Rev. William Livingstone.

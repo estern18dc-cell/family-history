@@ -7,4 +7,4 @@ branch: k
 link to child: likely
 ---
 
-Of Brimfield, and one of its original proprietors. This tree had said he could not be found in any record, and that was wrong: the town’s printed vital records enter six children to “Joshua and Ann” between 1726 and 1745, beginning with “Ann, d. Joshua and Ann, Aug. 30, 1726,” and bury him on “Mar. 2, 1776, a. 89.” His own parents are a real dead end. Brimfield’s historian found four Shaws among the first proprietors — David, Samuel, Joshua and Seth — “evidently members of the same family, but whose precise relationship the records do not enable us to give.” {1010,1006}
+Joshua Shaw was born about 1687 and was one of the original proprietors of Brimfield. Three other Shaws, David, Samuel and Seth, were among the first proprietors with him and were evidently of the same family. He and his wife Ann had six children there between 1726 and 1745, beginning with a daughter Ann, born on 30 August 1726. He was buried on 2 March 1776, aged eighty-nine. {1010,1006}

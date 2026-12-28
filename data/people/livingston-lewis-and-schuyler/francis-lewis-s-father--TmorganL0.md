@@ -9,4 +9,4 @@ link to child: likely
 x-bc: ["108"]
 ---
 
-Not in fact named in any source read here. A clergyman of the established church at Llandaff in Glamorgan, who died while his son was four or five{680}. The name “Morgan Lewis of Newport” came into this tree from Wikipedia; Sanderson, writing while the signer’s own son Governor Morgan Lewis was alive, gives no name and puts the family at Llandaff, and the Lewis family’s own published biography of 1877 names neither parent. Treat the name as unsupported.
+Francis Lewis’s father, whose first name is not known, was a clergyman of the established church at Llandaff in Glamorgan. He married a Miss Pettingal and died when his son was four or five. {680}

@@ -7,4 +7,4 @@ branch: k
 link to child: likely
 ---
 
-Wife of John Bounds of Sutton and mother of the Ruth born there in 1726. {1011}
+Eunice Bounds was the wife of John Bounds of Sutton and the mother of a Ruth born there in 1726. {1011}

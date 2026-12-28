@@ -7,4 +7,4 @@ branch: b
 link to child: likely
 ---
 
-Named by Jacobus as the father of Sybil. Not carried further here. {998}
+Edward Collins of Cambridge was the husband of Martha and the father of Sybil. {998}

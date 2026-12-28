@@ -9,4 +9,4 @@ link to child: proved
 x-bc: ["138","268"]
 ---
 
-Daughter of a Boston tailor. She married Benjamin in Dorchester in 1764.
+Susannah Gray was born about 1736, the daughter of Joseph Gray, a Boston tailor, and Rebecca West. She married Benjamin Homans in Dorchester in 1764.

@@ -7,4 +7,4 @@ branch: l
 link to child: likely
 ---
 
-Married Cornelius Beekman at Cologne. Holgate prints her death as 4 December 1506, which is plainly a misprint for 1606. {616}
+Christiana Huygens married Cornelius Beekman at Cologne. She probably died on 4 December 1606. {616}

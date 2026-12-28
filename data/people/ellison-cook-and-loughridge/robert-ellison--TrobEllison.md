@@ -9,4 +9,4 @@ link to child: likely
 x-bc: ["576"]
 ---
 
-Born 23 January 1770 in County Tyrone, died 15 May 1839 at Manchester, Adams County, Ohio, buried at Nixon Chapel Cemetery. {576} A county history of 1900 adds what the stones do not: he was John’s <b>third</b> son, he served as a soldier in the War of 1812, and he and Rebecca Lockhart had ten children{735}.
+Robert Ellison was born in County Tyrone on 23 January 1770, the third son of John Ellison. He served as a soldier in the War of 1812, and he and his wife, Rebecca Lockhart, had ten children. {735} He died at Manchester, Adams County, Ohio, on 15 May 1839 and is buried at Nixon Chapel Cemetery. {576}

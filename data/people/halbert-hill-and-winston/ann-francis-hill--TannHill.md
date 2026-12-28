@@ -8,4 +8,4 @@ branch: hb
 link to child: likely
 ---
 
-Born in 1787 and dead in 1830. {532}
+Ann Francis Hill was born in 1787, the daughter of Robert Hill and Martha Halbert. She married Thomas L. Davis and died in 1830. {532}

@@ -10,4 +10,4 @@ link to child: proved
 x-bc: ["131"]
 ---
 
-The family surname came from her.
+Geertruyt Philips Van Schuylder was the wife of Pieter Tjercks. The Schuyler family took its surname from her.

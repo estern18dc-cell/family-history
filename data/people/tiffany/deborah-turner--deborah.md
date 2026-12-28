@@ -9,4 +9,4 @@ link to child: proved
 x-bc: ["99"]
 ---
 
-Born in Oxford, Massachusetts. She married Bela in 1812.
+Deborah Turner was born in Oxford, Massachusetts, the daughter of Joshua Turner and Eunice James. She married Bela Tiffany in 1812.

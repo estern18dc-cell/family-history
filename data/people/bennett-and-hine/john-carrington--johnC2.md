@@ -8,4 +8,4 @@ branch: b
 link to child: proved
 ---
 
-Born at New Haven on 10 July 1692, the doctor’s eldest son, and settled at Woodbridge — the parish then called Amity — where he died in 1757{836}. He married Deborah Thomas, daughter of Joseph and Abigail (Preston) Thomas and widow of Abraham Hotchkiss, and had at least six children baptized at the New Haven First Church, of whom Elizabeth was the second{836}.
+John Carrington was born at New Haven on 10 July 1692, the eldest son of Dr. Peter Carrington and Ann Wilmot. He settled at Woodbridge, then the parish of Amity, and died there in 1757. He married Deborah Thomas, daughter of Joseph and Abigail (Preston) Thomas and widow of Abraham Hotchkiss. They had at least six children baptized at the New Haven First Church, of whom Elizabeth was the second. {836}

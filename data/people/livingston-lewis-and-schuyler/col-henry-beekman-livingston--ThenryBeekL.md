@@ -8,4 +8,4 @@ branch: l
 x-bc: ["463"]
 ---
 
-Colonel of the Fourth New York Line, who fought at Saratoga.
+Henry Beekman Livingston, a brother of Gertrude Livingston, was colonel of the Fourth New York Line and fought at Saratoga. He died in 1831.

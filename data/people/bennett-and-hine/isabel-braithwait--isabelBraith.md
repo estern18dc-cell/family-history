@@ -7,4 +7,4 @@ branch: b
 link to child: likely
 ---
 
-Named in brackets by Jacobus as the wife of Adam Preston of Giggleswick. {998}
+Isabel Braithwait was probably the wife of Adam Preston of Giggleswick. {998}

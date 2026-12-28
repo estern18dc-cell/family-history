@@ -8,4 +8,4 @@ branch: f
 link to child: proved
 ---
 
-Daughter of Jonathan Brewster and granddaughter of the Elder, married to John Turner senior at Scituate in 1645. Through her this family descends from a passenger in the Mayflower. {1014}
+Mary Brewster was the daughter of Jonathan Brewster and granddaughter of Elder William Brewster, who came in the Mayflower. She married John Turner senior at Scituate in 1645. {1014}

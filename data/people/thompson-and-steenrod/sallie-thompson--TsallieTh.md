@@ -9,4 +9,4 @@ link to child: proved
 x-bc: ["364"]
 ---
 
-She married S. B. Bushfield and moved to Colorado.{364}
+Sallie Thompson was a daughter of Judge George Western Thompson. She married S. B. Bushfield and moved to Colorado. {364}

@@ -7,4 +7,4 @@ branch: a
 link to child: likely
 ---
 
-Father of Percival, according to a pedigree in a seventeenth-century herald-painter’s manuscript that ends “Percivall Lowle 1591, in New England 1639.” His wife is shown only as a daughter of a Percivall, and the family historians admit they “do not find upon what authority” she has been made a daughter of Edmund Percival of Weston-in-Gordano. {1030,1031}
+Richard Lowle of Somerset was probably the son of John Lowle and Apolyn Leversedge and the father of Percival Lowle, who went to New England in 1639. His wife was the daughter of a man named Percivall, who may have been Edmund Percival of Weston-in-Gordano. {1030,1031}

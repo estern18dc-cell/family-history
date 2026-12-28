@@ -9,4 +9,4 @@ link to child: proved
 x-bc: ["255"]
 ---
 
-Of Antwerp.
+Maria Gheudinx-Botens lived in Antwerp and was the wife of Andries Melyn.

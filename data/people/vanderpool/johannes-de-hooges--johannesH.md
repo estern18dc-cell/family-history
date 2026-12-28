@@ -10,4 +10,4 @@ x-bc: ["87","134","282"]
 x-q: 1
 ---
 
-Of Ulster County, New York. Probably the Johannes named as Eva’s son in 1657.
+Johannes de Hooges lived in Ulster County, New York. He was probably the Johannes named as Eva Bradt’s son in 1657. He married Margarita Post.

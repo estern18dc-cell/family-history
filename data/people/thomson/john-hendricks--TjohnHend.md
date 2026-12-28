@@ -7,4 +7,4 @@ branch: tm
 x-bc: ["472"]
 ---
 
-Of Indiana. Married Jane Thomson.
+John Hendricks lived in Indiana. He married Jane Thomson.

@@ -7,4 +7,4 @@ branch: f
 link to child: proved
 ---
 
-Wife of Joseph Stetson; the genealogy gives her no surname. {1018}
+Prudence was the wife of Joseph Stetson. Her maiden name is unknown. {1018}

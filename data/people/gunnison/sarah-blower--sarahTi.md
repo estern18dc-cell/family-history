@@ -10,4 +10,4 @@ link to child: proved
 x-bc: ["378","380","381"]
 ---
 
-Born at Sudbury in Suffolk and already the widow of Henry Lynn when she married Hugh in May 1647. She married twice more after him. She is the ancestor of this line — Elihu was her son, not the first wife’s. She was long called Sarah Tilly, because in 1660 she spoke of her “father Tilly”; he was in fact her stepfather, her mother Alice having remarried a Tilley after Thomas Blower died. Her own father was Thomas Blower of Sudbury.
+Sarah Blower was born at Sudbury in Suffolk about 1619, the daughter of Thomas Blower and Alice Frost. She was already the widow of Henry Lynn when she married Hugh Gunnison in May 1647, and Elihu was their son. She married twice more after Hugh’s death. In 1660 she spoke of her “father Tilly”, who was her stepfather, her mother having remarried after Thomas Blower died.

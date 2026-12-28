@@ -9,4 +9,4 @@ link to child: proved
 x-bc: ["99"]
 ---
 
-Superintendent of Samuel Slater’s Pawtucket mill, called the first in the country to spin cotton by water power. Then Slater’s partner, then a New York merchant.
+Bela Tiffany was superintendent of Samuel Slater’s Pawtucket mill, called the first in the country to spin cotton by water power. He later became Slater’s partner, and then a New York merchant.

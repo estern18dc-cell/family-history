@@ -9,4 +9,4 @@ link to child: proved
 x-bc: ["396"]
 ---
 
-Married Robert Bent on 13 October 1589. She followed her son to New England at over seventy and died at sea in the summer of 1639, aboard the Jonathan within sight of Boston. Her parents are not recorded, and neither the Weyhill register entries nor her husband’s will of 1631 names her kin — that will does not even name her, leaving “rest of goods to wife (not mentioned by name).” One caution about her death: the same book that has her dying aboard the Jonathan outside Boston harbour in 1639 also has her daughter Agnes sailing on that ship and dying fifteen days out. Two women of the same name dying on one voyage may well be one record split in two, and the point was not resolved.
+Agnes Gosling married Robert Bent on 13 October 1589. He died in 1631, and she followed their son John to New England when she was over seventy. She died at sea in the summer of 1639 aboard the Jonathan, within sight of Boston. Her daughter Agnes is also said to have died on that voyage, fifteen days out, though the two accounts may describe one death.

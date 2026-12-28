@@ -8,4 +8,4 @@ branch: f
 x-bc: ["508"]
 ---
 
-Born in 1638, the eldest son of Thomas Stanton the interpreter, and died on 11 April 1718. He married Sarah Denison in 1658, and she outlived their son William’s marriage by seven months.
+Thomas Stanton Jr. was born in 1638, the eldest son of Thomas Stanton the interpreter and Anna Lord. He married Sarah Denison in 1658. She lived until seven months after the marriage of their son William. Thomas died on 11 April 1718.

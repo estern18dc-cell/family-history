@@ -9,4 +9,4 @@ link to child: proved
 x-bc: ["291","292"]
 ---
 
-Born in St. Louis. He served in the Union Army.
+Edward Homans was born in St. Louis in 1843, the son of Isaac Smith Homans and Sarah Ann Sheppard. He served in the Union Army.

@@ -8,4 +8,4 @@ branch: mk
 x-bc: ["37","176","40","303","51","52"]
 ---
 
-A dress designer who led the Markusfelds to America, bringing her brother of 14. She became a citizen in 1927 and went back to Poland in 1934. After Marcia’s death she gave Laurence a home, and he was with her again in 1950.
+Theresa “Tissa” Markusfeld was born in 1891. She was a dress designer who led the Markusfelds to America, bringing her brother of 14. She became a citizen in 1927 and went back to Poland in 1934. After her sister Marcia’s death she gave Laurence a home, and he was with her again in 1950. She died in 1965.

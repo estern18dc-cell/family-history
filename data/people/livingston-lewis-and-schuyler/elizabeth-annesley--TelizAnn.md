@@ -9,4 +9,4 @@ link to child: proved
 x-bc: ["108"]
 ---
 
-Seized by British troops in 1776 and held until she was exchanged for two Loyalists’ wives. The ordeal broke her health.
+Elizabeth Annesley was the wife of Francis Lewis. British troops seized her in 1776 and held her until she was exchanged for the wives of two Loyalists. The ordeal broke her health, and she died in 1779.

@@ -7,4 +7,4 @@ branch: gq
 link to child: proved
 ---
 
-Daughter of Robert Pennell “of Chester creek”, married at Concord in 1689. Pennell blood enters this family twice over, her father being also the father of the Hannah Pennell who married into the Sharpless line three years later{746}.
+Ann Pennell was a daughter of Robert Pennell “of Chester creek”. She married Benjamin Mendenhall at Concord in 1689. Her father was also the father of the Hannah Pennell who married into the Sharpless family three years later. {746}

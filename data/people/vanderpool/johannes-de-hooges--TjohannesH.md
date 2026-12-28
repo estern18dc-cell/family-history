@@ -7,4 +7,4 @@ branch: v
 x-bc: ["413"]
 ---
 
-Of Amsterdam. Named with his wife at the baptism of their son Antonius on 14 December 1620, and three older daughters are indexed to the same couple from 1614, 1616 and 1619{691}.
+Johannes de Hooges lived in Amsterdam with his wife, Maria Tijron. Their son Antonius was baptised on 14 December 1620, after three older daughters in 1614, 1616 and 1619. {691}

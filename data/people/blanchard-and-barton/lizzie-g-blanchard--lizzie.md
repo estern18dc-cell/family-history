@@ -9,4 +9,4 @@ link to child: proved
 x-bc: ["154","183","171","193"]
 ---
 
-Born 2 August 1857. She married Samuel on Christmas Day 1878 and raised four children in Palmer. She outlived him.
+Lizzie G. Blanchard was born on 2 August 1857, the daughter of John D. Blanchard and Elizabeth Merrick. She married Samuel H. Hellyar on Christmas Day 1878 and raised four children in Palmer. She outlived him.

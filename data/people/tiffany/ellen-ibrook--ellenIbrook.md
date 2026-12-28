@@ -7,4 +7,4 @@ branch: f
 link to child: proved
 ---
 
-Wife of Capt. Joshua Hobart of Hingham. {1017}
+Ellen Ibrook was the wife of Capt. Joshua Hobart of Hingham. {1017}

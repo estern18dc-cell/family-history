@@ -9,4 +9,4 @@ link to child: proved
 x-bc: ["83","84"]
 ---
 
-Daughter of the Commodore. She married John Houston on 18 October 1825.
+Gertrude Parker Truxtun was born in 1804, the daughter of Commodore Thomas Truxtun. She married John Hopkins Houston on 18 October 1825.

@@ -10,4 +10,4 @@ link to child: likely
 x-bc: ["1"]
 ---
 
-She was a baby when her father died. She married Shaul Korewa, whom Geni says died about 1942.
+Tauba Korewa was a baby when her father, Naftali Mendel Guter, died. She married Shaul Korewa, who is said to have died about 1942.

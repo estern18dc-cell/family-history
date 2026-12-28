@@ -9,4 +9,4 @@ link to child: proved
 x-bc: ["394","411"]
 ---
 
-Born at Rowley on 4 February 1680 to James and Rebekah, and married there to Ruth Nelson on 6 April 1704. His will was proved on 14 March 1757 and left property to his daughter Rebecca, who had married Daniel Tenney.
+Samuel Dickinson was born at Rowley on 4 February 1680, the son of James and Rebekah Dickinson, and married Ruth Nelson there on 6 April 1704. His will, proved on 14 March 1757, left property to his daughter Rebecca, the wife of Daniel Tenney.

@@ -9,4 +9,4 @@ link to child: proved
 x-bc: ["99"]
 ---
 
-Born in New York on 10 April 1815. She married in 1842.
+Isabella Eliza Mead was born in New York on 10 April 1815. She married Samuel Slater Tiffany in 1842.

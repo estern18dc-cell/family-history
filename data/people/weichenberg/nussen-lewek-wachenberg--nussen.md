@@ -9,4 +9,4 @@ branch: wb
 x-bc: ["2","3","1"]
 ---
 
-A trader in Drobin who could not write. His first wife died early in 1858 and he married Chaia the same year. On our reading she was his own sister’s daughter. He was 51 when he registered Yetta’s birth, and dead by the time she married in 1896.
+Nussen Lewek Wachenberg was a trader in Drobin who could not write. His first wife, Itta Blima Osierowicz, died early in 1858, and he married Chaia Gutsztadt the same year. She was probably his own sister’s daughter. He was 51 when he registered the birth of his daughter Yetta, and had died by the time she married in 1896.

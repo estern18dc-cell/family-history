@@ -9,6 +9,6 @@ link to child: proved
 x-bc: ["116"]
 ---
 
-Born at Sudbury about 1697 and the one who moved the family west: on 18 June 1719, at twenty-two, he bought a sixty-acre home lot at Brookfield from Capt. Henry Dwight{976}. He married Lydia Woolcott on 23 April 1724, and after her death about 1750 married Mary Deland, who was thirty-three years younger than he was and survived to marry again.
+Ebenezer Howe was born at Sudbury about 1697, the son of Samuel Howe and Sarah Leavitt. On 18 June 1719, at twenty-two, he bought a sixty-acre home lot at Brookfield from Capt. Henry Dwight and moved the family west. {976} He married Lydia Woolcott on 23 April 1724. After her death about 1750 he married Mary Deland, who was thirty-three years younger than he was and survived to marry again.
 
-He made his will on 30 June 1753 and it was proved four days later, naming sons Samuel, Charles, Joseph and Benjamin, daughters Lucy Henshaw, Lydia, Sarah and Mary, and then sons Nehemiah and Ebenezer{977}. The book gives his death as 31 June 1753, which is a day that does not exist; the will of the 30th and the probate of 4 July put it between those two dates.
+He made his will on 30 June 1753 and died within days, for it was proved on 4 July. It named his sons Samuel, Charles, Joseph, Benjamin, Nehemiah and Ebenezer, and his daughters Lucy Henshaw, Lydia, Sarah and Mary. {977}

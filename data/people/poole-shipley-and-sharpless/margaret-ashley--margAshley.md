@@ -7,4 +7,4 @@ branch: gq
 link to child: proved
 ---
 
-Of Wich Malbank — the modern Nantwich — married in 1611 and buried at Wybunbury on 21 January 1643-4 as “Margaret, the wife of Jeffrey Sharples”{745}.
+Margaret Ashley came from Wich Malbank, the modern Nantwich, and married Jeffrey Sharples in 1611. She was buried at Wybunbury on 21 January 1643-4. {745}

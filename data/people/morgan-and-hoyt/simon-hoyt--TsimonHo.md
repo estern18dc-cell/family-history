@@ -9,4 +9,4 @@ link to child: likely
 x-bc: ["503"]
 ---
 
-The immigrant of the family, named among the settlers of Charlestown in 1628/9 and afterwards at Dorchester, Scituate, Windsor, Fairfield and Stamford. His own parents are not established: the 1871 genealogy gives him none and attempts no English pedigree, and the names that circulate for them rest on nothing in print.
+Simon Hoyt was born about 1590 and was the immigrant of the family. He was among the settlers of Charlestown in 1628/9 and afterwards lived at Dorchester, Scituate, Windsor, Fairfield and Stamford. He died in 1657.

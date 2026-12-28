@@ -8,4 +8,4 @@ branch: l
 x-bc: ["468"]
 ---
 
-Sheriff of Clackmannan in 1352, and of Kerse in Stirlingshire. He married, as her second husband, Marjory Stirling, daughter and heiress of John Stirling of Carse, and they had a charter of those lands in 1357; he was dead before October 1382. Three of his sons — Walter, Malcolm and William — were killed by the Drummonds before 1360, which is what the agreement of that year between the two families was made to settle. His daughter’s name has not survived, but her sons founded three branches of the Livingston family. {583}
+John Menteith of Kerse, in Stirlingshire, was the son of Sir Walter Menteith of Rusky and was Sheriff of Clackmannan in 1352. He was the second husband of Marjory Stirling, daughter and heiress of John Stirling of Carse, and they had a charter of those lands in 1357. Three of his sons, Walter, Malcolm and William, were killed by the Drummonds before 1360, and the two families made an agreement that year to settle the feud. A daughter married Sir John Livingston of Callendar. John was dead before October 1382. {583}

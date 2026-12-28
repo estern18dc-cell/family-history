@@ -9,4 +9,4 @@ link to child: proved
 x-bc: ["155","262","263"]
 ---
 
-Born in Baltimore on 19 January 1805. She died in Concord, New Hampshire.
+Sarah Ann Sheppard was born in Baltimore on 19 January 1805, the daughter of Thomas Sheppard and Nancy Weary. She died in Concord, New Hampshire.

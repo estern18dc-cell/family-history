@@ -10,4 +10,4 @@ photo: mbeekman
 x-bc: ["137","130"]
 ---
 
-Heiress to vast lands in Dutchess and Ulster counties. The British burned Clermont in 1777, and she rebuilt it.
+Margaret Beekman was heiress to vast lands in Dutchess and Ulster counties and married Judge Robert R. Livingston. The British burned Clermont in 1777, and she rebuilt it. She died in 1800.

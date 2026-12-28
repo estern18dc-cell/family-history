@@ -8,4 +8,4 @@ branch: gq
 link to child: proved
 ---
 
-Born at Concord in the twelfth month of 1724, the daughter of Benjamin Mendenhall, a Quaker minister, and Lydia Roberts, and married to Benjamin Sharpless at Concord in 1746. She outlived him by twenty-seven years and died in 1812, in her eighty-eighth year{744,746}.
+Martha Mendenhall was born at Concord in the twelfth month of 1724, the daughter of Benjamin Mendenhall, a Quaker minister, and Lydia Roberts. She married Benjamin Sharpless at Concord in 1746. She outlived him by twenty-seven years and died in 1812, in her eighty-eighth year. {744,746}

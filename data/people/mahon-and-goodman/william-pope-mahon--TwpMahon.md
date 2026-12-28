@@ -9,4 +9,4 @@ link to child: likely
 x-bc: ["563"]
 ---
 
-Born 22 March 1796, died 1871, buried at Clark-Mahan Cemetery, Linn, Osage County, Missouri. {563}
+William Pope Mahon was born on 22 March 1796, the son of Thomas Delaware Mahon. He died in 1871 and was buried at Clark-Mahan Cemetery, Linn, Osage County, Missouri. {563}

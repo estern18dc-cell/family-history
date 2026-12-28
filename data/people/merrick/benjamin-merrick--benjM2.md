@@ -9,4 +9,4 @@ link to child: proved
 x-bc: ["125"]
 ---
 
-Of Brimfield, born about 1753. His gravestone says he died on 25 October 1811 “in his 59th year”{776}. Mary Mann was his first wife; a second, Levina, was buried beside him, dying on 6 June 1837 at seventy-seven{776}. Nothing of the Mann marriage is in the Brimfield register, which has no Mann of that generation at all, so it was made in another town{776}.
+Benjamin Merrick of Brimfield was born about 1753, the son of Benjamin Merrick. Mary Mann was his first wife. He died on 25 October 1811, “in his 59th year”. His second wife, Levina, died on 6 June 1837 at seventy-seven and was buried beside him. {776}

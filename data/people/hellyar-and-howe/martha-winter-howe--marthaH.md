@@ -9,4 +9,4 @@ link to child: proved
 x-bc: ["115"]
 ---
 
-She died at 92, the oldest person in Warren and the oldest member of its church. Her husband’s first name is not proved.
+Martha Winter Howe was born in 1822, the daughter of Eliphalet Howe and Susanna Winter. She died in 1914 at 92, the oldest person in Warren and the oldest member of its church.

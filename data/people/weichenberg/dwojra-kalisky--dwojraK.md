@@ -10,4 +10,4 @@ link to child: likely
 x-bc: ["1"]
 ---
 
-Born in Drobin, six years before Yetta. She married Mendel Kalisky there in 1890 and lived until 1938. Her descendants built the Geni page that also names Yetta.
+Dwojra Kalisky was born in Drobin in 1866, and was probably an elder sister of Yetta Weichenberg. She married Mendel Kalisky there in 1890 and died in 1938.

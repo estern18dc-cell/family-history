@@ -9,4 +9,4 @@ link to child: proved
 x-bc: ["242","458"]
 ---
 
-Robert’s second wife. Her surname is not recorded and cannot be got from the probate: both Bond and Savage print her with a blank, and the will names no kinsman of hers — only a daughter, a son-in-law, a son and two grandsons — so only a Middlesex deed naming her kindred would answer it. There is also a genuine muddle in the original record: the Watertown entry for the daughter born in April 1637 calls the mother Grace, but that was Elizabeth, who died the next year, and Savage says so — “by w. Eliz. in the rec. call. Grace, I suppose by mistake”. Bond’s own addenda also redate the will, from 1688 and 1689 to 1683 and 1687. {601}
+Grace Jennison was the second wife of Robert Jennison of Watertown, whose first wife, Elizabeth, died the year after bearing a daughter in April 1637. Grace’s maiden name is not known. She died in 1686. {601}

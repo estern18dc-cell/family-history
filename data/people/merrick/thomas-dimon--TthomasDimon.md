@@ -8,4 +8,4 @@ link to child: likely
 x-bc: ["502"]
 ---
 
-Named in the Fairfield genealogy as the father of Moses Dimon who died in 1684. Nothing is recorded above him.
+Thomas Dimon was the father of the Moses Dimon of Fairfield who died in 1684.

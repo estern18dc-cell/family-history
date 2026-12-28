@@ -9,4 +9,4 @@ link to child: likely
 x-bc: ["1"]
 ---
 
-Said to be 83 when he died in 1820. A son-in-law and a nephew reported the death. No record says outright that Leyzor was his son. That rests on Leyzor’s father being called Mosze, and on the shared surname.
+Mosze, son of Icyk, was born about 1740, the son of Icyk and Brajna, and married Hana. He was said to be 83 when he died in 1820. Leyzor Gutsztadt was probably his son.

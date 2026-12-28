@@ -10,4 +10,4 @@ x-bc: ["103","104"]
 x-q: 1
 ---
 
-Married Franklin Bennett on 24 November 1853 and had nine children. In March 1876 she lost her husband and a son in nine days.
+Almira Hine was the daughter of Anan Hine and Almira Marsh. She married Franklin Bennett on 24 November 1853 and had nine children. In March 1876 she lost her husband and a son in nine days.

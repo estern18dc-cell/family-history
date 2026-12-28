@@ -9,4 +9,4 @@ link to child: proved
 x-bc: ["107","256"]
 ---
 
-Daughter of a New York judge.
+Susan Smith was the daughter of a New York judge, William Smith, and married Robert James Livingston.

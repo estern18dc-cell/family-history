@@ -7,4 +7,4 @@ branch: st
 x-bc: ["16","299"]
 ---
 
-Joseph and Yetta’s youngest known son. The last digit of his birth year on his father’s petition is hard to read, so it could be 1911 or 1912.
+Benjamin Stern was born in 1911 or 1912, the youngest known son of Joseph Nathan Stern and Yetta Weichenberg.

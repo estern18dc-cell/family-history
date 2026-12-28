@@ -8,4 +8,4 @@ branch: f
 x-bc: ["434"]
 ---
 
-Of Greenwich, born 7 March 1746. His children ran Nehemiah 1766, Martha 1768, Nathaniel 1770, Peter 1772 and William 1774.
+Nathaniel Mead of Greenwich was born on 7 March 1746. He married Martha Brown. Their children were Nehemiah, born in 1766, Martha in 1768, Nathaniel in 1770, Peter in 1772 and William in 1774.

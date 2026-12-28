@@ -9,4 +9,4 @@ link to child: likely
 x-bc: ["573"]
 ---
 
-Jule's father, buried at Battle Creek, Michigan. He appears in his mother-in-law's 1918 obituary as “Mrs. J. M. Summers of Nevada, Mo.”, which places the family at Nevada in Vernon County, Missouri that year, between Kansas and Battle Creek. {573} He is not in the Calhoun County death results, so his 1932 Michigan record wants a statewide search.
+Joseph Michael Sommers was the son of Christopher Charles Sommers and Julia O’Sullivan. He married Leota Cook, and they were the parents of Jule Sommers. In 1918 the family was living at Nevada in Vernon County, Missouri. {573} He died in Michigan in 1932 and is buried at Battle Creek.

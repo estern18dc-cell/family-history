@@ -8,4 +8,4 @@ branch: b
 link to child: likely
 ---
 
-Born 27 August 1658 and dead on 23 April 1691, daughter “of Benedict & Damaris (Westcott) Arnold” — the governor. Her youngest son was given her father’s name. {1000}
+Godsgift Arnold was born on 27 August 1658, the daughter of Governor Benedict Arnold and Damaris Westcott. She married Jireh Bull, and their youngest son was given her father’s name. She died on 23 April 1691. {1000}

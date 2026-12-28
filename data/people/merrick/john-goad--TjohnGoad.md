@@ -9,4 +9,4 @@ link to child: proved
 x-bc: ["404"]
 ---
 
-A skinner of London. He married Abigail Downing at St Lawrence in February 1614/5 and their four children were baptised at St Helen Bishopsgate. What ties him to the Downings is not an inference but a will: his wife’s brother Nathaniel Downing, making his will in London in May 1616, left money “to my sister Abigail Goade, wife of John Goade, skinner, and to their sonne, John Goade”. He was dead between 1623 and December 1625, when his widow married again. {610}
+John Goad was a skinner of London. He married Abigail Downing at St Lawrence in February 1614/5, and their four children were baptised at St Helen Bishopsgate. In May 1616 his wife’s brother Nathaniel Downing left money by will “to my sister Abigail Goade, wife of John Goade, skinner, and to their sonne, John Goade”. He died between 1623 and December 1625, when his widow married again. {610}

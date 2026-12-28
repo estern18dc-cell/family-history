@@ -9,4 +9,4 @@ link to child: proved
 x-bc: ["419"]
 ---
 
-Married Goold Hoyt at Norwalk on 13 June 1765; the town record of the marriage survives, followed by the births of their children. The couple named a son Ebenezer Dimon Hoyt, which is the evidence for her father.
+Elizabeth Dimon was born in 1746, the daughter of Ebenezer Dimon and Mary Burr. She married Goold Hoyt at Norwalk on 13 June 1765, and they named one of their sons Ebenezer Dimon Hoyt. She died in 1834.

@@ -6,4 +6,4 @@ branch: k
 x-bc: ["495"]
 ---
 
-Second wife of Thomas Wheeler the elder of Cranfield, named in his will of 1627. Her surname is not recorded, and she was not the mother of his eldest son.
+Rebecca was the second wife of Thomas Wheeler the elder of Cranfield, who named her in his will of 1627. She was not the mother of his eldest son.

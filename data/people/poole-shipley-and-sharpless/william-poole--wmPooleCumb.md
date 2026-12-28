@@ -7,4 +7,4 @@ branch: gq
 link to child: likely
 ---
 
-Of Cumberland in England. He is given as the emigrant by the Wilmington Friends’ history of 1938, against Cope, who gives that part to his son. He stands here on that one source{749}.
+William Poole was from Cumberland in England and was married to Jeannott Twentyman. He may have been the member of the Poole family who emigrated to America, though it may instead have been his son. {749}

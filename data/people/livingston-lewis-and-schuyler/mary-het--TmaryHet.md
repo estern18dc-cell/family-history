@@ -9,4 +9,4 @@ link to child: proved
 x-bc: ["256","107"]
 ---
 
-Mother of fourteen. Her parents were Huguenots.
+Mary Het was the daughter of Huguenot parents. She married Judge William Smith and had fourteen children.

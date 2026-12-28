@@ -7,4 +7,4 @@ branch: f
 link to child: proved
 ---
 
-Wife of Elder William Brewster and a Mayflower passenger herself; she died at Plymouth in 1627. Her maiden name has never been established. {1014}
+Mary Brewster was the wife of Elder William Brewster and a Mayflower passenger herself. She died at Plymouth in 1627. Her maiden name is unknown. {1014}

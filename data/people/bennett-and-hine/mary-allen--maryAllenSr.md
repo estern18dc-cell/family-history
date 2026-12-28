@@ -7,4 +7,4 @@ branch: b
 link to child: likely
 ---
 
-Wife of Joshua Allen of Mansfield; the genealogy leaves her maiden name a blank. {1002}
+Mary Allen was the wife of Joshua Allen of Mansfield. Her maiden name is not known. {1002}

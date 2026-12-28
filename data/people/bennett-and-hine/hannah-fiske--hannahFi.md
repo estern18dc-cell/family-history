@@ -9,4 +9,4 @@ link to child: likely
 x-bc: ["241"]
 ---
 
-A doctor’s daughter.
+Hannah Fiske, a doctor’s daughter, married Jeremiah Peck in 1713.

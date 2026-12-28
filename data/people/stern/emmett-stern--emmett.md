@@ -9,4 +9,4 @@ living: yes
 x-bc: []
 ---
 
-The person this tree is built for. The two sides of the family meet here.
+Emmett Stern is one of Christopher and Bettina’s three children, with August and Finn.

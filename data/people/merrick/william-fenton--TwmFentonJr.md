@@ -9,4 +9,4 @@ link to child: proved
 x-bc: ["403"]
 ---
 
-Born in Ireland in 1716 and died at Brimfield on 14 November 1804, as his gravestone in the old burying ground at Wales records: “Mr. William Fenton DIED 14 NOV. 1804, Æ 88.” He and Anne had only two children, John and Timothy.
+William Fenton was born in Ireland in 1716, the son of William Fenton the settler. He and his wife, Anne Shaw, had two children, John and Timothy. He died at Brimfield on 14 November 1804, aged eighty-eight, and his gravestone stands in the old burying ground at Wales.

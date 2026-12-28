@@ -8,4 +8,4 @@ branch: b
 link to child: proved
 ---
 
-Of New Haven, dead in 1689. He married Sarah Thomas on 14 October 1658. {998}
+William Wilmot of New Haven was the son of Benjamin and Ann Wilmot. He married Sarah Thomas on 14 October 1658 and died in 1689. {998}

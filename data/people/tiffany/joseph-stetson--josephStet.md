@@ -8,4 +8,4 @@ branch: f
 link to child: proved
 ---
 
-Eldest son of the Cornet, born in June 1639. His will of 4 April 1722 calls a daughter Hannah Lincoln. {1018}
+Joseph Stetson was born in June 1639, the eldest son of Cornet Robert Stetson. His wife was named Prudence. His will of 4 April 1722 calls a daughter Hannah Lincoln. {1018}

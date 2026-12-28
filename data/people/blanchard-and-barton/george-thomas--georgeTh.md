@@ -6,4 +6,4 @@ branch: a
 link to child: likely
 ---
 
-Of Boston. He and his wife Rebecca had children entered in the town registers from 1681 to 1690 — Peter, Martha, George, Rebecca and Dorothy. Nothing further is recorded of him here. {598}
+George Thomas lived in Boston. He and his wife Rebecca had five children between 1681 and 1690: Peter, Martha, George, Rebecca and Dorothy. {598}

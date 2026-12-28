@@ -7,4 +7,4 @@ branch: b
 link to child: proved
 ---
 
-Wife of Edward Preston, entered in the New Haven deaths on 28 December 1690 only as “wife of Edward.” Her parents are not given. {998}
+Margaret Hurst was the wife of Edward Preston. She died in New Haven in December 1690. {998}

@@ -9,4 +9,4 @@ branch: go
 x-bc: ["1","10"]
 ---
 
-Daughter of Lewek and Fajgl of house 87. She had at least four children between 1816 and 1824 and lost one as a baby. Yetta, her granddaughter, was registered with the same name.
+Itta Cwyia Goldszlak was born about 1794, the daughter of Lewek and Fajgl, who lived at house 87 in Drobin. She married Josek Chaim Wachenberg and had at least four children between 1816 and 1824, one of whom died as a baby. Her granddaughter Yetta was given the same name.

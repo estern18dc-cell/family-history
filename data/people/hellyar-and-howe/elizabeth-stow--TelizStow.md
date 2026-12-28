@@ -8,4 +8,4 @@ link to child: proved
 x-bc: ["394"]
 ---
 
-Named in the Marlborough birth entries of her children.
+Elizabeth Stow was the wife of Samuel Stow of Marlborough, where their children were born.

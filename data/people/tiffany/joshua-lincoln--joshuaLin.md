@@ -8,4 +8,4 @@ branch: f
 link to child: proved
 ---
 
-A carpenter of Hingham, baptised 3 May 1645, constable and twice selectman, dead on 21 April 1694. He married Deborah Hobart on 20 April 1666. {1017}
+Joshua Lincoln, a carpenter of Hingham, was baptised on 3 May 1645. He served as constable and twice as selectman. He married Deborah Hobart on 20 April 1666 and died on 21 April 1694. {1017}

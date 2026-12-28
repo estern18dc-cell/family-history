@@ -9,4 +9,4 @@ link to child: proved
 x-bc: ["293"]
 ---
 
-Died in St. Louis as a baby.
+Frances Homans was the daughter of Isaac Smith Homans and Sarah Ann Sheppard. She died in St. Louis as a baby.

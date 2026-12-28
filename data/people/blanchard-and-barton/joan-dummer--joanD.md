@@ -9,4 +9,4 @@ link to child: likely
 x-bc: ["395"]
 ---
 
-A daughter of Thomas Dummer and niece of Richard and Stephen; she married Thomas Nelson at Rowley in February 1641/2. Her father’s English parish is disputed between Gloucestershire and Hampshire and is left open here.
+Joan Dummer was a daughter of Thomas Dummer and a niece of Richard and Stephen Dummer. Her father came from either Gloucestershire or Hampshire. She married Thomas Nelson at Rowley in February 1641/2.

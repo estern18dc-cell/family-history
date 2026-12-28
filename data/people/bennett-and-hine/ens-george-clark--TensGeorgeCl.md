@@ -8,4 +8,4 @@ branch: b
 x-bc: ["444"]
 ---
 
-Baptised at Milford on 30 April 1648, ensign of the Milford trainband from May 1693, and dead there on 19 July 1734 in his eighty-seventh year by his gravestone. He was the son of Dea. George Clark — which settles a question that had stood a long while, because Savage wrote that the deacon died “leav. no ch.” and was demonstrably wrong.
+Ens. George Clark was baptised at Milford on 30 April 1648, the son of Dea. George Clark. He married Deborah Gold. He was ensign of the Milford trainband from May 1693, and died there on 19 July 1734, in his eighty-seventh year.

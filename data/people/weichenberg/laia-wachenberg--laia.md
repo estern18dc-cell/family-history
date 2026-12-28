@@ -9,4 +9,4 @@ link to child: likely
 x-bc: ["1"]
 ---
 
-She was born and died in Drobin in the same year. Her birth was registered at her grandparents’ house, number 87.
+Laia Wachenberg was the daughter of Josek Chaim Wachenberg and Itta Cwyia Goldszlak. She was born at her grandparents’ house, number 87, in Drobin in 1822, and died there the same year.

@@ -8,4 +8,4 @@ branch: h
 link to child: likely
 ---
 
-Baptised at Salem in April 1639, daughter of Robert Lemon; she married Alexander Seers and, within months of his death, Stephen Searls. Her father’s will leaves “to my dafter seers” half a crown. {1034}
+Mary Lemon was baptised at Salem in April 1639, the daughter of Robert Lemon. She married Alexander Seers and, within months of his death, Stephen Searls. Her father’s will left “to my dafter seers” half a crown. {1034}

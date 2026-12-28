@@ -10,4 +10,4 @@ photo: marriage1896
 x-bc: ["3","8","14","19","28","209"]
 ---
 
-The first of the direct Stern line in America. He landed in December 1900 with one dollar, worked in a restaurant and then as a furrier, and waited more than five years for his wife and children to join him. His papers describe him as 4 feet 9 inches tall. He is probably the Joseph Stern buried at Montefiore Cemetery in Queens.
+Joseph Nathan Stern was born about 1875, the son of Moses Stern and Hinda Taub. He landed in America in December 1900 with one dollar, worked in a restaurant and then as a furrier, and waited more than five years for his wife Yetta and their children to join him. His papers describe him as 4 feet 9 inches tall. He died in 1934 and is probably the Joseph Stern buried at Montefiore Cemetery in Queens.

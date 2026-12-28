@@ -9,4 +9,4 @@ branch: wb
 x-bc: ["1"]
 ---
 
-The first in the family known to use the surname Wachenberg. Records from 1816 and 1822 call him only Josek Haim, or Josek Haim son of Eliasz. By 1824 he was Josek Wachenberg.
+Josek Chaim Wachenberg was the first in the family known to use the surname Wachenberg. In 1816 and 1822 he was called only Josek Haim, or Josek Haim son of Eliasz. By 1824 he was Josek Wachenberg. He married Itta Cwyia Goldszlak.

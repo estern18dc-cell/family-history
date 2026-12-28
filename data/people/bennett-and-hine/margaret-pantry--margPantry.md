@@ -7,4 +7,4 @@ branch: b
 link to child: proved
 ---
 
-Widow of William Pantry of Hartford. Her own will of 12 September 1651 remembers “my daughter Mary Bryan” and the two children of “my sister Brunson,” which is the only clue to her own family. {997}
+Margaret Pantry was the widow of William Pantry of Hartford. Her will of 12 September 1651 remembers “my daughter Mary Bryan” and the two children of “my sister Brunson.” {997}

@@ -10,4 +10,4 @@ photo: judgerrl
 x-bc: ["137","107"]
 ---
 
-Of Clermont on the Hudson. A judge of the colony’s supreme court who died months before independence.
+Robert R. Livingston lived at Clermont on the Hudson and married Margaret Beekman. He was a judge of the colony’s supreme court and died in 1775, months before independence.

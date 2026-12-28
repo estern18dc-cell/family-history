@@ -7,4 +7,4 @@ branch: mc
 x-bc: ["429"]
 ---
 
-Married Tolleson Jefferson Kirby in Pickens County, Georgia on 24 February 1904.
+Laura Lucinda Little married Tolleson Jefferson Kirby in Pickens County, Georgia, on 24 February 1904.

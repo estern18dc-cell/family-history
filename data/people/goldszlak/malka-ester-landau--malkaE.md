@@ -9,4 +9,4 @@ link to child: likely
 x-bc: ["1"]
 ---
 
-Married Szaja Landau, whom the study describes as a rabbi. She is known from the records of her children.
+Malka Ester Landau was born about 1780, the daughter of Lewek, son of Jacob, and Fajgl Szrabra. She married Szaja Landau, who is said to have been a rabbi, and they had children.

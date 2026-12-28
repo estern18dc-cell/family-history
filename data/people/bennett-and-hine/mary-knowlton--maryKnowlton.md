@@ -7,4 +7,4 @@ branch: b
 link to child: proved
 ---
 
-Married Samuel Abbe at Wenham on 12 October 1672. {1002}
+Mary Knowlton married Samuel Abbe at Wenham on 12 October 1672. {1002}

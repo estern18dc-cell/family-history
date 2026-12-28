@@ -7,4 +7,4 @@ branch: a
 link to child: proved
 ---
 
-A yeoman of Durley in Hampshire, whose will, dated 1 December and proved 11 December 1574, names “my son John and my son Thomas.” {1032}
+John Pyldryn was a yeoman of Durley in Hampshire. His will, dated 1 December 1574 and proved ten days later, names “my son John and my son Thomas.” {1032}

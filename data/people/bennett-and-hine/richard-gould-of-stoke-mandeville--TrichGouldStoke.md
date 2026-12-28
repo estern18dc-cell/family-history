@@ -5,4 +5,4 @@ branch: b
 link to child: likely
 ---
 
-Of Stoke Mandeville in Buckinghamshire. He is the furthest this line reaches, named only as the father of the Richard who moved to Bovingdon. {609}
+Richard Gould lived at Stoke Mandeville in Buckinghamshire. He was the father of the Richard Gould who moved to Bovingdon. {609}

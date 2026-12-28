@@ -6,4 +6,4 @@ branch: l
 x-bc: ["465"]
 ---
 
-Daughter of Sir John Houstoun of that ilk — the Renfrewshire house, not to be confused with the Ulster Houstons who come into this tree three centuries later on the other side of the Atlantic. No connection between the two has been shown here.
+Agnes Houstoun was the daughter of Sir John Houstoun of that ilk, of the Renfrewshire house of Houstoun. She married James, third Lord Livingston of Callendar.

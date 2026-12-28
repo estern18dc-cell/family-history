@@ -7,4 +7,4 @@ branch: m
 link to child: likely
 ---
 
-Of Durham, married to Thankful Merriman on 27 May 1762{720}.
+Daniel Dimock lived at Durham, and married Thankful Merriman on 27 May 1762. {720}

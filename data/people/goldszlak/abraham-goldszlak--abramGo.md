@@ -9,4 +9,4 @@ link to child: likely
 x-bc: ["1"]
 ---
 
-Moved from Drobin to Szreńsk and married Chawa Laja Filat there. The Sierpc memorial book calls him “the righteous.” His son Yechiel Michal became the best-known rabbi in the family.
+Abraham Goldszlak was born about 1795, the son of Jacob Goldszlak. He moved from Drobin to Szreńsk and married Chawa Laja Filat there. The Sierpc memorial book calls him “the righteous.” His son Yechiel Michal became the best-known rabbi in the family.

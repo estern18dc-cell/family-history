@@ -9,4 +9,4 @@ link to child: proved
 x-bc: ["394","395"]
 ---
 
-Came to Newbury in 1639 with his father Percival, was made a freeman in 1641, and died on 10 July 1647 while town clerk, leaving a will made eleven days earlier.
+John Lowell came to Newbury in 1639 with his father, Percival, and was made a freeman in 1641. He married Elizabeth Goodale. He died on 10 July 1647 while serving as town clerk, eleven days after making his will.

@@ -8,4 +8,4 @@ link to child: likely
 x-bc: ["568"]
 ---
 
-Rev. Robert Baker's wife, recorded with no surname. {568}
+Rebecca, whose surname is not known, was born in 1755 and was the wife of Rev. Robert Baker. {568}

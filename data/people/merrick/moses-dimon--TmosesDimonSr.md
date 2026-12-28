@@ -8,4 +8,4 @@ branch: k
 x-bc: ["502"]
 ---
 
-Of Fairfield. He made his will on 21 March 1683/4 and was dead that year.
+Moses Dimon lived at Fairfield and was the son of Thomas Dimon. He married Abigail Ward. He made his will on 21 March 1683/4 and died in 1684.

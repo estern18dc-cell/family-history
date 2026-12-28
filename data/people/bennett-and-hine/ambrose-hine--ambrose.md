@@ -9,8 +9,6 @@ link to child: likely
 x-bc: ["104"]
 ---
 
-Of Woodbridge — then the parish of Amity — and he made his will in 1749; it was proved in 1750{964}.
+Ambrose Hine was the son of Stephen Hine and lived in Woodbridge, then the parish of Amity. He married Sarah Raper, who was born at Boston on 30 September 1697, the daughter of Thomas and Martha Raper. The wedding was in 1716 or 1717. {965}
 
-His wife was Sarah Raper, daughter of Thomas and Martha Raper, born at Boston on 30 September 1697 — a Boston match, which is unusual in this family and is the reason the marriage is doubly recorded and doubly dated. Jacobus prints both dates without choosing between them: the Boston register says 6 February 1716, the Milford register 1717{965}. Orcutt did not know her surname at all.
-
-Seven children are recorded, and the sibship contains two Ambroses and two Sarahs — the elder Ambrose died without issue and the younger married Sarah Terrill in 1749, so the names are a standing trap{966}.
+They had seven children. An elder son named Ambrose died without children, and a younger Ambrose married Sarah Terrill in 1749. {966} Ambrose made his will in 1749, and it was proved in 1750. {964}

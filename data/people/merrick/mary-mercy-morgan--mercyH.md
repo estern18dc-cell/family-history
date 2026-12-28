@@ -9,4 +9,4 @@ link to child: likely
 x-bc: ["394","402"]
 ---
 
-Recorded under three spellings and two surnames, which is why she was so long unfindable. The Brimfield register has “Benja and Marcy Hoar, Nov. 9, 1748,” with the church book spelling her Mercy — but Hoar was her first married name, not her maiden one. She had married Leonard Hoar junior in May 1736 and was widowed in 1746. The same clerk entered her children by Hoar as those of “Leonard Jr. and Marcy” and her marriage as to “Mary Morgen.” She was a daughter of Deacon David Morgan of Brimfield.
+Mary Morgan, also called Mercy or Marcy, was born about 1715, a daughter of Deacon David Morgan of Brimfield. She married Leonard Hoar junior in May 1736, had children with him, and was widowed in 1746. On 9 November 1748 she married Benjamin Merrick at Brimfield.

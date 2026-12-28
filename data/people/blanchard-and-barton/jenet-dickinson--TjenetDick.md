@@ -8,4 +8,4 @@ link to child: proved
 x-bc: ["394"]
 ---
 
-Named in the Rowley register in 1644 as the mother of Sarah, and in her husband’s unproved will as Jennett.
+Jenet Dickinson was the wife of Thomas Dickinson of Rowley. Their daughter Sarah was born in 1644. Her husband’s will calls her Jennett.

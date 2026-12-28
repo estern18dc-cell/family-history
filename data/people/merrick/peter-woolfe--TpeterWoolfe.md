@@ -8,4 +8,4 @@ branch: k
 x-bc: ["489"]
 ---
 
-A yeoman of Beverly, dead on 6 December 1675. His will is the document that holds three families together: it names his Sallows grandchildren, his daughter’s second husband as “my son Black,” and a debt of ten pounds owed by Nicholas Groves, who had married his granddaughter. His wife was Martha.
+Peter Woolfe was a yeoman of Beverly who died on 6 December 1675. His wife was Martha. His will names his Sallows grandchildren and his daughter’s second husband, “my son Black,” and mentions a debt of ten pounds owed by Nicholas Groves, who had married his granddaughter.

@@ -9,4 +9,4 @@ link to child: likely
 x-bc: ["85","511"]
 ---
 
-Married Thomas Truxtun in 1775. Her surname has been suspected of being a mangling of something else; it is not. The printed New Jersey marriage records carry “Fundran, William, Perth Amboy, and Deborah Islestine, Perth Amboy. 1752 Dec. 18,” and the same licence appears again under the bride. Both names are genuine Perth Amboy surnames and should not be normalised away. That she was their daughter fits a birth in 1759 but is not stated by any source.
+Mary Fundran was born in 1759, probably the daughter of William Fundran and Deborah Islestine of Perth Amboy, New Jersey, who took out a marriage licence in December 1752. She married Thomas Truxtun in 1775 and died in 1823.

@@ -9,4 +9,4 @@ link to child: proved
 x-bc: ["256"]
 ---
 
-A Huguenot who fled France after 1685.
+René Het was a Huguenot who fled France after 1685. He was the husband of Blanche Dubois.

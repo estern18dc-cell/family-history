@@ -9,4 +9,4 @@ link to child: proved
 x-bc: ["294"]
 ---
 
-Gene’s younger sister.
+Mary Homans was born in 1914, the daughter of Shep Homans, and was Gene’s younger sister.

@@ -8,4 +8,4 @@ branch: h
 x-bc: ["478"]
 ---
 
-Named in the Salem birth entries of both her sons, and nowhere else so far. Her maiden name is not given. Her surname was Waters, and she died on 16 April 1674. Savage guessed she was a daughter of Richard Waters of Salem, but his will of 1676 names five daughters and she is not among them, nor is any West grandchild. {1034}
+Phebe Waters was the wife of Thomas West of Salem and the mother of two sons born there, Benjamin and John. She died on 16 April 1674. {1034}

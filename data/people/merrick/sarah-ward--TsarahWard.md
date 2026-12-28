@@ -7,4 +7,4 @@ branch: k
 link to child: likely
 ---
 
-Married Nathaniel Burr after June 1659 and was the mother of his children. Her own mother’s will of 1665 names her, and names her two children: it “gave legacies to her grandchildren Sarah and Nathaniel, children of her dau. Sarah Burr.” {581}
+Sarah Ward was the daughter of Andrew Ward and Hester Sherman. She married Nathaniel Burr after June 1659 and was the mother of his children. Her mother’s will of 1665 left legacies to two of them, Sarah and Nathaniel. {581}

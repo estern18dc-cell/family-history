@@ -8,4 +8,4 @@ link to child: likely
 x-bc: ["424"]
 ---
 
-Of Georgia.
+Richard Kirby lived in Georgia and married Lovicy Tolleson.

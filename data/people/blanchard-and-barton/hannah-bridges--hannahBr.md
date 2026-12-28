@@ -10,4 +10,4 @@ x-bc: ["118","119"]
 x-q: 1
 ---
 
-Born in Salem on 9 June 1669.
+Hannah Bridges was born in Salem on 9 June 1669, perhaps the daughter of Edmund Bridges and Sarah Towne Cloyce. She married Samuel Barton and died in 1727.

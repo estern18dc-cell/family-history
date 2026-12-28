@@ -7,4 +7,4 @@ branch: dv
 link to child: likely
 ---
 
-Given as born about 1750 in Virginia and dead before 1840 in Stokes County, North Carolina, and the family’s tree marks her surname with an asterisk, which in that tree seems to flag it as uncertain — rightly so. A second compiled tree gives William Davis a different wife altogether, Elizabeth White, married in Orange County, Virginia, in 1764. Two trees, two wives, and no marriage record for either. {532}
+Elizabeth Huff is said to have been the wife of William Davis, though other accounts name his wife as Elizabeth White. She was born about 1750 in Virginia and died before 1840 in Stokes County, North Carolina. {532}

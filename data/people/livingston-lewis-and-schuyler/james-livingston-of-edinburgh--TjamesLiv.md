@@ -9,4 +9,4 @@ link to child: proved
 x-bc: ["254","107"]
 ---
 
-Elder brother of the first Lord of the Manor.
+James Livingston of Edinburgh was born in 1646 and died in 1673. He was an elder brother of Robert Livingston, first Lord of the Manor.

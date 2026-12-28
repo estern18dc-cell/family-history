@@ -8,4 +8,6 @@ branch: l
 x-bc: ["465","466"]
 ---
 
-He succeeded his uncle rather than his father — the second lord was under tutorship, being, as the family history puts it without ceremony, an idiot. His own seal of 1499 is where the two naked savages first appear as supporters of the Livingston arms, and they are probably what led his descendants to drop the family’s ancient crest of two knotted serpents in favour of a demi-savage with a club. He married Agnes Houstoun, daughter of Sir John Houstoun of that ilk, and in 1501 found himself sued by the father of his son’s bride for a thousand marks over a broken promise of land.
+James Livingston, third Lord Livingston of Callendar, was probably the son of Alexander Livingston. He succeeded his uncle, the second lord, who had lived under guardianship. He married Agnes Houstoun, daughter of Sir John Houstoun of that ilk. In 1501 the father of his son’s bride sued him for a thousand marks over a broken promise of land.
+
+His seal of 1499 is the earliest to show two savages as supporters of the Livingston arms. They probably led his descendants to replace the family’s old crest of two knotted serpents with a demi-savage holding a club. He died about 1503.

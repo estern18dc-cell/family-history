@@ -11,4 +11,4 @@ photo: szajna
 x-bc: ["180"]
 ---
 
-Married Berek Klopman, 26, in Drobin in August 1901, when she was 19. If her father was Yetta’s half-brother, she was Yetta’s niece.
+Szajna Klopman was born about 1882, the daughter of Eliasz Wachenberg and Chana Chaia Minc. She married Berek Klopman, 26, in Drobin in August 1901, when she was 19. She was probably a niece of Yetta Weichenberg.

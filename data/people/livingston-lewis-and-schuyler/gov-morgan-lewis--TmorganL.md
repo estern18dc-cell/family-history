@@ -10,4 +10,4 @@ photo: governor
 x-bc: ["109","107"]
 ---
 
-Revolutionary officer, Governor of New York from 1804 to 1807, and a major general in the War of 1812. He and Gertrude held people in slavery: the 1790 census counts eight.
+Morgan Lewis was an officer in the Revolution, Governor of New York from 1804 to 1807, and a major general in the War of 1812. He and his wife, Gertrude Livingston, held people in slavery: the 1790 census counts eight.

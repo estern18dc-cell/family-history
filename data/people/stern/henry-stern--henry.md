@@ -7,4 +7,4 @@ branch: st
 x-bc: ["185"]
 ---
 
-The first of the family born in America, in Manhattan in August 1907, sixteen months after his mother landed.
+Henry Stern was born in Manhattan in August 1907, the son of Joseph Nathan Stern and Yetta Weichenberg. He was the first of the family born in America, sixteen months after his mother landed.

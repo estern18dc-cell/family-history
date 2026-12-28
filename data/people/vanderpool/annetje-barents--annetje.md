@@ -9,4 +9,4 @@ link to child: likely
 x-bc: ["124"]
 ---
 
-Married Albert in Amsterdam in 1632. She gave birth to Storm on the crossing, on 2 November 1636.
+Annetje Barents married Albert Andriessen Bradt in Amsterdam in 1632. She gave birth to their son Storm on the sea crossing, on 2 November 1636.

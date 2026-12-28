@@ -9,4 +9,4 @@ link to child: likely
 x-bc: ["502"]
 ---
 
-Of New Haven and then Stamford, dead on 14 July 1712. His children are placed partly by circumstantial evidence rather than by record, which the genealogist who placed them was careful to say.
+John Gold lived at New Haven and then at Stamford. He married Hannah Slawson and died on 14 July 1712.

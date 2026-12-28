@@ -6,4 +6,4 @@ branch: v
 link to child: likely
 ---
 
-One of the first settlers of Newark, at Hartford in 1646 and a freeman of Connecticut in 1648. Newark’s genealogist says he “had Thomas, John, and Jonathan; the first two divided lands in 1692; and in 1694 took lands in right of their father, an old settler, he being dec.,” and then gives that Thomas the death date, age and children of the man in this tree. The link rests on his reading of the town’s land divisions, which have not been checked here. Thomas’s mother is not named; the widow Ward was a second wife. {1037}
+Stephen Davis was at Hartford in 1646 and a freeman of Connecticut in 1648, and became one of the first settlers of Newark. He had sons Thomas, John and Jonathan. He died about 1691, and in 1694 Thomas and John took lands in right of their father, “an old settler”. Thomas’s mother is unknown; Stephen’s second wife was the widow Ward. {1037}

@@ -9,4 +9,4 @@ link to child: proved
 x-bc: ["256"]
 ---
 
-She fled France with the Huguenots.
+Blanche Dubois was a Huguenot who fled France. She was the wife of René Het.

@@ -7,4 +7,4 @@ branch: gq
 link to child: likely
 ---
 
-Wife of William Poole of Cumberland. Twentyman is a Cumbrian name, which is at least consistent with where the family is said to have come from{749}.
+Jeannott Twentyman was the wife of William Poole of Cumberland. Twentyman is a Cumbrian name. {749}

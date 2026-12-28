@@ -9,4 +9,4 @@ link to child: proved
 x-bc: ["396"]
 ---
 
-Baptised at Penton Grafton in Hampshire in September 1566 and buried there in July 1631. His will is what proves this family, naming his son John and then John’s four children by name.
+Robert Bent was baptised at Penton Grafton in Hampshire in September 1566, the son of John and Edith Bent. He married Agnes Gosling. He was buried at Penton Grafton in July 1631, leaving a will that named his son John and John’s four children.

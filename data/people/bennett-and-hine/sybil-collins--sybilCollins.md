@@ -8,4 +8,4 @@ branch: b
 link to child: proved
 ---
 
-Daughter of Edward and Martha Collins, first wife of the Rev. John Whiting, and dead on 3 June 1672. A son was baptised at Cambridge in Massachusetts in 1659, which is where her own family lived. {998}
+Sybil Collins was the daughter of Edward and Martha Collins, whose family lived at Cambridge in Massachusetts. She was the first wife of the Rev. John Whiting, and a son of theirs was baptised at Cambridge in 1659. She died on 3 June 1672. {998}

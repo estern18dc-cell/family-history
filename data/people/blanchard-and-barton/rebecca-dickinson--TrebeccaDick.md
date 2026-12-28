@@ -8,4 +8,4 @@ link to child: proved
 x-bc: ["394"]
 ---
 
-Her maiden name is not recorded. She outlived James and married Lieut. John Dresser in January 1701.
+Rebecca Dickinson was the wife of James Dickinson. She outlived him and married Lieut. John Dresser in January 1701.

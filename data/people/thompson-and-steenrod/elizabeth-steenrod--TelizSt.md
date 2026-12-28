@@ -9,4 +9,4 @@ link to child: proved
 x-bc: ["113","114","253","373"]
 ---
 
-The second daughter of Daniel Steenrod and Nancy Gater, born at Wheeling in April 1817 and married to George Western Thompson in 1832. She outlived all four of her sons. Her brother Lewis Steenrod was a member of Congress. She is buried at Elm Grove.
+Elizabeth Steenrod was born at Wheeling in April 1817, the second daughter of Daniel Steenrod and Nancy Gater. She married George Western Thompson in 1832 and outlived all four of her sons. Her brother Lewis Steenrod was a member of Congress. She died in 1897 and is buried at Elm Grove.

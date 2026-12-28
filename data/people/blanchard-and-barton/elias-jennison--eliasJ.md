@@ -9,4 +9,4 @@ link to child: proved
 x-bc: ["242"]
 ---
 
-Lived in the part of Sutton that is now Millbury. He died at about 35, leaving six children.
+Elias Jennison was born in 1724, the son of Robert Jennison and Dorothy Thomas. He married Hannah Twist and lived in the part of Sutton that is now Millbury. He died at about 35, leaving six children.

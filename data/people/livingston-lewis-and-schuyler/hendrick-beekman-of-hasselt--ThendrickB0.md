@@ -9,4 +9,4 @@ link to child: proved
 x-bc: ["130"]
 ---
 
-Married at Zutphen in 1621.
+Hendrick Beekman of Hasselt, the son of the Rev. Gerardus Beekman, married Mary Baudartius at Zutphen in 1621.

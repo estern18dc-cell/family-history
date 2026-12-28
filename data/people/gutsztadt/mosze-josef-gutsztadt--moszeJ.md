@@ -9,4 +9,4 @@ link to child: likely
 x-bc: ["1"]
 ---
 
-Probably named for his grandfather, who had died the year before. He married Ester Zawierucha in 1844 and died six years later, leaving her a widow at 25 with two daughters, Fajga and Perla.
+Mosze Josef Gutsztadt was born about 1821, the son of Leyzor Gutsztadt and Frajda. He was probably named for his grandfather, who had died the year before. He married Ester Zawierucha in 1844 and died six years later, leaving her a widow at 25 with two daughters, Fajga and Perla.

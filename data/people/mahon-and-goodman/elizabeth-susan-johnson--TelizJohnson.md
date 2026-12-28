@@ -8,4 +8,4 @@ link to child: likely
 x-bc: ["564"]
 ---
 
-Married Thomas Delaware Mahon on 18 February 1795 in Virginia. Named only in prose on his memorial. {564}
+Elizabeth Susan Johnson married Thomas Delaware Mahon in Virginia on 18 February 1795. {564}

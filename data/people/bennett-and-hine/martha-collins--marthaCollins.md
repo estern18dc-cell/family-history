@@ -7,4 +7,4 @@ branch: b
 link to child: likely
 ---
 
-Wife of Edward Collins and mother of Sybil; her maiden name is not given. {998}
+Martha Collins was the wife of Edward Collins and the mother of Sybil. Her maiden name is not known. {998}

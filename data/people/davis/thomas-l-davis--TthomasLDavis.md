@@ -8,4 +8,4 @@ branch: dv
 link to child: likely
 ---
 
-Born on 2 September 1789 and dead on 6 February 1862 in Polk County, Tennessee — so the family reached east Tennessee for a generation before the line returns to North Carolina in his son. {532}
+Thomas L. Davis was born on 2 September 1789, the son of William Davis, and married Ann Francis Hill. He died on 6 February 1862 in Polk County, Tennessee. {532}

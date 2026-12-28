@@ -7,4 +7,4 @@ branch: f
 link to child: likely
 ---
 
-Wife of Nehemiah Brown; her surname is a blank in the Greenwich history. {1021}
+Elizabeth Brown was the wife of Nehemiah Brown. Her maiden name is unknown. {1021}

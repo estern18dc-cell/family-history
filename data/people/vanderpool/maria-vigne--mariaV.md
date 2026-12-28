@@ -10,4 +10,4 @@ x-bc: ["87","281","89"]
 x-q: 1
 ---
 
-Came to New Amsterdam as a child, with one of its first families. Sources disagree on when she died.
+Maria Vigne came to New Amsterdam as a child, with one of its first families. She married Abraham Isaacsen Verplanck. The date of her death is uncertain.

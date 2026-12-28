@@ -9,4 +9,4 @@ link to child: proved
 x-bc: ["255"]
 ---
 
-Of Antwerp, and named as Cornelis Melyn’s father only in compiled accounts. Nothing reachable confirms him. His son’s betrothal of April 1627 says only “geen ouders hebbende”, having no parents, which fits a death before then but names nobody; the surname Gheudinx given to his wife returns no record anywhere in the Dutch indexes; the standard printed life of Cornelis Melyn calls him merely “a gentleman of fair position and fine estate” and gives him no parentage at all; and the one monograph on the Melyn patroonship is access-restricted. Antwerp’s sixteenth-century registers, at the Felixarchief, are where this would be settled. {619}
+Andries Melyn lived in Antwerp and was probably the father of Cornelis Melyn. He is said to have married Maria Gheudinx-Botens and to have died in 1606. His son had no living parents when he became betrothed in April 1627. {619}

@@ -9,4 +9,4 @@ link to child: likely
 x-bc: ["1"]
 ---
 
-Fajgl’s much younger brother, by the ages in the records. His death record of 1827 names the same parents, which backs up hers{678}.
+Eyzyk Iwan was the son of Jonas of Drobin and Dwojra, and the much younger brother of Fajgl. He was born about 1770 and died in 1827. {678}

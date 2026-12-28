@@ -7,4 +7,4 @@ branch: f
 x-bc: ["434"]
 ---
 
-Of Greenwich; the David after whom this branch of the family is named.
+David Mead lived at Greenwich and was the son of John Mead. His branch of the Mead family is named after him.

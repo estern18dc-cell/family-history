@@ -6,4 +6,4 @@ branch: b
 link to child: likely
 ---
 
-Of Northchurch in Hertfordshire, the youngest son of Henry and Alice Baldwin. His will left his estate “to his wife Joane and his daughter Anne.” The year of the will is damaged in the scan and is given here only approximately. {996}
+Robert Baldwin lived at Northchurch in Hertfordshire and was the youngest son of Henry and Alice Baldwin. He died about 1606, leaving his estate “to his wife Joane and his daughter Anne.” {996}

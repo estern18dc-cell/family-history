@@ -9,4 +9,4 @@ link to child: proved
 x-bc: ["407"]
 ---
 
-Married at Newbury on 4 January 1683/4. The town clerk entered his own parents’ marriage a few lines above on the same page.
+John Woolcott was the son of John Woollcutt and Mary Tharly. He married Joanna Emerson at Newbury on 4 January 1683/4.

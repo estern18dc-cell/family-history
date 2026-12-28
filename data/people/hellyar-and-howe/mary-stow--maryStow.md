@@ -9,4 +9,4 @@ link to child: proved
 x-bc: ["394"]
 ---
 
-Born at Marlborough on 18 July 1685 to Samuel and Elizabeth, and married Jonathan Morse there on 13 June 1706.
+Mary Stow was born at Marlborough on 18 July 1685, the daughter of Samuel and Elizabeth Stow. She married Jonathan Morse there on 13 June 1706 and died in 1727.

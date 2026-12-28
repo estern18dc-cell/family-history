@@ -7,4 +7,4 @@ branch: b
 link to child: likely
 ---
 
-Of Great Yarmouth, buried there on 24 August 1579. He made his will on 20 August, four days before his burial, and it was proved on 6 December. Reported at second hand and not verified against the will. {612}
+Thomas Goodale lived at Great Yarmouth. He is said to have made his will on 20 August 1579, four days before he was buried there on 24 August. It was proved on 6 December. His wife was named Em. {612}

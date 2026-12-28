@@ -9,4 +9,4 @@ link to child: proved
 x-bc: ["396"]
 ---
 
-Her will was made on 15 June 1601 at Calne in Wiltshire and proved that September. Her own will, made on 15 June 1601 and proved on 30 September, names her son Richard, her cousin Richard son of Robert, her son-in-law John Williams, her daughters Ann Street and Joan Nash, and her son David as executor. The inventory taken that June describes her as of Penton Grafton, though the will calls her of Calne in Wiltshire.
+Edith Bent was the wife of John Bent of Penton Grafton in Hampshire. She made her will on 15 June 1601, when she was of Calne in Wiltshire, and it was proved on 30 September. It names her son Richard, her cousin Richard son of Robert, her son-in-law John Williams, her daughters Ann Street and Joan Nash, and her son David as executor.

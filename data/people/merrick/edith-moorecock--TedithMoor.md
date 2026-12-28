@@ -9,4 +9,4 @@ link to child: proved
 x-bc: ["400","485"]
 ---
 
-Married John Tilley at Broadwindsor in Dorset on 24 May 1630, as a widow: she had been the wife of a Garland, and was baptised at Broadwindsor in 1603, the daughter of John and Eleanor (Bickerstaff) Moorecock. Her parentage does not rest on the baptism alone. An assignment of a lease in 1638 shows her holding land at Broadwindsor by her father John Moorecock’s will, which she and John Tilley sold in January 1630/1 to Giles Paul — the man her widowed mother had married. Widowed again at about thirty, she was granted land at Windsor in Connecticut and married a third time. {607}
+Edith Moorecock was baptised at Broadwindsor in Dorset in 1603, the daughter of John Moorecock and Eleanor Bickerstaff. She was the widow of a Garland when she married John Tilley at Broadwindsor on 24 May 1630. Her father left her land there by his will, which she and John Tilley sold in January 1630/1 to Giles Paul, the man her widowed mother had married. Widowed again at about thirty, she was granted land at Windsor in Connecticut and married a third time. She was dead by 1652. {607}

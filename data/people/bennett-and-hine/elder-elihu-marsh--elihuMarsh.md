@@ -8,4 +8,4 @@ branch: b
 link to child: likely
 ---
 
-A Baptist elder. He “resided a time in Mansfield, Conn., then removed to New Fairfield,” and in 1765 bought his first land at New Milford. His wife Orcutt gives once as Sarah and once, in the form the family used, as “Sariah” Abby. {595}
+Elder Elihu Marsh was born in 1717, the son of Thomas Marsh and Eunice Parkhurst, and was a Baptist elder. He “resided a time in Mansfield, Conn., then removed to New Fairfield,” and in 1765 bought his first land at New Milford. His wife was Zerviah Abbe, known in the family as “Sariah.” {595}

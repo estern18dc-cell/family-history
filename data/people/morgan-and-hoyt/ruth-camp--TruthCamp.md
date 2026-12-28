@@ -9,4 +9,4 @@ link to child: proved
 x-bc: ["421"]
 ---
 
-Born at Durham on 14 August 1786 and buried at Lyme. Her parents are not found. Fowler’s printed Durham records hold no Ruth Camp of 1786 — but that transcript is partial and its baptism registers stop in 1783, so the silence is not evidence{725}.
+Ruth Camp was born at Durham on 14 August 1786. She married Samuel Robinson, died in 1854 and was buried at Lyme.

@@ -9,4 +9,4 @@ link to child: likely
 x-bc: ["120"]
 ---
 
-Sarah’s sister. Hanged at Salem in September 1692.
+Mary Towne Eastey was the daughter of William Towne and Joanna Blessing, and the sister of Sarah Cloyce. She was hanged at Salem in September 1692.

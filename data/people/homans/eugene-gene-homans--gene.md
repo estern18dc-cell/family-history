@@ -11,4 +11,6 @@ photo: golf
 x-bc: ["257","187","100","229"]
 ---
 
-Golfer and insurance man. Educated at Choate, he took the New Jersey junior title five years running. In September 1930 he reached the final of the United States Amateur at Merion against Bobby Jones, who needed only that match to complete the Grand Slam — the only time anyone has won all four of the year’s major championships. Gene lost, and a New Jersey paper judged afterwards that a win would have made him “one of the most unpopular heroes in the nation.” He went into his father’s insurance firm, Prosser & Homans, and settled at Englewood.
+Eugene “Gene” Homans was a golfer and insurance man. He was educated at Choate and won the New Jersey junior golf title five years running. In September 1930 he reached the final of the United States Amateur at Merion against Bobby Jones, who needed only that match to complete the Grand Slam. Jones won, and remains the only player to have taken all four of the year’s major championships. A New Jersey paper judged afterwards that a win would have made Gene “one of the most unpopular heroes in the nation.”
+
+He went into his father’s insurance firm, Prosser & Homans, and settled at Englewood.

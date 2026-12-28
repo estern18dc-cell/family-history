@@ -9,4 +9,4 @@ link to child: proved
 x-bc: ["129","441","442"]
 ---
 
-At Milford from 1639, and by 1654 at Fairfield, where he died in 1658 — his inventory was taken on 19 October that year. The 1650 death that circulates is wrong. His children by his first wife Abigail were John, Daniel in 1644, Nathaniel in 1645 and Abigail in 1648; Abigail died on 22 March 1648, and he married second Joanna Westcott, by whom he had Sarah, Deborah and Samuel. A deed of 1650 conveying land to “his brother Timothy” is what ties him to the Cholesbury family.
+Nathaniel Baldwin was living at Milford by 1639 and at Fairfield by 1654. He was probably the son of Richard Baldwin of Cholesbury, and he had a brother Timothy. He and his first wife, Abigail Camp, had John, Daniel (1644), Nathaniel (1645) and Abigail (1648). Abigail died on 22 March 1648, and he then married Joanna Westcott, with whom he had Sarah, Deborah and Samuel. He died in 1658, and his inventory was taken on 19 October that year.

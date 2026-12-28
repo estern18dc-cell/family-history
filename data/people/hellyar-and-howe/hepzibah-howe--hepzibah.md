@@ -9,4 +9,4 @@ link to child: proved
 x-bc: ["116"]
 ---
 
-Born at Rutland on 22 August 1742, the daughter of Eliphalet Howe and Hepzibah Morse, and named for her mother. She married Joseph Howe at Princeton on 24 January 1765, five months before her mother’s death is last datable and in the year her parents moved to that town{979}. He was her second cousin — both of them great-grandchildren of Samuel Howe of Sudbury — which is why she was a Howe by birth as well as by marriage{979}. Her own daughter and granddaughter carried the name Hepzibah on through two more generations.
+Hepzibah Howe was born at Rutland on 22 August 1742, the daughter of Eliphalet Howe and Hepzibah Morse, and was named for her mother. She married Joseph Howe at Princeton on 24 January 1765. He was her second cousin, as both were great-grandchildren of Samuel Howe of Sudbury, so she was a Howe by birth as well as by marriage. {979} The name Hepzibah passed on to her daughter and granddaughter.

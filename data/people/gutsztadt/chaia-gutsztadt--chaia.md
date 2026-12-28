@@ -9,4 +9,4 @@ branch: gu
 x-bc: ["2","3","1","300"]
 ---
 
-She married a widower of 36 when she was 20, and had at least three daughters. Yetta was still living with her in Drobin in 1896, when Chaia was a widow. Geni says she died in 1895, but the marriage record shows her alive the next summer.
+Chaia Gutsztadt was born about 1838, the daughter of Meyer Gutsztadt and Marya Wachenberg. At 20 she married Nussen Lewek Wachenberg, a widower of 36, and they had at least three daughters. In 1896 she was a widow living in Drobin with her daughter Yetta.

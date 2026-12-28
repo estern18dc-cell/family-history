@@ -8,4 +8,4 @@ link to child: likely
 x-bc: ["579"]
 ---
 
-William Loughridge's wife. No parents are recorded for her. {579}
+Margaret Anderson was born in 1774 and married William Loughridge. She died in 1853. {579}

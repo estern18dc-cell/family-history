@@ -7,4 +7,4 @@ branch: gq
 link to child: likely
 ---
 
-Named with her husband as Rebecca’s mother, and nothing more is known of her{739}.
+Elizabeth Janney was the wife of Abel Janney and the mother of Rebecca. {739}

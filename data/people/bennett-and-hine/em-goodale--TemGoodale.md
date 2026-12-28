@@ -6,4 +6,4 @@ branch: b
 link to child: likely
 ---
 
-Wife of Thomas Goodale the elder of Great Yarmouth, entered in the modern account as “Em ___” with no surname. {612}
+Em Goodale was the wife of Thomas Goodale the elder of Great Yarmouth. Her maiden name is not known. {612}

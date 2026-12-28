@@ -9,4 +9,4 @@ link to child: likely
 x-bc: ["1"]
 ---
 
-She died in the same house as her husband, four years after him. The record names her parents, Jonas and Dwojra, and that is what links the family to the older Drobin line. It gives her age as 80, which is probably too high.
+Fajgl Szrabra was the daughter of Jonas of Drobin and Dwojra, and the wife of Lewek, son of Jacob. She died in 1823, four years after her husband and in the same house. Her age was given as 80, which is probably too high.

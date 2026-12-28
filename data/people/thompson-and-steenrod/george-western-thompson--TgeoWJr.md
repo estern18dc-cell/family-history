@@ -9,4 +9,4 @@ link to child: proved
 x-bc: ["364"]
 ---
 
-Born in Wheeling on 23 June 1848. A wholesale grocer at Parkersburg, then president of the Ohio River Railroad.{364}
+George Western Thompson was born in Wheeling on 23 June 1848, the son of the Judge of the same name. He was a wholesale grocer at Parkersburg, then president of the Ohio River Railroad. {364}

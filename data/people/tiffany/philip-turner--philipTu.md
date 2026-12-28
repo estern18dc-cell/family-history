@@ -8,4 +8,4 @@ branch: f
 link to child: proved
 ---
 
-Born at Scituate on 18 August 1673 and married to Elizabeth Nash. The town entered “Israel, s. Philip and Elizabeth, Feb. 17, 1707.” {1015,1016}
+Philip Turner was born at Scituate on 18 August 1673, the son of “young son” John Turner and Ann James. He married Elizabeth Nash, and their son Israel was born on 17 February 1707. {1015,1016}

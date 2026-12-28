@@ -6,4 +6,4 @@ branch: l
 x-bc: ["465"]
 ---
 
-Head of the Renfrewshire house of Houstoun.
+Sir John Houstoun of that ilk was head of the Renfrewshire house of Houstoun and the father of Agnes Houstoun.

@@ -8,4 +8,4 @@ branch: gd
 x-bc: ["366","368"]
 ---
 
-Found at two years old in his father’s house in the 1850 census of Walker County, Georgia — the ninth of the children listed, in a household the enumerator credited with $30,000 of real estate{679}. He became a captain in the Confederate army and died in 1886, before his daughter Loulie was old enough to remember him.
+Walter Scott Gordon was born in 1848, the son of Zachariah Herndon Gordon and Malinda Cox. At two he was living in his father’s house in Walker County, Georgia, the ninth of the children there. {679} He became a captain in the Confederate army. He married Loulie McClendon and died in 1886, before his daughter Loulie was old enough to remember him.

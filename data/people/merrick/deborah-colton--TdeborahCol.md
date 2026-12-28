@@ -9,4 +9,4 @@ link to child: likely
 x-bc: ["487"]
 ---
 
-Born 26 July 1684 at Longmeadow, daughter of Isaac Colton and Mary Cooper, and married on 21 March 1703. Through her mother she was a granddaughter of Lt. Thomas Cooper of Springfield — which means this tree reaches Thomas Cooper twice by different roads, once through her and once through his daughter Sarah, who married into the Day family. Two of his daughters are ancestors here.
+Deborah Colton was born at Longmeadow on 26 July 1684, the daughter of Isaac Colton and Mary Cooper. Through her mother she was a granddaughter of Lt. Thomas Cooper of Springfield. She married David Morgan on 21 March 1703.

@@ -9,4 +9,4 @@ link to child: proved
 x-bc: ["123","107"]
 ---
 
-Scottish minister, driven into exile at Rotterdam for his Presbyterian beliefs. Two of the family’s Robert Livingstons descend from him, one a son and one a grandson.
+John Livingstone was a Scottish minister, driven into exile at Rotterdam for his Presbyterian beliefs. He married Janet Fleming. Two Robert Livingstons descend from him: the first Lord of the Manor, his son, and “the Nephew”, his grandson.

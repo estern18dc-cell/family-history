@@ -8,4 +8,4 @@ link to child: likely
 x-bc: ["516"]
 ---
 
-Widow of Gerrit Van Schaick, and named as such in the Albany genealogies — which is how her son’s patronymic, Gerritse, is accounted for.
+Maritie Barentse was the wife, and later the widow, of Gerrit Van Schaick. Their son was Goosen Gerritse Van Schaick.

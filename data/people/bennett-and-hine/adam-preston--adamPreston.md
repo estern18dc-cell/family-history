@@ -7,4 +7,4 @@ branch: b
 link to child: likely
 ---
 
-Named in brackets by Jacobus as the father of William Preston, baptised at Giggleswick in Yorkshire in 1591. No record is shown for it. {998}
+Adam Preston of Giggleswick in Yorkshire was probably the father of William Preston, who was baptised there in 1591. {998}

@@ -8,4 +8,4 @@ branch: b
 link to child: proved
 ---
 
-Baptised at Chesham in Buckinghamshire on 14 November 1619, lived at New Haven and at Boston, and died in 1699. {998}
+Edward Preston was baptised at Chesham in Buckinghamshire on 14 November 1619, the son of William Preston. He lived at New Haven and at Boston, and died in 1699. {998}

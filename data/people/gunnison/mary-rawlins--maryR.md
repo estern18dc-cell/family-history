@@ -10,4 +10,4 @@ x-bc: ["59","60"]
 x-q: 1
 ---
 
-Married Elihu in Boston in 1705. Her gravestone survived long enough to be copied.
+Mary Rawlins was born about 1684, probably the daughter of Benjamin and Eunice Rawlins of Boston. She married Elihu Gunnison in Boston in 1705 and died in 1726.

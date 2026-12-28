@@ -9,4 +9,4 @@ link to child: proved
 x-bc: ["119","154"]
 ---
 
-Inventor of the lathe that copies irregular shapes, used to make gunstocks at the Springfield Armory. Major John’s brother.
+Thomas Blanchard, the son of Samuel Blanchard and Susanna Tenney and brother of Major John Blanchard, was born in 1788. He invented the lathe that copies irregular shapes, which was used to make gunstocks at the Springfield Armory.

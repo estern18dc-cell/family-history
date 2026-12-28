@@ -9,4 +9,4 @@ link to child: proved
 x-bc: ["217"]
 ---
 
-Known as Hilly. Lacrosse at Washington and Lee, the Marine Corps Reserve, business in Brazil and Chile, then technology companies. He loved West Chop on Martha’s Vineyard.
+Walter Gordon Thompson, known as Hilly, was born in 1938. He played lacrosse at Washington and Lee, served in the Marine Corps Reserve, and worked in business in Brazil and Chile, then in technology companies. He loved West Chop on Martha’s Vineyard. He died in 2021.

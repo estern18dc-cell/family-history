@@ -10,4 +10,4 @@ link to child: likely
 x-bc: ["1"]
 ---
 
-Lived in house 87, Drobin. His children included an assistant rabbi, and one daughter married a rabbi. He never used a surname himself. His sons became Goldszlak.
+Lewek, son of Jacob, was born about 1743 and lived in house 87 in Drobin with his wife, Fajgl Szrabra. One of his sons became an assistant rabbi, and one of his daughters married a rabbi. He never used a surname himself, but his sons took the name Goldszlak. He died in 1819.

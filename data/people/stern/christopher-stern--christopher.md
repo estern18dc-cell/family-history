@@ -8,4 +8,4 @@ branch: st
 living: yes
 ---
 
-Commissioned the genealogical research on the Stern side. His own line runs back to Drobin in Poland; his wife Bettina’s runs back to Boston and New Amsterdam.
+Christopher Stern is the son of Laurence Stern and Joan Davis, and the father of Emmett, August and Finn. The Sterns came from Drobin in Poland, while the family of his wife Bettina goes back to early Boston and New Amsterdam.

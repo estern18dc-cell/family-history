@@ -9,4 +9,4 @@ link to child: likely
 x-bc: ["119"]
 ---
 
-Soldier and selectman. Clara Barton’s father.
+Capt. Stephen Barton was born in 1774, the son of Dr. Stephen Barton, and died in 1862. He was a soldier and selectman, and the father of Clara Barton.

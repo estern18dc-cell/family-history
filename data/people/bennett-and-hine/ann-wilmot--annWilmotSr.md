@@ -7,4 +7,4 @@ branch: b
 link to child: proved
 ---
 
-Wife of Benjamin Wilmot, dead at New Haven on 7 October 1668; her granddaughter was named for her. {998}
+Ann Wilmot was the wife of Benjamin Wilmot. She died at New Haven on 7 October 1668, and her granddaughter was named for her. {998}

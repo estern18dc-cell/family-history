@@ -9,4 +9,4 @@ link to child: proved
 x-bc: ["133"]
 ---
 
-Married by 1681. She died at about thirty, after the birth of her fourth child.
+Engeltie Van Schaick was born in 1659 and had married Pieter Schuyler by 1681. She died in 1689, at about thirty, after the birth of her fourth child.

@@ -8,4 +8,4 @@ branch: k
 x-bc: ["493"]
 ---
 
-Born say 1521, buried at Netteswell in Essex on 14 February 1600/1. It is his will of 1600 that names his grandson James, which is how the generations hold together.
+John Beard was born about 1521 and married Clemence. He was buried at Netteswell in Essex on 14 February 1600/1. His will of 1600 names his grandson James.

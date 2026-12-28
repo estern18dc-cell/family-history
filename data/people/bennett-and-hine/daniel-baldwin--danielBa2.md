@@ -9,4 +9,4 @@ link to child: proved
 x-bc: ["129"]
 ---
 
-Baptized in Milford the month his mother joined the church.
+Daniel Baldwin was the son of Nathaniel Baldwin and Abigail Camp. He was baptized in Milford in 1644, in the month his mother joined the church.

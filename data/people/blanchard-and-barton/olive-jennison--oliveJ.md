@@ -9,4 +9,4 @@ link to child: proved
 x-bc: ["242","148","147"]
 ---
 
-Her father died when she was eight. She married Reuben at 18, on 1 June 1770.
+Olive Jennison was born in 1751, the daughter of Elias Jennison and Hannah Twist. Her father died when she was eight. She married Reuben Barton at 18, on 1 June 1770.

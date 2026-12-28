@@ -10,4 +10,4 @@ link to child: likely
 x-bc: ["1"]
 ---
 
-Head of house 17 in Drobin. He and Frajda had at least eight children, among them two sets of twins, and lost two babies in 1824. That is the first year his records use the surname Gutsztadt.
+Leyzor Gutsztadt was born about 1777, probably the son of Mosze, son of Icyk, and Hana. He was head of house 17 in Drobin. He and his wife, Frajda, had at least eight children, among them two sets of twins, and lost two babies in 1824. He was using the surname Gutsztadt by that year.

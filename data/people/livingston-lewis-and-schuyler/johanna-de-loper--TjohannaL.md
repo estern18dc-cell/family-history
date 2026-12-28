@@ -9,8 +9,6 @@ link to child: proved
 x-bc: ["130"]
 ---
 
-The register of the Dutch church enters her marriage in 1681 as “Henricus Beeckman, bachelor of New York, and Johanna Lopers, widow of Joris Davidszen” — so the one line long held here about her is exactly right, and this is the record behind it{860}.
+Johanna de Loper was the daughter of Capt. Jacob de Loper and Cornelia Melyn. She was the widow of Joris Davidszen when she married Hendrick Beekman in 1681. {860} She was described as “a woman of comparatively obscure family”, though her children “married into the ‘best’ families of the Province”. {856}
 
-Her husband’s biographer is blunt about her standing: “although he himself had married in Johanna Lopers a woman of comparatively obscure family, Henry’s children married into the ‘best’ families of the Province”{856}. She outlived him, and in 1717 signed a deed executing the terms of his lost will, which had left her “during her naturall Life… whatever She should please to keep in her hands of his Estate of Land, houses, mill, negroes and what else She shall think fitt for her maintenance”; she then granted her three children — Henry, Catharine Rutsen and Cornelia Livingston — their father’s real estate, reserving the Kingston house, the New York brewhouse, the mill on the Rondout and the Dutchess rents to herself for life{856}.
-
-Her father’s name has been printed three different ways by three books, and two of them are wrong{861}.
+She outlived her husband. His will left her “during her naturall Life… whatever She should please to keep in her hands of his Estate of Land, houses, mill, negroes and what else She shall think fitt for her maintenance”. The will was lost, and in 1717 she signed a deed to carry out its terms. She granted her three children, Henry, Catharine Rutsen and Cornelia Livingston, their father’s real estate, and kept for her lifetime the Kingston house, the New York brewhouse, the mill on the Rondout and the Dutchess rents. {856}

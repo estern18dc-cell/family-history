@@ -7,4 +7,4 @@ branch: f
 link to child: likely
 ---
 
-Wife of Humphrey Turner, who died before him. Her surname rests on Deane’s history alone, which cites no record for it. {1014}
+Lydia Gamer was the wife of Humphrey Turner and died before him. Her surname is not certain. {1014}

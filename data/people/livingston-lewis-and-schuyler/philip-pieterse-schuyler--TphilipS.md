@@ -9,4 +9,4 @@ link to child: proved
 x-bc: ["131"]
 ---
 
-An Amsterdam baker’s son. He worked as a carpenter, then grew rich in furs at Albany. His brother David married into the Verplancks, Helen’s ancestors.
+Philip Pieterse Schuyler was the son of an Amsterdam baker. He worked as a carpenter and then grew rich in furs at Albany, and he married Margarita Van Slichtenhorst. His brother David married into the Verplancks, Helen’s ancestors.

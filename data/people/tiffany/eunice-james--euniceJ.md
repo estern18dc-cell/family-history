@@ -10,4 +10,4 @@ x-bc: ["99","278"]
 x-q: 1
 ---
 
-Born in Scituate, died in Oxford.
+Eunice James was born in Scituate, the daughter of John James Jr. and Prudence Stanton. She died in Oxford.

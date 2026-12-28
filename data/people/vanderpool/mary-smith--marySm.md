@@ -9,4 +9,4 @@ link to child: likely
 x-bc: ["91"]
 ---
 
-Known only as Sarah’s mother, and not documented even in that{849}. Smith is the hardest surname in this kind of search: even if a record for her surfaces, telling her apart from the rest will need a named father or a place, and neither has been found.
+Mary Smith was the wife of Samuel Ellison, and is thought to have been the mother of Sarah Ellison. {849}

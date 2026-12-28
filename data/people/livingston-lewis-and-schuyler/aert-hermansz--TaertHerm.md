@@ -8,4 +8,4 @@ link to child: proved
 x-bc: ["418"]
 ---
 
-Of Nijkerk in Gelderland, named in the marriage register there on 19 December 1613.
+Aert Hermansz lived at Nijkerk in Gelderland, where he was named in a marriage entry of 19 December 1613.

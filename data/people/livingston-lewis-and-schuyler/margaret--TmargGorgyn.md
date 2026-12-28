@@ -7,4 +7,4 @@ branch: l
 link to child: likely
 ---
 
-Wife of William Livingston of Gorgyn, named in his Newbottle charter among the souls for whose weal it was granted. No surname is given her. {582}
+Margaret was the wife of William Livingston of Gorgyn. She was named in his charter to Newbottle among the souls for whose good it was granted. Her surname is not known. {582}

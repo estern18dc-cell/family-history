@@ -7,4 +7,4 @@ branch: tm
 link to child: proved
 ---
 
-Loulie Josephine’s elder sister, born at Bremen on 19 January 1900, while their father was in Germany on the cotton trade. She married Christopher J. Dunphy, a New York broker, at Philadelphia in April 1927, swearing out the licence application that names both their parents and their mother’s maiden name{645}. She died in 1943.
+Rebecca George Thomson was born at Bremen on 19 January 1900, while her father was in Germany on the cotton trade. She was the elder sister of Loulie Josephine Thomson. In April 1927 she married Christopher J. Dunphy, a New York broker, at Philadelphia. {645} She died in 1943.

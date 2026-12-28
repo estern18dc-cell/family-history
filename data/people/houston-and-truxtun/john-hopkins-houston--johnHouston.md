@@ -9,4 +9,4 @@ link to child: proved
 x-bc: ["139","83","164","84"]
 ---
 
-Eldest son of a merchant and state senator in Lancaster County, Pennsylvania. He worked at the Treasury in Washington for more than fifty years.
+John Hopkins Houston was born in 1796, the eldest son of Samuel Houston, a merchant and state senator in Lancaster County, Pennsylvania, and Sarah Hopkins. He worked at the Treasury in Washington for more than fifty years.

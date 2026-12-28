@@ -8,4 +8,4 @@ branch: f
 link to child: proved
 ---
 
-Third son of the Cornet, born in August 1641, a deputy for Scituate, dead on 4 May 1711. Among his children the genealogy lists “Eunice. Mar. 1683. m. Dea. John James, a man of great business note in Scituate, in 1700.” {1018}
+Benjamin Stetson was born in August 1641, the third son of Cornet Robert Stetson. He was a deputy for Scituate and died on 4 May 1711. His daughter Eunice married Deacon John James, “a man of great business note in Scituate, in 1700.” {1018}

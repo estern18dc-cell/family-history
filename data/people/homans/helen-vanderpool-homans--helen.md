@@ -9,4 +9,4 @@ link to child: proved
 x-bc: ["218","219"]
 ---
 
-Born at the Harkness Pavilion in New York. She grew up in Englewood, New Jersey, the daughter of two champion golfers.
+Helen Vanderpool Homans was born in 1939 at the Harkness Pavilion in New York. She grew up in Englewood, New Jersey, the daughter of two champion golfers, Gene Homans and Marian Bennett.

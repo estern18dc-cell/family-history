@@ -7,4 +7,4 @@ branch: f
 link to child: proved
 ---
 
-Of Roxbury, living in the part called Muddy River, now Brookline. He married Lucy Smith on 4 July 1641, was a freeman in 1646, and died on 15 July 1689. His will, made three days before, provides for his daughters “Mary, wh. m. 13 Dec. 1665, Thomas Boylston; Abigail, w. of Rev. John Wise; Joanna Stanton; and Lucy Monk.” The daughter who married Thomas Boylston was the grandmother of President John Adams’s mother. He was not of the Gardiners of Gardiner’s Island. {1019}
+Thomas Gardner lived at Roxbury, in the part called Muddy River, now Brookline. He married Lucy Smith on 4 July 1641 and was a freeman in 1646. He died on 15 July 1689, three days after making a will that provided for his daughters Mary, wife of Thomas Boylston, Abigail, wife of the Rev. John Wise, Joanna Stanton and Lucy Monk. Mary Boylston was the grandmother of President John Adams’s mother. {1019}

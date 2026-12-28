@@ -7,4 +7,4 @@ branch: k
 link to child: likely
 ---
 
-Of Sutton in Massachusetts, where he was a selectman in 1732. Entered here as Ruth’s father on the strength of a birth record and a pair of names, not of any document that says so. {1011}
+John Bounds lived at Sutton in Massachusetts, where he was a selectman in 1732. He and his wife Eunice were probably the parents of Ruth Bound. {1011}

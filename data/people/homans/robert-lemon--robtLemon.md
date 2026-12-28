@@ -6,4 +6,4 @@ branch: h
 link to child: likely
 ---
 
-Of Salem, father of the Mary who married Alexander Seers. {1034}
+Robert Lemon lived in Salem and was the father of Mary Lemon, who married Alexander Seers. {1034}

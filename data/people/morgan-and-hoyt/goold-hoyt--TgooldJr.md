@@ -9,4 +9,4 @@ link to child: proved
 x-bc: ["132","163"]
 ---
 
-New York merchant in the East India and China trade. “He possessed great wealth.”
+Goold Hoyt, born in 1769, was a New York merchant in the East India and China trade, and it was said of him that “He possessed great wealth.” He died in 1842.

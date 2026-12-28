@@ -9,4 +9,4 @@ link to child: proved
 x-bc: ["107","254"]
 ---
 
-Married Maria Kierstede on 18 May 1723.
+James Livingston was born in 1701. He married Maria Kierstede on 18 May 1723 and died in 1763.

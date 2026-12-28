@@ -9,4 +9,4 @@ link to child: proved
 x-bc: ["129"]
 ---
 
-Of Milford. Milford records call him Sergeant Daniel.
+Daniel Baldwin of Milford was born in 1668, the son of Daniel Baldwin, and died about 1725. He was known as Sergeant Daniel. His wife was named Sarah.

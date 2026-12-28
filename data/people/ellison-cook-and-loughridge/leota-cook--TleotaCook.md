@@ -9,4 +9,4 @@ link to child: likely
 x-bc: ["573"]
 ---
 
-Jule's mother, buried at Battle Creek with her husband. Named as a surviving daughter in her own mother's 1918 obituary. {573}
+Leota Cook was the daughter of Hugh Cook and Mary R. Ellison. She married Joseph Michael Sommers and was the mother of Jule. She was still living in 1918, when her mother died, and is buried at Battle Creek with her husband. {573}

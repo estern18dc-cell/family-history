@@ -9,4 +9,4 @@ link to child: proved
 x-bc: ["262"]
 ---
 
-Known only as Sarah’s mother.
+Nancy Weary was the wife of Thomas Sheppard and the mother of Sarah Ann Sheppard.

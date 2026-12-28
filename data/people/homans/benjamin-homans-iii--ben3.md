@@ -9,4 +9,4 @@ link to child: proved
 x-bc: ["143"]
 ---
 
-Born in Bordeaux while his parents were in France.
+Benjamin Homans was born in 1799 in Bordeaux, while his parents, Benjamin Homans and Martha Newell, were in France.

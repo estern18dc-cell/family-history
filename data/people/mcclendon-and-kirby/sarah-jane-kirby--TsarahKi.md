@@ -9,4 +9,4 @@ link to child: likely
 x-bc: ["366"]
 ---
 
-Born in South Carolina and married at sixteen. She is buried at Oakland Cemetery, Atlanta.
+Sarah Jane Kirby was born in South Carolina in 1832. She married Jonathan Jackson McClendon at sixteen. She died in 1887 and is buried at Oakland Cemetery, Atlanta.

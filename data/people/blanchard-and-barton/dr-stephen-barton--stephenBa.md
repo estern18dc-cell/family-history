@@ -9,4 +9,4 @@ link to child: likely
 x-bc: ["119"]
 ---
 
-Physician. Clara Barton’s grandfather.
+Dr. Stephen Barton was a physician, born in 1740, the son of Edmund Barton. He died in 1804. He was a nephew of Caleb Barton and the grandfather of Clara Barton.

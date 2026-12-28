@@ -9,4 +9,4 @@ link to child: likely
 x-bc: ["134","280"]
 ---
 
-Baptized in Albany on 3 August 1707. He married in 1732 and settled in Newark, where his parents had moved.
+Johannes Vanderpool was baptized in Albany on 3 August 1707. He married Apphia Davis in 1732 and settled in Newark, where his parents had moved.

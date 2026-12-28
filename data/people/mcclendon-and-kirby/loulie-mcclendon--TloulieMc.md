@@ -9,4 +9,4 @@ link to child: likely
 x-bc: ["366"]
 ---
 
-Born in Coweta County, Georgia. Widowed at twenty-nine, she married again, to a Donalson of Bainbridge, and appears under that name in the 1920 census. She died at Albany, Georgia, where her granddaughter would die forty-five years later.
+Loulie McClendon was born in Coweta County, Georgia, in 1857. She married Capt. Walter Scott Gordon and was widowed at twenty-nine. She married again, to a Donalson of Bainbridge, and was living under that name in 1920. She died in 1931 at Albany, Georgia, where her granddaughter would die forty-five years later.

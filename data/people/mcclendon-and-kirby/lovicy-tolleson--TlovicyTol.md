@@ -8,4 +8,4 @@ link to child: likely
 x-bc: ["424"]
 ---
 
-A daughter of John Tolleson, and the approved line of descent for his patriot record.
+Lovicy Tolleson was a daughter of John Tolleson, a patriot of the Revolution. She married Richard Kirby.

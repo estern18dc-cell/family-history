@@ -5,4 +5,4 @@ branch: l
 link to child: likely
 ---
 
-Of Carse, or Kerse, in Stirlingshire, and the man from whom the estate came into this family: his daughter Marjory was his heiress, and her second husband took the name of the place. {583}
+John Stirling held the estate of Carse, or Kerse, in Stirlingshire. His daughter Marjory was his heiress, and the estate passed to her and her second husband, John Menteith, who became known as John Menteith of Kerse. {583}

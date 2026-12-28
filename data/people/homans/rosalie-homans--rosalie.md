@@ -9,4 +9,4 @@ link to child: proved
 x-bc: ["291"]
 ---
 
-Born in St. Louis.
+Rosalie Homans was born in St. Louis in 1841, the daughter of Isaac Smith Homans and Sarah Ann Sheppard.

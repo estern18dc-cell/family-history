@@ -8,4 +8,4 @@ branch: m
 link to child: likely
 ---
 
-Born at Durham on 22 June 1763, the daughter of Daniel Dimock and Thankful Merriman, who had married there the year before. She was twenty-one when she married{720}.
+Thankful Dimock was born at Durham on 22 June 1763, the daughter of Daniel Dimock and Thankful Merriman, who had married there the year before. She was twenty-one when she married James Robinson junior. {720}

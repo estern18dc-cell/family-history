@@ -9,4 +9,4 @@ link to child: likely
 x-bc: ["108"]
 ---
 
-Daughter of the Rev. Dr. Pettingal, a clergyman in Caernarvonshire in north Wales. Her own given name is not recorded in any source read here: “Anne” came into this tree from Wikipedia and should not be relied on{680}.
+Miss Pettingal, whose first name is not known, was the daughter of the Rev. Dr. Pettingal, a clergyman in Caernarvonshire in north Wales. She was the mother of Francis Lewis. {680}

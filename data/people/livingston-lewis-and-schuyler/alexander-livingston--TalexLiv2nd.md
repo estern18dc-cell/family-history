@@ -8,4 +8,4 @@ link to child: likely
 x-bc: ["465"]
 ---
 
-Second son of the first Lord Livingston of Callendar, and the supposed father of the third lord. The family history says only “supposed,” which is honest: it is the explanation that makes the succession work — the third lord was nephew to the second — but it is not documented outright.
+Alexander Livingston was the second son of James, first Lord Livingston of Callendar. He was probably the father of James, the third lord, who succeeded his uncle, the second lord.

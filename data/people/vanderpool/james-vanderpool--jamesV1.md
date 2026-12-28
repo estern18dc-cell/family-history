@@ -10,4 +10,4 @@ x-bc: ["92","91"]
 x-q: 1
 ---
 
-Of Newark. He married in 1775 and died at about 30, when his son was a small child.
+James Vanderpool of Newark was born in 1748. He married Mary Ryan in 1775 and died at about 30, when his son was a small child.

@@ -7,4 +7,4 @@ branch: k
 link to child: likely
 ---
 
-Sergeant, of Fairfield, named with his wife Susanna in the record that identifies his daughter Abigail: in 1681 John Barlow “was husband of Abigail dau. of Robert and Susanna Lockwood.” {581}
+Sergeant Robert Lockwood lived at Fairfield with his wife Susanna. Their daughter Abigail was the wife of John Barlow. {581}

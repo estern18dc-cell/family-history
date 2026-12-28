@@ -10,4 +10,4 @@ link to child: likely
 x-bc: ["570"]
 ---
 
-Joan's mother, and the reason Joan was Ann Sommers later in life: Sommers was her mother's maiden name, not a second husband's. Born 2 October 1894 at Coffeyville, Montgomery County, Kansas, daughter of Joseph Michael Sommers and Leota Cook; she remarried a Lyon in 1947 and died in Florida in June 1983. {570} Her parents are buried at Battle Creek, Michigan, which explains the one family memory that never fitted: Battle Creek belongs to Joan's maternal grandparents, not to Joan's own birth. The name Jule itself is Irish, not German — her grandmother was Julia O'Sullivan of County Cork.
+Jule Sommers was born on 2 October 1894 at Coffeyville, Montgomery County, Kansas, the daughter of Joseph Michael Sommers and Leota Cook. Her name came from her Irish grandmother, Julia O’Sullivan of County Cork. She married Raymond Speed Davis, and their daughter Joan later took her mother’s maiden name and was known as Ann Sommers. In 1947 Jule married again, to a Mr. Lyon. She died in Florida in June 1983. {570} Her parents are buried at Battle Creek, Michigan.

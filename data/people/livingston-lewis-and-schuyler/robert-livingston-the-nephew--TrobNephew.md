@@ -9,4 +9,4 @@ link to child: proved
 x-bc: ["254","107"]
 ---
 
-Came from Edinburgh in 1687 to help his uncle Robert run the business at Albany.
+Robert Livingston, “the Nephew”, came from Edinburgh in 1687 to help his uncle Robert run the business at Albany. He married Margarita Schuyler.

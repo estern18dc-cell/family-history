@@ -9,4 +9,4 @@ link to child: proved
 x-bc: ["107"]
 ---
 
-Married Susan Smith in 1747.
+Robert James Livingston was born in 1725. He married Susan Smith in 1747 and died in 1771.

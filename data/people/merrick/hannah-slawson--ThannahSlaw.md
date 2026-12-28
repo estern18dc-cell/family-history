@@ -8,4 +8,4 @@ link to child: likely
 x-bc: ["502"]
 ---
 
-Daughter of George Slawson of Stamford, and wife of the elder John Gold.
+Hannah Slawson was the daughter of George Slawson of Stamford and the wife of the elder John Gold.

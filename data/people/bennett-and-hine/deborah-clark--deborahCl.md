@@ -8,4 +8,4 @@ branch: b
 x-bc: ["241"]
 ---
 
-Mother of Naomi.
+Deborah Clark (1718–1789) married Deacon Phineas Peck and was the mother of Naomi.

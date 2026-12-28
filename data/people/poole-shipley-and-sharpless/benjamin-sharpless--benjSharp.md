@@ -8,4 +8,4 @@ branch: gq
 link to child: proved
 ---
 
-Born at Nether Providence in the eleventh month of 1709 and died at Middletown in 1785. His first wife, Edith Broome, whom he married at Concord Meeting in 1737, died in 1744 in her twenty-sixth year leaving three children; he married Martha Mendenhall at Concord in 1746. In the ninth month of 1763 five of his children died inside three weeks{744}.
+Benjamin Sharpless was born at Nether Providence in the eleventh month of 1709, the son of Joseph Sharples and Lydia Lewis. He married Edith Broome at Concord Meeting in 1737. She died in 1744, in her twenty-sixth year, leaving three children. He married Martha Mendenhall at Concord in 1746. In the ninth month of 1763 five of his children died within three weeks. He died at Middletown in 1785. {744}

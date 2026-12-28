@@ -8,4 +8,4 @@ branch: gd
 x-bc: ["480"]
 ---
 
-Her husband’s executrix, and the thread that ties the Virginia will to the Georgia family: she is said to have lived afterwards with her son Cary in South Carolina and then Georgia, and a Martha Cox is entered among the members of Long Creek Baptist Church in Warren County with a note that she died. Her maiden name is not known.
+Martha Cox was the wife of William Cox of Orange County, Virginia, and the executrix of his will. She is said to have lived afterwards with her son Cary in South Carolina and then in Georgia, and may have been the Martha Cox who belonged to Long Creek Baptist Church in Warren County. She had died by 1812. Her maiden name is not known.
