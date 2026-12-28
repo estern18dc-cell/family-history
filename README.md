@@ -4,7 +4,7 @@ Research and source for a private interactive family tree covering the Stern/Mar
 (Poland, via Washington D.C.) and the Homans/Bennett/Thompson line (New England, the Hudson
 Valley, Georgia and the British Isles).
 
-As of the last push: **961 people, 1,036 citations, 95 records, 320 rated links.**
+As of the last push: **965 people, 1,046 citations, 95 records, 322 rated links.**
 
 > **Private by request.** The commissioned reports this builds on were shared on the condition
 > that they not be posted publicly, including on Ancestry, with copyright specifically flagged
