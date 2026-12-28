@@ -4,8 +4,7 @@ Research and source for a private interactive family tree covering the Stern/Mar
 (Poland, via Washington D.C.) and the Homans/Bennett/Thompson line (New England, the Hudson
 Valley, Georgia and the British Isles).
 
-As of the last push: **571 people, 485 direct ancestors, 292 dated events, 440 citations,
-132 rated links, 15 generations deep.**
+As of the last push: **961 people, 1,036 citations, 95 records, 320 rated links.**
 
 > **Private by request.** The commissioned reports this builds on were shared on the condition
 > that they not be posted publicly, including on Ancestry, with copyright specifically flagged
@@ -24,8 +23,9 @@ research/   OPEN-ENDS.md  every ancestor with no known parents
             BRIEF.md      what's been tried, what's blocked, what to order
 ```
 
-Build: `cd src && python3 -I build.py` → writes `index.html` (~1.4 MB, gitignored).
-Verify: `node scripts/full.js` must print `BAD 0` and `ERRORS 0` before any publish.
+Build: `python3 src/build.py` → writes `dist/index.html` (gitignored). Set `FH_OUT` to build somewhere else.
+Check: `node scripts/check.js` must print `OK`. See `CONTRIBUTING.md` for how to edit a person.
+Full browser check: `node scripts/full.js` must print `BAD 0` and `ERRORS 0` before any publish.
 
 ## Data shapes (src/data.js)
 

@@ -6,3 +6,5 @@ node_modules/
 roots/img/
 roots/index.html
 roots/*.png
+
+dist/
