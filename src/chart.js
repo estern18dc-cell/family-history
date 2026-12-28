@@ -73,7 +73,7 @@ function fanLabels(){
     const out=(s,fs)=>{const L=wrap(s,fs,rad,Math.max(arcIn>=fs*.95?1:0,Math.floor((arcIn-3)/(fs*1.12))));return L&&{a:0,L}};
     const pref=(side&&n.d>=2)||arc<rad*1.25?[out,along]:[along,out];
     let hit=null;
-    find:for(const s of [...new Set([name,brief,brief.replace(/^(\p{L})\S+ (?=\p{Lu})/u,'$1. ')])])for(let fs=top;fs>=(s===name&&brief!==name?12:narrow()?10:11);fs--)for(const f of pref){hit=f(s,fs);if(hit){hit.fs=fs;break find}}
+    find:for(const s of [...new Set([name,brief,brief.replace(/^(\p{L})\S+ (?=\p{Lu})/u,'$1. ')])])for(let fs=top;fs>=(s===name&&brief!==name?12:narrow()?9:11);fs--)for(const f of pref){hit=f(s,fs);if(hit){hit.fs=fs;break find}}
     if(!hit){n.shown=false;miss++;return}
     const {L,fs}=hit,lh=fs*(hit.a?1.18:1.12),dfs=Math.max(10.5,fs-2);
     const room=hit.a?(rad+4)>=(L.length+1)*lh&&tw(dates,dfs,400)<arc-pad:arcIn>=(L.length+1)*lh&&tw(dates,dfs,400)<rad;
