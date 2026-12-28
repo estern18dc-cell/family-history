@@ -1,5 +1,5 @@
 ---
-name: August Lawrence Stern
+name: August Laurence Stern
 also known as: Born Abram Lajb Nasturci; Abraham Stern until the 1920s
 relation: Your great-grandfather
 dates: 1898–1969
