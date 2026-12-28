@@ -1,0 +1,11 @@
+---
+name: Esther Hanna Buchman
+also known as: née Nasturci
+relation: Joseph’s older sister
+dates: 1872–1924
+parents: moses, hinda
+branch: st
+x-bc: ["9","196"]
+---
+
+The oldest of the known children, and the last to cross. She arrived in 1920, aged about 48, with her husband Nachemin Buchman, then 60, and family. She died in the Bronx four years later.

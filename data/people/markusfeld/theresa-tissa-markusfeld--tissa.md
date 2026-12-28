@@ -1,0 +1,11 @@
+---
+name: Theresa “Tissa” Markusfeld
+also known as: Feige Ruchla
+relation: Marcia’s older sister
+dates: 1891–1965
+parents: zelman, chaja
+branch: mk
+x-bc: ["37","176","40","303","51","52"]
+---
+
+A dress designer who led the Markusfelds to America, bringing her brother of 14. She became a citizen in 1927 and went back to Poland in 1934. After Marcia’s death she gave Laurence a home, and he was with her again in 1950.

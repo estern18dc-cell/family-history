@@ -8,3 +8,4 @@ roots/index.html
 roots/*.png
 
 dist/
+src/data.js

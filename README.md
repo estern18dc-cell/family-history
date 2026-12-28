@@ -14,20 +14,25 @@ As of the last push: **965 people, 1,046 citations, 95 records, 322 rated links.
 ## Layout
 
 ```
-src/        the site: app.html (template), shared.js, tree.js, assets.js (world map), build.py
-src/data.js every person, event, place, citation and verdict — the real artifact
-scripts/    dig*.js   data writers, run in order, each appends and re-validates
-            patch*.py template/layout changes, NOT idempotent (each asserts a count)
-            full.js   Playwright check of every person page and record, desktop + mobile
-research/   OPEN-ENDS.md  every ancestor with no known parents
-            BRIEF.md      what's been tried, what's blocked, what to order
+data/people/   one file per person, grouped by branch — the source of truth. See CONTRIBUTING.md
+data/sources.txt   every citation, one numbered line each
+data/other/    events, places, records, proof verdicts, leads (JSON, one item per line)
+src/           the site: app.html (template), shared.js, fanrows.js, assets.js, fonts.css, build.py
+scripts/       datafiles.js  join (data/ -> src/data.js) and split (src/data.js -> data/)
+               check.js      data integrity check, run by GitHub on every change
+               dig*.js       research writers; full.js is the Playwright check of the built page
+research/      open ends, briefs, method notes
 ```
 
-Build: `python3 src/build.py` → writes `dist/index.html` (gitignored). Set `FH_OUT` to build somewhere else.
-Check: `node scripts/check.js` must print `OK`. See `CONTRIBUTING.md` for how to edit a person.
-Full browser check: `node scripts/full.js` must print `BAD 0` and `ERRORS 0` before any publish.
+Build: `python3 src/build.py` joins `data/` into `src/data.js` (generated, gitignored) and writes
+`dist/index.html`. Set `FH_OUT` to build somewhere else.
+Check: `node scripts/check.js` must print `OK`.
 
-## Data shapes (src/data.js)
+**For a Claude session running a dig script:** `src/data.js` is no longer committed. Run
+`node scripts/datafiles.js join`, run the dig against `src/data.js`, then
+`node scripts/datafiles.js split` and commit the changed files under `data/`.
+
+## Data shapes (the generated src/data.js)
 
 | Structure | Shape |
 |---|---|

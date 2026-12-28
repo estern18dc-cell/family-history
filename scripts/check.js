@@ -1,7 +1,8 @@
-// Checks src/data.js for broken links between people, sources, places and records.
+// Checks the files in data/ for broken links between people, sources, places and records.
 // Usage: node scripts/check.js      Exits 1 and lists the problems if anything is wrong.
 const path = require('path');
-const { PEOPLE, EV, PL, REC, PROOF, NOTES } = require(path.join(__dirname, '..', 'src', 'data.js'));
+let D; try { D = require('./datafiles.js').join() } catch (e) { console.log('1 PROBLEMS\n  ' + e.message); process.exit(1) }
+const { PEOPLE, EV, PL, REC, PROOF, NOTES } = D;
 const bad = [];
 const has = k => Object.prototype.hasOwnProperty.call(PEOPLE, k);
 for (const [k, p] of Object.entries(PEOPLE)) {

@@ -1,0 +1,11 @@
+---
+name: Full Name
+relation: Your 9th great-grandfather
+dates: 1650–1720
+parents: fathersId, mothersId
+spouses: spousesId
+branch: k
+link to child: likely
+---
+
+One paragraph about the person. Cite a source by its number in data/sources.txt like this {123}.

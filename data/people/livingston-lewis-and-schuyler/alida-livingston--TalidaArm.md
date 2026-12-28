@@ -1,0 +1,11 @@
+---
+name: Alida Livingston
+relation: Gertrude’s sister
+dates: 1761–1822
+parents: TjudgeRRL, TmargBeek
+spouses: 
+branch: l
+x-bc: ["463"]
+---
+
+Married General John Armstrong, who served as Minister to France and as Secretary of War during the War of 1812 — in office when the British burned Washington.
