@@ -1,6 +1,6 @@
 ---
 name: William, fourth Lord Livingston of Callendar
-relation: Your 14th great-grandfather
+relation: 14th great-grandfather
 parents: Tjames3Lord
 spouses: TagnesHep
 branch: l

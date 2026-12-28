@@ -1,6 +1,6 @@
 ---
 name: Eliphalet Howe
-relation: Your 5th great-grandfather
+relation: 5th great-grandfather
 dates: 1767–1848
 parents: josephH, hepzibah
 spouses: susannaW

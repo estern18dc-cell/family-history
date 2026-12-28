@@ -1,6 +1,6 @@
 ---
 name: Magister James Livingston
-relation: Your 13th great-grandfather
+relation: 13th great-grandfather
 dates: d. 1547
 parents: Twm4Lord
 spouses: 

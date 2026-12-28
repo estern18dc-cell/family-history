@@ -1,6 +1,6 @@
 ---
 name: James Livingston of Edinburgh
-relation: Your 9th great-grandfather
+relation: 9th great-grandfather
 dates: 1646–1673
 parents: TrevJohn, TjanetF
 spouses: 

@@ -1,6 +1,6 @@
 ---
 name: William Loughridge
-relation: Your 5th great-grandfather
+relation: 5th great-grandfather
 dates: 1771–1851
 spouses: TmargAnderson
 branch: el

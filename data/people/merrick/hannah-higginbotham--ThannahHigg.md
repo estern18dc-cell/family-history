@@ -1,6 +1,6 @@
 ---
 name: Hannah Higginbotham
-relation: Your 8th great-grandmother
+relation: 8th great-grandmother
 parents: TrichHigg, TelizMunson
 spouses: TjohnGoldJr
 branch: k

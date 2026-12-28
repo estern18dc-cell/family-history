@@ -1,7 +1,7 @@
 ---
 name: Sarah, wife of Thomas Cooper
 also known as: Sarah Slye?
-relation: Your 10th great-grandmother
+relation: 10th great-grandmother
 dates: d. 1688
 spouses: TthomasCoop
 branch: k

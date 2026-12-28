@@ -1,6 +1,6 @@
 ---
 name: Thomas Jefferson Mahon
-relation: Your 3rd great-grandfather
+relation: 3rd great-grandfather
 dates: 1814–1907
 parents: TwpMahon, TmillyGoodman
 spouses: TrebeccaBaker

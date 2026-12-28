@@ -1,7 +1,7 @@
 ---
 name: Dorothy Bird
 also known as: Dorothy, wife of Thomas Lord
-relation: Your 11th great-grandmother
+relation: 11th great-grandmother
 dates: c. 1589–1675
 parents: robtBirdTow
 spouses: thomasLordHart

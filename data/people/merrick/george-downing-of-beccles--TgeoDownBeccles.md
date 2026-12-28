@@ -1,6 +1,6 @@
 ---
 name: George Downing of Beccles
-relation: Your 13th great-grandfather
+relation: 13th great-grandfather
 dates: d. 1564
 parents: 
 spouses: TcicelyDown

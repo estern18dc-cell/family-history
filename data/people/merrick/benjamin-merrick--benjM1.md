@@ -1,6 +1,6 @@
 ---
 name: Benjamin Merrick
-relation: Your 7th great-grandfather
+relation: 7th great-grandfather
 dates: b. 1707
 parents: captJohn, maryDay
 spouses: mercyH

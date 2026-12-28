@@ -1,6 +1,6 @@
 ---
 name: James Tiffany
-relation: Your 9th great-grandfather
+relation: 9th great-grandfather
 dates: d. 1732
 parents: humphrey, elizT
 spouses: bethiah

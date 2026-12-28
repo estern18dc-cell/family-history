@@ -1,6 +1,6 @@
 ---
 name: Gertrude Parker Truxtun
-relation: Your 4th great-grandmother
+relation: 4th great-grandmother
 dates: 1804–1870
 parents: commodore, maryF
 spouses: johnHouston

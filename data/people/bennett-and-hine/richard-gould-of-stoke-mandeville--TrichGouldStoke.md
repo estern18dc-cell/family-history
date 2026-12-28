@@ -1,6 +1,6 @@
 ---
 name: Richard Gould of Stoke Mandeville
-relation: Your 12th great-grandfather
+relation: 12th great-grandfather
 branch: b
 link to child: likely
 ---

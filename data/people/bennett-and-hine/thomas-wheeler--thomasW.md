@@ -1,6 +1,6 @@
 ---
 name: Thomas Wheeler
-relation: Your 10th great-grandfather
+relation: 10th great-grandfather
 dates: 1589–1654
 parents: TwheelerElder
 spouses: annW

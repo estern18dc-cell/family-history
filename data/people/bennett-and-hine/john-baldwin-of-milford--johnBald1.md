@@ -1,6 +1,6 @@
 ---
 name: John Baldwin of Milford
-relation: Your 9th great-grandfather
+relation: 9th great-grandfather
 dates: d. 1681
 spouses: maryBruen
 branch: b

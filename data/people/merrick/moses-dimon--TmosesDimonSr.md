@@ -1,6 +1,6 @@
 ---
 name: Moses Dimon
-relation: Your 9th great-grandfather
+relation: 9th great-grandfather
 dates: d. 1684
 parents: TthomasDimon
 spouses: TabigailWard

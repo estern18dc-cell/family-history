@@ -1,6 +1,6 @@
 ---
 name: Elder Elihu Marsh
-relation: Your 6th great-grandfather
+relation: 6th great-grandfather
 dates: b. 1717
 parents: thomasMarsh, eunicePark
 spouses: sariahAbby

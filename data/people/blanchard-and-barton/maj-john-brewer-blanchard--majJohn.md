@@ -1,6 +1,6 @@
 ---
 name: Maj. John Brewer Blanchard
-relation: Your 5th great-grandfather
+relation: 5th great-grandfather
 dates: 1780–1850
 parents: samuelBl, susannaT
 spouses: silence

@@ -1,6 +1,6 @@
 ---
 name: Caleb Barton
-relation: Your 7th great-grandfather
+relation: 7th great-grandfather
 dates: b. 1705
 parents: samuelBa, hannahBr
 spouses: susannaM

@@ -1,6 +1,6 @@
 ---
 name: Thankful Dimock
-relation: Your 6th great-grandmother
+relation: 6th great-grandmother
 dates: b. 1763
 parents: danielDim, thankfulMer
 spouses: jamesRobJr

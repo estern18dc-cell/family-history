@@ -30,4 +30,4 @@ function wedge(cx,cy,r0,r1,a0,a1){const p=(r,a)=>[cx+r*Math.sin(a),cy-r*Math.cos
 const RINGS=5,CR=88,R=[88,192,300,408,520,634];
 const MW=8000,merc=(a,b)=>[(b+180)/360*MW,MW/2-(MW/(2*Math.PI))*Math.log(Math.tan(Math.PI/4+a*Math.PI/360))];
 const placeEv=k=>EV.filter(e=>e[5]===k);
-const GEN=['You','Parents','Grandparents','Great-grandparents','2nd great-grandparents','3rd great','4th great','5th great','6th great','7th great','8th great','9th great','10th great','11th great','12th great','13th great'];
+const GEN=['Emmett, August and Finn','Parents','Grandparents','Great-grandparents','2nd great-grandparents','3rd great','4th great','5th great','6th great','7th great','8th great','9th great','10th great','11th great','12th great','13th great'];

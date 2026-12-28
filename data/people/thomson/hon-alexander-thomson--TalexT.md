@@ -1,6 +1,6 @@
 ---
 name: Hon. Alexander Thomson
-relation: Your 4th great-grandfather
+relation: 4th great-grandfather
 dates: 1788–1848
 parents: TarchTh
 spouses: TjaneGr, TabigailBl

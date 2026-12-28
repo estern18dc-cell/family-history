@@ -1,6 +1,6 @@
 ---
 name: Henry Sheaff
-relation: Your 6th great-grandfather
+relation: 6th great-grandfather
 dates: c. 1751–1820
 parents: 
 spouses: TsabinaLydig

@@ -1,6 +1,6 @@
 ---
 name: Nathaniel Mead
-relation: Your 8th great-grandfather
+relation: 8th great-grandfather
 parents: TdavidMead
 spouses: 
 branch: f

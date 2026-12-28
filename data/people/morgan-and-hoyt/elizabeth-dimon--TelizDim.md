@@ -1,6 +1,6 @@
 ---
 name: Elizabeth Dimon
-relation: Your 6th great-grandmother
+relation: 6th great-grandmother
 dates: 1746–1834
 parents: TebenezerDim, TmaryBurr
 spouses: TgooldSr

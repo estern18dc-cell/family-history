@@ -1,6 +1,6 @@
 ---
 name: Melgert Wynantse Vanderpoel
-relation: Your 9th great-grandfather
+relation: 9th great-grandfather
 dates: 1646–1710
 parents: wynantG, tryntje
 spouses: ariaantje

@@ -1,6 +1,6 @@
 ---
 name: Samuel Coley Jr.
-relation: Your 8th great-grandfather
+relation: 8th great-grandfather
 parents: TsamColey, TannPrudden
 spouses: 
 branch: b

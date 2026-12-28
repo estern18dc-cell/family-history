@@ -1,6 +1,6 @@
 ---
 name: Hannah Sallows
-relation: Your 9th great-grandmother
+relation: 9th great-grandmother
 dates: 1654–
 parents: TrobertSall, TfreebornW
 spouses: TnichGroves

@@ -1,6 +1,6 @@
 ---
 name: Capt. Adriaen Post
-relation: Your 10th great-grandfather
+relation: 10th great-grandfather
 dates: d. 1677
 parents: 
 spouses: 

@@ -1,6 +1,6 @@
 ---
 name: Judge George Western Thompson
-relation: Your 4th great-grandfather
+relation: 4th great-grandfather
 dates: 1806–1888
 parents: TjohnTh, TsarahTa
 spouses: TelizSt

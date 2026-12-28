@@ -1,6 +1,6 @@
 ---
 name: Mary Clark
-relation: Your 9th great-grandmother
+relation: 9th great-grandmother
 dates: d. 1755
 parents: johnClarkSp, maryClarkSr
 spouses: davidMorgSr

@@ -1,6 +1,6 @@
 ---
 name: Engeltie Van Schaick
-relation: Your 9th great-grandmother
+relation: 9th great-grandmother
 dates: 1659–1689
 parents: Tgoosen, TannaLi
 spouses: TpieterS

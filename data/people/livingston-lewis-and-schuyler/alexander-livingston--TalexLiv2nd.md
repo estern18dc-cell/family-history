@@ -1,6 +1,6 @@
 ---
 name: Alexander Livingston
-relation: Your 16th great-grandfather
+relation: 16th great-grandfather
 parents: Tjames1Lord
 spouses: 
 branch: l

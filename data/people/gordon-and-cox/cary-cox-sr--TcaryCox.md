@@ -1,6 +1,6 @@
 ---
 name: Cary Cox Sr.
-relation: Your 6th great-grandfather
+relation: 6th great-grandfather
 dates: c. 1736–1814
 parents: TwilliamCox, TmarthaCox
 spouses: TmaryHorne

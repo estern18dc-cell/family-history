@@ -1,6 +1,6 @@
 ---
 name: Robert Moulton of Brimfield
-relation: Your 8th great-grandfather
+relation: 8th great-grandfather
 dates: 1675–1756
 parents: robertMo3, maryCk
 spouses: hannahGr

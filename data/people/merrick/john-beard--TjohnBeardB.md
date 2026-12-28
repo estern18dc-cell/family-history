@@ -1,6 +1,6 @@
 ---
 name: John Beard
-relation: Your 12th great-grandfather
+relation: 12th great-grandfather
 dates: d. 1600/1
 parents: 
 spouses: TclemenceB

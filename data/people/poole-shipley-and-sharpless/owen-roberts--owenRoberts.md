@@ -1,6 +1,6 @@
 ---
 name: Owen Roberts
-relation: Your 8th great-grandfather
+relation: 8th great-grandfather
 dates: ?
 spouses: maryRoberts
 branch: gq

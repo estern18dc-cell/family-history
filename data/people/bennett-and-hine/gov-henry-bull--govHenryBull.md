@@ -1,6 +1,6 @@
 ---
 name: Gov. Henry Bull
-relation: Your 10th great-grandfather
+relation: 10th great-grandfather
 dates: d. 1694
 branch: b
 link to child: likely

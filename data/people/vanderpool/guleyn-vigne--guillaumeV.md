@@ -1,7 +1,7 @@
 ---
 name: Guleyn Vigne
 also known as: Guillaume, Gulyn, Julian
-relation: Your 11th great-grandfather
+relation: 11th great-grandfather
 dates: d. c. 1632
 parents: 
 spouses: adrienne

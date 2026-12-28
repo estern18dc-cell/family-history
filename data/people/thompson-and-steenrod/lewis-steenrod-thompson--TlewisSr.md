@@ -1,6 +1,6 @@
 ---
 name: Lewis Steenrod Thompson
-relation: Your 2nd great-grandfather
+relation: 2nd great-grandfather
 dates: 1865–1936
 parents: TcolWP
 spouses: Tgeraldine

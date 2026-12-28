@@ -1,6 +1,6 @@
 ---
 name: Jeremiah Baldwin the elder
-relation: Your 7th great-grandfather
+relation: 7th great-grandfather
 dates: bapt. 1706
 parents: danielBa3, sarahBa
 spouses: hannahBa

@@ -1,6 +1,6 @@
 ---
 name: John Fiske of Wenham
-relation: Your 9th great-grandfather
+relation: 9th great-grandfather
 dates: d. 1683
 parents: phineasFi
 branch: b

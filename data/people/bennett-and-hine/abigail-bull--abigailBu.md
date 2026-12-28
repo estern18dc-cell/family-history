@@ -1,6 +1,6 @@
 ---
 name: Abigail Bull
-relation: Your 5th great-grandmother
+relation: 5th great-grandmother
 dates: 1768–1815
 parents: jirehBull, sibellaPk
 spouses: davidBa

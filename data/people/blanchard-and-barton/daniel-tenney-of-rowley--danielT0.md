@@ -1,6 +1,6 @@
 ---
 name: Daniel Tenney of Rowley
-relation: Your 9th great-grandfather
+relation: 9th great-grandfather
 dates: 1653/4–c. 1747
 parents: thomasT, annT
 spouses: elizSt

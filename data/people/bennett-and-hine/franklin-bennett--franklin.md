@@ -1,6 +1,6 @@
 ---
 name: Franklin Bennett
-relation: Your 3rd great-grandfather
+relation: 3rd great-grandfather
 dates: 1827–1876
 parents: orrin, marthaB
 spouses: almiraH

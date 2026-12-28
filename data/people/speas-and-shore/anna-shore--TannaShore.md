@@ -1,6 +1,6 @@
 ---
 name: Anna Shore
-relation: Your 4th great-grandmother
+relation: 4th great-grandmother
 dates: fl. 1813
 parents: TjohannesShore, TelizBoeckel
 spouses: TjohnHSpeas

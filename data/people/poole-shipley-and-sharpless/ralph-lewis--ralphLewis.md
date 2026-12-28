@@ -1,6 +1,6 @@
 ---
 name: Ralph Lewis
-relation: Your 8th great-grandfather
+relation: 8th great-grandfather
 dates: d. c. 1710
 spouses: maryLewis
 branch: gq

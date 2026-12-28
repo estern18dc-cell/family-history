@@ -1,6 +1,6 @@
 ---
 name: Thomas Hine
-relation: Your 9th great-grandfather
+relation: 9th great-grandfather
 dates: d. 1697/8
 parents: 
 spouses: 

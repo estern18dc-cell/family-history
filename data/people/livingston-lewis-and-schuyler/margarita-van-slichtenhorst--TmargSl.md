@@ -1,6 +1,6 @@
 ---
 name: Margarita Van Slichtenhorst
-relation: Your 10th great-grandmother
+relation: 10th great-grandmother
 dates: c. 1628–c. 1709
 parents: Tbrant
 spouses: TphilipS

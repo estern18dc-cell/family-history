@@ -1,6 +1,6 @@
 ---
 name: Wynant Gerritse Vanderpoel
-relation: Your 10th great-grandfather
+relation: 10th great-grandfather
 dates: c. 1620–1699
 parents: 
 spouses: tryntje

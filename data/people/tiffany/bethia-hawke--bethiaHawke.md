@@ -1,6 +1,6 @@
 ---
 name: Bethia Hawke
-relation: Your 9th great-grandmother
+relation: 9th great-grandmother
 dates: b. 1644
 parents: matthewHawke
 spouses: benjStet

@@ -1,6 +1,6 @@
 ---
 name: Abigail Downing
-relation: Your 11th great-grandmother
+relation: 11th great-grandmother
 parents: TgeorgeDown
 spouses: TjohnGoad
 branch: k

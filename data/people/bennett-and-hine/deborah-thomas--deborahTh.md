@@ -1,6 +1,6 @@
 ---
 name: Deborah Thomas
-relation: Your 7th great-grandmother
+relation: 7th great-grandmother
 dates: bp. 1694–1790
 parents: josThomas, abigPreston
 spouses: johnC2

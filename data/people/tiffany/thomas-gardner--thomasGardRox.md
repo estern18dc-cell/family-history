@@ -1,6 +1,6 @@
 ---
 name: Thomas Gardner
-relation: Your 10th great-grandfather
+relation: 10th great-grandfather
 dates: d. 1689
 spouses: lucySmithG
 branch: f

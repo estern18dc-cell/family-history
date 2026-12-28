@@ -1,6 +1,6 @@
 ---
 name: Stephen Hine I
-relation: Your 6th great-grandfather
+relation: 6th great-grandfather
 dates: c. 1721–1791
 parents: ambrose
 spouses: elizC

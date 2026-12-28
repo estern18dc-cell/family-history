@@ -1,6 +1,6 @@
 ---
 name: Ann Francis Hill
-relation: Your 4th great-grandmother
+relation: 4th great-grandmother
 dates: 1787–1830
 parents: TrobertHill, TmarthaHalbert
 spouses: TthomasLDavis

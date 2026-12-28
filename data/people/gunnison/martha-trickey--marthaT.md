@@ -1,6 +1,6 @@
 ---
 name: Martha Trickey
-relation: Your 9th great-grandmother
+relation: 9th great-grandmother
 dates: m. 1674
 parents: francisT, sarahTr
 spouses: elihu1

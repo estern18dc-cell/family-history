@@ -1,6 +1,6 @@
 ---
 name: Joan Jule Davis
-relation: Married your grandfather in 1951
+relation: Married Laurence Stern in 1951
 dates: c. 1927–c. 2001
 parents: TraymondDavis, TjuleDavis
 spouses: laurence

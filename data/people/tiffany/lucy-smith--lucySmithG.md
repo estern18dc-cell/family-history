@@ -1,6 +1,6 @@
 ---
 name: Lucy Smith
-relation: Your 10th great-grandmother
+relation: 10th great-grandmother
 dates: d. 1687
 spouses: thomasGardRox
 branch: f

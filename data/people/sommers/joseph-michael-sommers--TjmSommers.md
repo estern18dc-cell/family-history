@@ -1,6 +1,6 @@
 ---
 name: Joseph Michael Sommers
-relation: Your 2nd great-grandfather
+relation: 2nd great-grandfather
 dates: d. 1932
 parents: TccSommers, TjuliaOSull
 spouses: TleotaCook

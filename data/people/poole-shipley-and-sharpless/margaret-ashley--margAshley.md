@@ -1,6 +1,6 @@
 ---
 name: Margaret Ashley
-relation: Your 9th great-grandmother
+relation: 9th great-grandmother
 dates: d. 1643/4
 spouses: jeffreySharp
 branch: gq

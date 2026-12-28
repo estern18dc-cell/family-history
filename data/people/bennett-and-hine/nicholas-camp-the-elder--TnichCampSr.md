@@ -1,6 +1,6 @@
 ---
 name: Nicholas Camp the elder
-relation: Your 10th great-grandfather
+relation: 10th great-grandfather
 dates: 1605/6–1655/6
 parents: 
 spouses: TsarahCampSr

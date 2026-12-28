@@ -1,6 +1,6 @@
 ---
 name: Thomas Wheeler the elder
-relation: Your 11th great-grandfather
+relation: 11th great-grandfather
 dates: c. 1565–1633/4
 parents: 
 spouses: TrebeccaWh

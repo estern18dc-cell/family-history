@@ -1,6 +1,6 @@
 ---
 name: Daniel Baldwin
-relation: Your 9th great-grandfather
+relation: 9th great-grandfather
 dates: bapt. 1644
 parents: nathBa, abigailCa
 spouses: 

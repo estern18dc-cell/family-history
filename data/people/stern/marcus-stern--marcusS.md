@@ -1,6 +1,6 @@
 ---
 name: Marcus Stern
-relation: Your uncle
+relation: Uncle
 dates: 
 parents: laurence, joan
 spouses: 

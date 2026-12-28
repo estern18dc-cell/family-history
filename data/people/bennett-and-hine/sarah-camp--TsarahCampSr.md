@@ -1,6 +1,6 @@
 ---
 name: Sarah Camp
-relation: Your 10th great-grandmother
+relation: 10th great-grandmother
 dates: d. 1645
 parents: 
 spouses: TnichCampSr

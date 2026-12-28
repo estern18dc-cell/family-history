@@ -1,6 +1,6 @@
 ---
 name: John Tilley
-relation: Your 10th great-grandfather
+relation: 10th great-grandfather
 dates: d. 1636
 parents: TrevWmTilley, TaliceDevenish
 spouses: TedithMoor

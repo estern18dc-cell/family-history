@@ -1,6 +1,6 @@
 ---
 name: Sarah Talbot
-relation: Your 5th great-grandmother
+relation: 5th great-grandmother
 dates: d. 1839
 parents: 
 spouses: TjohnTh

@@ -1,6 +1,6 @@
 ---
 name: Adam Preston
-relation: Your 11th great-grandfather
+relation: 11th great-grandfather
 dates: of Giggleswick
 spouses: isabelBraith
 branch: b

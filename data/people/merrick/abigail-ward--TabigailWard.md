@@ -1,6 +1,6 @@
 ---
 name: Abigail Ward
-relation: Your 9th great-grandmother
+relation: 9th great-grandmother
 dates: b. say 1647
 parents: TandrewWard, ThesterSherman
 spouses: TmosesDimonSr

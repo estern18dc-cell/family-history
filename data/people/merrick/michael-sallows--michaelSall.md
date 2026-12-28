@@ -1,6 +1,6 @@
 ---
 name: Michael Sallows
-relation: Your 11th great-grandfather
+relation: 11th great-grandfather
 dates: d. 1646
 branch: k
 link to child: proved

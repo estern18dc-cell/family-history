@@ -1,6 +1,6 @@
 ---
 name: Christiana Huygens
-relation: Your 13th great-grandmother
+relation: 13th great-grandmother
 dates: d. 1606
 spouses: TcorneliusB
 branch: l

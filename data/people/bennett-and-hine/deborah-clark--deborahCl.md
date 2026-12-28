@@ -1,6 +1,6 @@
 ---
 name: Deborah Clark
-relation: Your 6th great-grandmother
+relation: 6th great-grandmother
 dates: 1718–1789
 parents: georgeCl, maryCo
 spouses: phineasP

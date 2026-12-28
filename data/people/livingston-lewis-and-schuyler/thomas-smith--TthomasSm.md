@@ -1,6 +1,6 @@
 ---
 name: Thomas Smith
-relation: Your 8th great-grandfather
+relation: 8th great-grandfather
 dates: 1675–1745
 parents: 
 spouses: TsusOd

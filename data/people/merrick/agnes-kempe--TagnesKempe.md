@@ -1,6 +1,6 @@
 ---
 name: Agnes Kempe
-relation: Your 11th great-grandmother
+relation: 11th great-grandmother
 parents: 
 spouses: ThenryBird
 branch: k

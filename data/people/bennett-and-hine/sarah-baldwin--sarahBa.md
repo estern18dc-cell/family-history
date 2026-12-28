@@ -1,7 +1,7 @@
 ---
 name: Sarah Baldwin
 also known as: probably Sarah Camp
-relation: Your 8th great-grandmother
+relation: 8th great-grandmother
 dates: d. 1710
 parents: 
 spouses: danielBa3

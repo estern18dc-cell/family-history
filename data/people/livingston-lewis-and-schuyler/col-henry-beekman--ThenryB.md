@@ -1,6 +1,6 @@
 ---
 name: Col. Henry Beekman
-relation: Your 8th great-grandfather
+relation: 8th great-grandfather
 dates: 1688–1776
 parents: ThendrickB, TjohannaL
 spouses: TjanetL

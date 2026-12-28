@@ -1,6 +1,6 @@
 ---
 name: Jane Graham
-relation: Your 4th great-grandmother
+relation: 4th great-grandmother
 dates: 1804–1883
 parents: TgeorgeGra, TelizSkin
 spouses: TalexT

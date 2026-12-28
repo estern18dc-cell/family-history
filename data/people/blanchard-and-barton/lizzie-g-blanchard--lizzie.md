@@ -1,6 +1,6 @@
 ---
 name: Lizzie G. Blanchard
-relation: Your 3rd great-grandmother
+relation: 3rd great-grandmother
 dates: b. 1857
 parents: johnD, elizM
 spouses: samuelH

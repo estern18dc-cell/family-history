@@ -1,7 +1,7 @@
 ---
 name: John Houston
 also known as: Samuel Houston the elder
-relation: Your 6th great-grandfather
+relation: 6th great-grandfather
 dates: 
 parents: 
 spouses: 

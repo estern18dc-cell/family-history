@@ -1,6 +1,6 @@
 ---
 name: Joshua Turner
-relation: Your 6th great-grandfather
+relation: 6th great-grandfather
 dates: 1747–1832
 parents: israelTu, deborahLi
 spouses: euniceJ

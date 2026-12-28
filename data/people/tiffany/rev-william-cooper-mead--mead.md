@@ -1,6 +1,6 @@
 ---
 name: Rev. William Cooper Mead
-relation: Your 5th great-grandfather
+relation: 5th great-grandfather
 dates: 1795–1879
 parents: TwmMead, TjaneDil
 spouses: baxter

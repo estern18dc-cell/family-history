@@ -1,6 +1,6 @@
 ---
 name: Hendrik De Boog
-relation: Your 11th great-grandfather
+relation: 11th great-grandfather
 parents: 
 spouses: TslagboomW
 branch: l

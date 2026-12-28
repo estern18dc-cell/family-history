@@ -1,6 +1,6 @@
 ---
 name: Hannah Gould
-relation: Your 7th great-grandmother
+relation: 7th great-grandmother
 dates: c. 1715–1778
 parents: TjohnGoldJr, ThannahHigg
 spouses: TjamesHo

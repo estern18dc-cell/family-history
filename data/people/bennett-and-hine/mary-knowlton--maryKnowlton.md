@@ -1,6 +1,6 @@
 ---
 name: Mary Knowlton
-relation: Your 8th great-grandmother
+relation: 8th great-grandmother
 dates: m. 1672
 spouses: samAbbe
 branch: b

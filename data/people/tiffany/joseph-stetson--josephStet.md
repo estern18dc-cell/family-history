@@ -1,6 +1,6 @@
 ---
 name: Joseph Stetson
-relation: Your 9th great-grandfather
+relation: 9th great-grandfather
 dates: b. 1639
 parents: cornetStet
 spouses: prudenceStet

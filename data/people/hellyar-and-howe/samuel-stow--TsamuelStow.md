@@ -1,6 +1,6 @@
 ---
 name: Samuel Stow
-relation: Your 9th great-grandfather
+relation: 9th great-grandfather
 dates: of Marlborough
 parents: 
 spouses: TelizStow

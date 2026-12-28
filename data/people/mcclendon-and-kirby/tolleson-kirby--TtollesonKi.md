@@ -1,6 +1,6 @@
 ---
 name: Tolleson Kirby
-relation: Your 5th great-grandfather
+relation: 5th great-grandfather
 dates: b. c. 1813
 parents: TrichardKirby, TlovicyTol
 spouses: TterisaW

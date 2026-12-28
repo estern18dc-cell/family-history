@@ -1,6 +1,6 @@
 ---
 name: Jacob Yselsteyn
-relation: Your 7th great-grandfather
+relation: 7th great-grandfather
 dates: d. 1725
 spouses: catlyntjeVD
 branch: t

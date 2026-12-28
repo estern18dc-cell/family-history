@@ -1,6 +1,6 @@
 ---
 name: Capt. Benjamin Stetson
-relation: Your 9th great-grandfather
+relation: 9th great-grandfather
 dates: 1641–1711
 parents: cornetStet
 spouses: bethiaHawke

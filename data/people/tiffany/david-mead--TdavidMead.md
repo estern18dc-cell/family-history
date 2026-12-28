@@ -1,6 +1,6 @@
 ---
 name: David Mead
-relation: Your 9th great-grandfather
+relation: 9th great-grandfather
 parents: TjohnMead
 spouses: 
 branch: f

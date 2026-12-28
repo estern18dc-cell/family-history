@@ -1,6 +1,6 @@
 ---
 name: Rev. John Whiting
-relation: Your 9th great-grandfather
+relation: 9th great-grandfather
 dates: c. 1635–1689
 parents: wmWhiting, susWhiting
 spouses: sybilCollins

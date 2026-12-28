@@ -1,6 +1,6 @@
 ---
 name: Joel Halbert
-relation: Your 6th great-grandfather
+relation: 6th great-grandfather
 dates: fl. 1725–1762
 parents: 
 spouses: TelizJones

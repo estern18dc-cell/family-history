@@ -1,6 +1,6 @@
 ---
 name: Marcia Moulton
-relation: Your 6th great-grandmother
+relation: 6th great-grandmother
 dates: 1762–1809
 parents: johnMo, dorothyMo
 spouses: johnFe

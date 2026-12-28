@@ -1,6 +1,6 @@
 ---
 name: Sarah Jane Kirby
-relation: Your 4th great-grandmother
+relation: 4th great-grandmother
 dates: 1832–1887
 parents: TtollesonKi, TterisaW
 spouses: TjonathanMc

@@ -1,6 +1,6 @@
 ---
 name: Gov. Morgan Lewis
-relation: Your 6th great-grandfather
+relation: 6th great-grandfather
 dates: 1754–1844
 parents: TfrancisL, TelizAnn
 spouses: TgertrudeL

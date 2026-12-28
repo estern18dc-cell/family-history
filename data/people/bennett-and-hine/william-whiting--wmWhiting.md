@@ -1,6 +1,6 @@
 ---
 name: William Whiting
-relation: Your 10th great-grandfather
+relation: 10th great-grandfather
 dates: d. 1647
 spouses: susWhiting
 branch: b

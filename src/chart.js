@@ -19,7 +19,7 @@ const mctx=document.createElement('canvas').getContext('2d'),mcache={};
 const tw=(s,fs,wt=600)=>{const k=wt+s;if(mcache[k]===undefined){mctx.font=wt+' 100px '+FF;mcache[k]=mctx.measureText(s).width/100}return mcache[k]*fs};
 function wrap(s,fs,max,rows,wt){const o=[];let c='';for(const w of s.split(' ')){if(tw(w,fs,wt)>max)return null;const t=c?c+' '+w:w;if(c&&tw(t,fs,wt)>max){o.push(c);c=w}else c=t}o.push(c);return o.length<=rows?o:null}
 /* "Rev. John B. Smith Jr." can be shortened to "John Smith Jr." but never cut mid-word */
-const shortName=n=>{const c=n.split(',')[0].replace(/\s+the (elder|younger|immigrant)\b.*/i,'').replace(/\s*[“"(][^”")]*[”")]\s*/g,' ').trim();let w=c.split(' ').filter(x=>!/^(Rev|Capt|Col|Lt|Dea|Deacon|Hon|Maj|Dr|Sir|Gen|Judge|Elder|Ens|Commodore|Mrs?)\.?$/i.test(x));if(!w.length)w=c.split(' ');
+const shortName=n=>{if(n==='Emmett, August and Finn')return n;const c=n.split(',')[0].replace(/\s+the (elder|younger|immigrant)\b.*/i,'').replace(/\s*[“"(][^”")]*[”")]\s*/g,' ').trim();let w=c.split(' ').filter(x=>!/^(Rev|Capt|Col|Lt|Dea|Deacon|Hon|Maj|Dr|Sir|Gen|Judge|Elder|Ens|Commodore|Mrs?)\.?$/i.test(x));if(!w.length)w=c.split(' ');
   if(/\b(of|son|daughter|wife)\b/i.test(c)||w.length<3)return w.join(' ');const suf=/^(Jr|Sr)\.?$|^[IVX]+$/.test(w[w.length-1])?w.pop():'';const last=/^(van|von|de|der|den|ten|van)$/i.test(w[w.length-2]||'')?w.slice(-2).join(' '):w[w.length-1];return [w[0],last,suf].filter(Boolean).join(' ')};
 
 /* ---- who descends from whom ---- */
@@ -30,7 +30,8 @@ function pathTo(base,id){const from={[base]:null},q=[base];while(q.length){const
 /* A node per place in the chart. The nearest appearance of a person is the
    real one; any later one is marked as a repeat and not followed again. */
 function build(root,stop){
-  const T={id:root,p:PEOPLE[root],d:0,path:root,k:[],up:null},seen=new Set([root]),q=[T],all=[T];
+  /* the fan of everyone starts from all three, not from one of them */
+  const T={id:root,p:root==='emmett'&&S.view==='fan'?{...PEOPLE.emmett,n:'Emmett, August and Finn',rel:'',all3:1}:PEOPLE[root],d:0,path:root,k:[],up:null},seen=new Set([root]),q=[T],all=[T];
   while(q.length){const n=q.shift(),ps=parents(n.id);
     if(n.rep||!ps.length)continue;
     if(stop(n)){n.more=ancCount(n.id);continue}
@@ -167,8 +168,8 @@ function pinnedHeads(){ /* generation names stay at the edge while the tree move
   labels.innerHTML=o;
 }
 const ord=n=>n+(n%10===1&&n%100!==11?'st':n%10===2&&n%100!==12?'nd':n%10===3&&n%100!==13?'rd':'th');
-const genName=g=>['You','Parents','Grandparents','Great-grandparents'][g]||ord(g-2)+' great-grandparents';
-const genBrief=g=>['You','Parents','Grand','Great'][g]||ord(g-2);
+const genName=g=>['Emmett, August and Finn','Parents','Grandparents','Great-grandparents'][g]||ord(g-2)+' great-grandparents';
+const genBrief=g=>['Start','Parents','Grand','Great'][g]||ord(g-2);
 const genOffset=()=>(S.base==='emmett'?0:2)+S.trail.length-1;
 
 /* ================= DRAW, MOVE, ANIMATE ================= */
@@ -226,7 +227,7 @@ function flyTo(n,force){const r=room(),[wx,wy]=centre(n);let k=V.k;
 function light(path){const t=path===undefined?S.sel:path,on=n=>t&&(t===n.path||t.startsWith(n.path+' '));el.classList.toggle('lit',!!t&&!!byPath[t]);
   nodes.forEach(n=>{const o=!!on(n);n.g.classList.toggle('on',o);if(n.w)n.w.classList.toggle('on',o);n.g.classList.toggle('sel',S.sel===n.path)});
   if(S.view==='fan'&&t&&byPath[t])nodes.filter(on).forEach(n=>world.appendChild(n.g))}
-function pick(n,quiet){S.sel=n.path;cursor=n;light();if(!quiet)hooks.open(n.id);flyTo(n)}
+function pick(n,quiet){if(n.p.all3)return;S.sel=n.path;cursor=n;light();if(!quiet)hooks.open(n.id);flyTo(n)}
 
 /* start the chart from someone else, and find the way back */
 const defaultOpen=(root,depth)=>{const s=new Set(),[,all]=build(root,n=>n.d>=depth-1);all.forEach(n=>{if(n.k.length)s.add(n.path)});return s};
@@ -280,6 +281,7 @@ function mount(root,h){
     if(!n){S.sel=null;light();hooks.close();return}
     const now=performance.now();if(lastN===n.id&&now-lastTap<380&&parents(n.id).length&&n.d){lastTap=0;clearTimeout(wait);hooks.close();startFrom(n.id);return}lastTap=now;lastN=n.id;tip.hidden=true;clearTimeout(wait);
     /* light the line at once; hold the panel a moment in case a second tap is coming */
+    if(n.p.all3){S.sel=null;light();hooks.close();return}
     S.sel=n.path;light();if(n.d&&parents(n.id).length)wait=setTimeout(()=>{if(S.sel===n.path)pick(n)},280);else pick(n)};
   addEventListener('pointerup',end);addEventListener('pointercancel',end);
   function hold(){const W=el.clientWidth,H=el.clientHeight,m=90;V.x=Math.max(m-box[2]*V.k,Math.min(W-m-box[0]*V.k,V.x));V.y=Math.max(m-box[3]*V.k,Math.min(H-m-box[1]*V.k,V.y))}

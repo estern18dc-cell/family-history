@@ -1,6 +1,6 @@
 ---
 name: Terisa Elizabeth Wilkins
-relation: Your 5th great-grandmother
+relation: 5th great-grandmother
 dates: b. c. 1815
 parents: 
 spouses: TtollesonKi

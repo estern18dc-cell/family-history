@@ -1,6 +1,6 @@
 ---
 name: William Livingston of Gorgyn
-relation: Your 21st great-grandfather
+relation: 21st great-grandfather
 dates: fl. 1328
 parents: TsirAndrewLiv, TelenaLiv
 spouses: TmargGorgyn

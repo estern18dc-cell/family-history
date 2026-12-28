@@ -1,6 +1,6 @@
 ---
 name: Samuel Slater Tiffany
-relation: Your 4th great-grandfather
+relation: 4th great-grandfather
 dates: 1813–1895
 parents: bela, deborah
 spouses: isabella

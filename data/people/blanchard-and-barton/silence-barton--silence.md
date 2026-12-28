@@ -1,6 +1,6 @@
 ---
 name: Silence Barton
-relation: Your 5th great-grandmother
+relation: 5th great-grandmother
 dates: b. 1780 or 1781
 parents: reuben, oliveJ
 spouses: majJohn

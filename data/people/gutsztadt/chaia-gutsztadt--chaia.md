@@ -1,7 +1,7 @@
 ---
 name: Chaia Gutsztadt
 also known as: Chaya Goodstadt; Gudsztad
-relation: Your 3rd great-grandmother
+relation: 3rd great-grandmother
 dates: c. 1838–after 1896
 parents: meyer, marya
 spouses: nussen

@@ -1,6 +1,6 @@
 ---
 name: John Pyldryn
-relation: Your 13th great-grandfather
+relation: 13th great-grandfather
 dates: d. 1574
 spouses: alicePyldryn
 branch: a

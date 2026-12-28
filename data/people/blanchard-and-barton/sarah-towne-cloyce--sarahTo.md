@@ -1,7 +1,7 @@
 ---
 name: Sarah Towne Cloyce
 also known as: Sarah Towne, then Sarah Bridges, then Sarah Cloyce or Clayes
-relation: Your 9th great-grandmother
+relation: 9th great-grandmother
 dates: c. 1640–1703
 parents: williamTo, joannaTo
 spouses: edmundBr

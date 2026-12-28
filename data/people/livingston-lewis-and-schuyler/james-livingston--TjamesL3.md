@@ -1,6 +1,6 @@
 ---
 name: James Livingston
-relation: Your 7th great-grandfather
+relation: 7th great-grandfather
 dates: 1701–1763
 parents: TrobNephew, TmargSch
 spouses: TmariaK

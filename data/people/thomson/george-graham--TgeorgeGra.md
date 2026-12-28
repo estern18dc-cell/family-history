@@ -1,6 +1,6 @@
 ---
 name: George Graham
-relation: Your 5th great-grandfather
+relation: 5th great-grandfather
 parents: 
 spouses: TelizSkin
 branch: tm

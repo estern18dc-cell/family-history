@@ -1,6 +1,6 @@
 ---
 name: Alice
-relation: Your 10th great-grandmother
+relation: 10th great-grandmother
 dates: 
 parents: 
 spouses: edmundBr1

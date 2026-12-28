@@ -1,6 +1,6 @@
 ---
 name: Jonathan Brewster
-relation: Your 11th great-grandfather
+relation: 11th great-grandfather
 dates: 1593–1659
 parents: elderBrewster, maryBrewsterSr
 branch: f

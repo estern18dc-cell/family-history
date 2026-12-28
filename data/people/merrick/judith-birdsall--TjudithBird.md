@@ -1,6 +1,6 @@
 ---
 name: Judith Birdsall
-relation: Your 10th great-grandmother
+relation: 10th great-grandmother
 dates: 1611–1689
 parents: ThenryBird, TagnesKempe
 spouses: ThenryCook

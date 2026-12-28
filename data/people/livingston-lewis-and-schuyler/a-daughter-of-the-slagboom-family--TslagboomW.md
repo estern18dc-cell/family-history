@@ -1,6 +1,6 @@
 ---
 name: A daughter of the Slagboom family
-relation: Your 11th great-grandmother
+relation: 11th great-grandmother
 parents: 
 spouses: ThendrikDeBoog
 branch: l

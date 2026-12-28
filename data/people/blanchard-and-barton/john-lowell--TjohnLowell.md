@@ -1,6 +1,6 @@
 ---
 name: John Lowell
-relation: Your 10th great-grandfather
+relation: 10th great-grandfather
 dates: d. 1647
 parents: TpercivalL, TrebeccaL
 spouses: TelizGood

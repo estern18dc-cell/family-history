@@ -1,6 +1,6 @@
 ---
 name: Johannes de Hooges
-relation: Your 11th great-grandfather
+relation: 11th great-grandfather
 parents: 
 spouses: TmariaTij
 branch: v

@@ -1,6 +1,6 @@
 ---
 name: Lt. Francis Peabody
-relation: Your 10th great-grandfather
+relation: 10th great-grandfather
 dates: c. 1614–1698
 parents: 
 spouses: maryFo

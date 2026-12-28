@@ -1,6 +1,6 @@
 ---
 name: Mary Burr
-relation: Your 7th great-grandmother
+relation: 7th great-grandmother
 dates: 1708–1766
 parents: TcolJohnBurr, TdeborahBarlow
 spouses: TebenezerDim

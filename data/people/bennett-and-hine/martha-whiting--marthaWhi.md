@@ -1,6 +1,6 @@
 ---
 name: Martha Whiting
-relation: Your 8th great-grandmother
+relation: 8th great-grandmother
 dates: b. c. 1661
 parents: revJohnWhiting, sybilCollins
 spouses: samuelBry

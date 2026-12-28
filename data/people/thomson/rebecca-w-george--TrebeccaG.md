@@ -1,6 +1,6 @@
 ---
 name: Rebecca W George
-relation: Your 3rd great-grandmother
+relation: 3rd great-grandmother
 dates: 1837–1909
 parents: TwmEdGeorge, ThannahPoole
 spouses: TdrWmT

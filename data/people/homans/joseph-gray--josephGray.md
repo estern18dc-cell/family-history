@@ -1,6 +1,6 @@
 ---
 name: Joseph Gray
-relation: Your 7th great-grandfather
+relation: 7th great-grandfather
 dates: 1706–1762
 parents: TjosephGray1, TrebeccaSears
 spouses: rebeccaW

@@ -1,6 +1,6 @@
 ---
 name: Susanna Tenney
-relation: Your 6th great-grandmother
+relation: 6th great-grandmother
 dates: 1751–1826
 parents: danielT2, rebeccaD
 spouses: samuelBl

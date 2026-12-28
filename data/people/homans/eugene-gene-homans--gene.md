@@ -1,7 +1,7 @@
 ---
 name: Eugene “Gene” Homans
 also known as: Eugene Vanderpool Homans
-relation: Your great-grandfather
+relation: Great-grandfather
 dates: 1909–1965
 parents: shep, loraine
 spouses: marian

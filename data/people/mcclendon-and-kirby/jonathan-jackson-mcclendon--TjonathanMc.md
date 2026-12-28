@@ -1,6 +1,6 @@
 ---
 name: Jonathan Jackson McClendon
-relation: Your 4th great-grandfather
+relation: 4th great-grandfather
 dates: 1824–1913
 parents: TjosephMc, ToliveB
 spouses: TsarahKi

@@ -1,6 +1,6 @@
 ---
 name: Susanna Lockwood
-relation: Your 10th great-grandmother
+relation: 10th great-grandmother
 dates: of Fairfield
 spouses: TrobLockwood
 branch: k

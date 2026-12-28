@@ -1,6 +1,6 @@
 ---
 name: William Poole
-relation: Your 8th great-grandfather
+relation: 8th great-grandfather
 dates: 
 spouses: jeannottT
 branch: gq

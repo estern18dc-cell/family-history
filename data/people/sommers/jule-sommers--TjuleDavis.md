@@ -1,7 +1,7 @@
 ---
 name: Jule Sommers
 also known as: recorded in this tree for a year as simply “Jule Davis”
-relation: Your great-grandmother
+relation: Great-grandmother
 dates: 1894–1983
 parents: TjmSommers, TleotaCook
 spouses: TraymondDavis

@@ -1,6 +1,6 @@
 ---
 name: Alice Pyldryn
-relation: Your 13th great-grandmother
+relation: 13th great-grandmother
 dates: living 1574
 spouses: johnPyldryn
 branch: a

@@ -1,6 +1,6 @@
 ---
 name: Jehu Burr
-relation: Your 10th great-grandfather
+relation: 10th great-grandfather
 dates: d. by 1654
 branch: k
 link to child: likely

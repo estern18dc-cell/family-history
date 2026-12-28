@@ -1,6 +1,6 @@
 ---
 name: Robert Livingston, first Lord of the Manor
-relation: Your 9th great-grandfather
+relation: 9th great-grandfather
 dates: 1654–1728
 parents: TrevJohn, TjanetF
 spouses: Talida

@@ -1,6 +1,6 @@
 ---
 name: Rebecca Janney
-relation: Your 7th great-grandmother
+relation: 7th great-grandmother
 dates: 
 parents: abelJanney, elizJanney
 spouses: josephPoole

@@ -1,6 +1,6 @@
 ---
 name: Hannah Baldwin
-relation: Your 8th great-grandmother
+relation: 8th great-grandmother
 dates: b. 1663
 parents: johnBald1, maryBruen
 spouses: drFiske

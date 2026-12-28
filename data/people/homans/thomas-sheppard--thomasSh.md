@@ -1,6 +1,6 @@
 ---
 name: Thomas Sheppard
-relation: Your 5th great-grandfather
+relation: 5th great-grandfather
 dates: 
 parents: 
 spouses: nancyW

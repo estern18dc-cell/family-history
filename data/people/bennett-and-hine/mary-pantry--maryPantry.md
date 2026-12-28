@@ -1,6 +1,6 @@
 ---
 name: Mary Pantry
-relation: Your 9th great-grandmother
+relation: 9th great-grandmother
 dates: m. by 1649
 parents: wmPantry, margPantry
 spouses: richBryan

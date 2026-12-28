@@ -1,6 +1,6 @@
 ---
 name: Walter Stewart, 5th Earl of Menteith
-relation: Your 23rd great-grandfather
+relation: 23rd great-grandfather
 dates: fl. 1260s
 branch: l
 link to child: likely

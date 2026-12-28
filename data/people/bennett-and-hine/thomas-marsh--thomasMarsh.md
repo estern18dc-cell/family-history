@@ -1,6 +1,6 @@
 ---
 name: Thomas Marsh
-relation: Your 7th great-grandfather
+relation: 7th great-grandfather
 dates: 1687–1753
 parents: wmMarshSton, elizYeomans
 spouses: eunicePark

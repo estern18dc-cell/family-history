@@ -1,6 +1,6 @@
 ---
 name: Lieven Jansen
-relation: Your 11th great-grandfather
+relation: 11th great-grandfather
 dates: fl. 1653–1657
 branch: l
 link to child: proved

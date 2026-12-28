@@ -1,6 +1,6 @@
 ---
 name: Mary Shatswell
-relation: Your 10th great-grandmother
+relation: 10th great-grandmother
 dates: living 1650
 spouses: johnWebIps
 branch: h

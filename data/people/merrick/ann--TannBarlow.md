@@ -1,6 +1,6 @@
 ---
 name: Ann
-relation: Your 10th great-grandmother
+relation: 10th great-grandmother
 dates: fl. 1674
 spouses: TjohnBarlow1
 branch: k

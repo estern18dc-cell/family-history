@@ -1,6 +1,6 @@
 ---
 name: Loraine Eleanor Vanderpool
-relation: Your 2nd great-grandmother
+relation: 2nd great-grandmother
 dates: 1872–1956
 parents: eugeneV, eleanorT
 spouses: shep

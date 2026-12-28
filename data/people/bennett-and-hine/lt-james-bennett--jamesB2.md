@@ -1,6 +1,6 @@
 ---
 name: Lt. James Bennett
-relation: Your 8th great-grandfather
+relation: 8th great-grandfather
 dates: c. 1645–1736
 parents: jamesB1, hannahW
 spouses: joy

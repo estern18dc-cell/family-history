@@ -1,6 +1,6 @@
 ---
 name: Archibald Speece Davis
-relation: Your great-granduncle
+relation: Great-granduncle
 dates: 1894–1948
 parents: TleviDavis, TmarthaJDavis
 branch: dv

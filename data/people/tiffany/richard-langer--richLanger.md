@@ -1,6 +1,6 @@
 ---
 name: Richard Langer
-relation: Your 11th great-grandfather
+relation: 11th great-grandfather
 dates: of Hingham
 branch: f
 link to child: proved

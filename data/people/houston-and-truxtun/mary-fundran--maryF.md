@@ -1,6 +1,6 @@
 ---
 name: Mary Fundran
-relation: Your 5th great-grandmother
+relation: 5th great-grandmother
 dates: 1759–1823
 parents: TwmFundran, TdeborahIsle
 spouses: commodore

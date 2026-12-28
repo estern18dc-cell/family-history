@@ -1,6 +1,6 @@
 ---
 name: Sarah Ellison
-relation: Your 5th great-grandmother
+relation: 5th great-grandmother
 dates: 1776–1833
 parents: samuelEl, marySm
 spouses: jamesV2

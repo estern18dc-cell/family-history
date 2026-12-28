@@ -1,6 +1,6 @@
 ---
 name: Richard Lowle
-relation: Your 12th great-grandfather
+relation: 12th great-grandfather
 dates: of Somerset
 parents: johnLowleP, apolynLev
 branch: a

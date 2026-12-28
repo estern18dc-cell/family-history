@@ -1,6 +1,6 @@
 ---
 name: Benjamin Mendenhall
-relation: Your 8th great-grandfather
+relation: 8th great-grandfather
 dates: d. 1740
 spouses: annPennell
 branch: gq

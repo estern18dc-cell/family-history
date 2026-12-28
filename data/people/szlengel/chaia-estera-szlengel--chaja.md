@@ -1,7 +1,7 @@
 ---
 name: Chaia Estera Szlengel
 also known as: Szjena, Szejaw, Chewa and other spellings; Chaja Estera Szlengel in the records
-relation: Your 2nd great-grandmother
+relation: 2nd great-grandmother
 dates: c. 1870–
 parents: 
 spouses: zelman

@@ -1,6 +1,6 @@
 ---
 name: Ann Wilmot
-relation: Your 10th great-grandmother
+relation: 10th great-grandmother
 dates: d. 1668
 spouses: benjWilmot
 branch: b

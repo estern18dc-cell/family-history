@@ -1,6 +1,6 @@
 ---
 name: Hannah Bridges
-relation: Your 8th great-grandmother
+relation: 8th great-grandmother
 dates: 1669–1727
 parents: edmundBr, sarahTo
 spouses: samuelBa

@@ -1,6 +1,6 @@
 ---
 name: Thomas Goodale the elder
-relation: Your 12th great-grandfather
+relation: 12th great-grandfather
 dates: d. 1579
 spouses: TemGoodale
 branch: b

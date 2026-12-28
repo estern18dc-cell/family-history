@@ -1,6 +1,6 @@
 ---
 name: William Poole
-relation: Your 6th great-grandfather
+relation: 6th great-grandfather
 dates: 1728–1779
 parents: josephPoole, rebeccaJan
 spouses: elizShipley

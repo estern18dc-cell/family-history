@@ -1,6 +1,6 @@
 ---
 name: James Hoyt
-relation: Your 7th great-grandfather
+relation: 7th great-grandfather
 dates: 1708–1774
 parents: josephHo, sarahHo
 spouses: ThannahGo

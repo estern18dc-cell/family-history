@@ -1,6 +1,6 @@
 ---
 name: Capt. Thomas Homans
-relation: Your 7th great-grandfather
+relation: 7th great-grandfather
 dates: c. 1703–c. 1770
 parents: 
 spouses: maryG

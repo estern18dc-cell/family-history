@@ -1,6 +1,6 @@
 ---
 name: Janet Livingston
-relation: Your 8th great-grandmother
+relation: 8th great-grandmother
 dates: 1703–1724
 parents: TrobNephew, TmargSch
 spouses: ThenryB

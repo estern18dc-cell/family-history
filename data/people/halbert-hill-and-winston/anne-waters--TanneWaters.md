@@ -1,6 +1,6 @@
 ---
 name: Anne Waters
-relation: Your 9th great-grandmother
+relation: 9th great-grandmother
 dates: d. 1700
 branch: hb
 link to child: proved

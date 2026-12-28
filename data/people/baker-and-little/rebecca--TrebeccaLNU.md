@@ -1,6 +1,6 @@
 ---
 name: Rebecca
-relation: Your 5th great-grandmother
+relation: 5th great-grandmother
 dates: b. 1755
 spouses: TrobertBaker
 branch: bk

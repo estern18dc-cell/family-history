@@ -1,6 +1,6 @@
 ---
 name: Stephen Hine II
-relation: Your 5th great-grandfather
+relation: 5th great-grandfather
 dates: 1754–1833
 parents: stephen1, elizC
 spouses: naomi

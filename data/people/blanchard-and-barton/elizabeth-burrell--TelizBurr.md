@@ -1,6 +1,6 @@
 ---
 name: Elizabeth Burrell
-relation: Your 12th great-grandmother
+relation: 12th great-grandmother
 dates: of Cottingham
 parents: 
 spouses: TthomasDaw

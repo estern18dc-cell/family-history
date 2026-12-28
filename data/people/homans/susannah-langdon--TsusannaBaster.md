@@ -1,6 +1,6 @@
 ---
 name: Susannah Langdon
-relation: Your 9th great-grandmother
+relation: 9th great-grandmother
 dates: b. Plymouth, Devon
 parents: 
 spouses: TsamuelGray

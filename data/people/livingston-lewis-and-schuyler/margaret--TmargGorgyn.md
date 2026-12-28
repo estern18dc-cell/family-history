@@ -1,6 +1,6 @@
 ---
 name: Margaret
-relation: Your 21st great-grandmother
+relation: 21st great-grandmother
 dates: fl. before 1328
 spouses: TwmGorgyn
 branch: l

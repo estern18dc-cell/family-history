@@ -1,6 +1,6 @@
 ---
 name: Catharina De Hooges
-relation: Your 8th great-grandmother
+relation: 8th great-grandmother
 dates: 1686–1744
 parents: johannesH, margaritaP
 spouses: wynantV

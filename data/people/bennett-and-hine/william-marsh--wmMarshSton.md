@@ -1,6 +1,6 @@
 ---
 name: William Marsh
-relation: Your 8th great-grandfather
+relation: 8th great-grandfather
 dates: of Stonington and Plainfield
 spouses: elizYeomans
 branch: b

@@ -1,6 +1,6 @@
 ---
 name: Johannes (John) Shore
-relation: Your 5th great-grandfather
+relation: 5th great-grandfather
 dates: 1764–1844
 parents: TjohnShoreSr, TmagdalenaShore
 spouses: TelizBoeckel

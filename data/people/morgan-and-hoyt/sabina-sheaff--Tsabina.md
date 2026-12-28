@@ -1,6 +1,6 @@
 ---
 name: Sabina Sheaff
-relation: Your 5th great-grandmother
+relation: 5th great-grandmother
 dates: 1780–1860
 parents: ThenrySheaff, TsabinaLydig
 spouses: TgooldJr

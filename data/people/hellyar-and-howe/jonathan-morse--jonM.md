@@ -1,6 +1,6 @@
 ---
 name: Jonathan Morse
-relation: Your 8th great-grandfather
+relation: 8th great-grandfather
 dates: d. 1754
 parents: 
 spouses: maryStow

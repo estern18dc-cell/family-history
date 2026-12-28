@@ -1,6 +1,6 @@
 ---
 name: Catherine Stern
-relation: Your aunt
+relation: Aunt
 dates: 
 parents: laurence, joan
 spouses: 

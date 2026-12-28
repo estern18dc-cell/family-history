@@ -1,7 +1,7 @@
 ---
 name: Yetta Weichenberg
 also known as: Itta Cyla or Itta Cywia Wachenberg
-relation: Your 2nd great-grandmother
+relation: 2nd great-grandmother
 dates: 1872–1959
 parents: nussen, chaia
 spouses: joseph

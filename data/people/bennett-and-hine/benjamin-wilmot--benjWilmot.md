@@ -1,6 +1,6 @@
 ---
 name: Benjamin Wilmot
-relation: Your 10th great-grandfather
+relation: 10th great-grandfather
 dates: c. 1590–1669
 spouses: annWilmotSr
 branch: b

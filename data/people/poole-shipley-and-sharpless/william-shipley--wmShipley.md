@@ -1,6 +1,6 @@
 ---
 name: William Shipley
-relation: Your 7th great-grandfather
+relation: 7th great-grandfather
 dates: 1693–1768
 spouses: maryAnnTat
 branch: gq

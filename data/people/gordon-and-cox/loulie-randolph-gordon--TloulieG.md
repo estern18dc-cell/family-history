@@ -1,6 +1,6 @@
 ---
 name: Loulie Randolph Gordon
-relation: Your 2nd great-grandmother
+relation: 2nd great-grandmother
 dates: 1881–1955
 parents: TwalterScG, TloulieMc
 spouses: TwalterSmT

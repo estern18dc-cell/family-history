@@ -1,7 +1,7 @@
 ---
 name: Itta Cwyia Goldszlak
 also known as: Itta Goldszlag
-relation: Your 4th great-grandmother
+relation: 4th great-grandmother
 dates: c. 1794–
 parents: lewekJ, fajgl
 spouses: josekC

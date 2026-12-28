@@ -1,6 +1,6 @@
 ---
 name: Robert Livingston of Clermont
-relation: Your 8th great-grandfather
+relation: 8th great-grandfather
 dates: 1688–1775
 parents: TrobElder, Talida
 spouses: TmargHow

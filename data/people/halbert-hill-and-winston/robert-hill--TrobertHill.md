@@ -1,6 +1,6 @@
 ---
 name: Robert Hill
-relation: Your 5th great-grandfather
+relation: 5th great-grandfather
 dates: ?
 parents: TwilliamHill, TsusSmithers
 spouses: TmarthaHalbert

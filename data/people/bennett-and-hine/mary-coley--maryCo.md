@@ -1,6 +1,6 @@
 ---
 name: Mary Coley
-relation: Your 7th great-grandmother
+relation: 7th great-grandmother
 dates: b. 1684/5
 parents: TsamColeyJr
 spouses: georgeCl

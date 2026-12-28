@@ -1,6 +1,6 @@
 ---
 name: Joseph Gray
-relation: Your 8th great-grandfather
+relation: 8th great-grandfather
 dates: 1687–1716
 parents: TsamuelGray, TsusannaBaster
 spouses: TrebeccaSears

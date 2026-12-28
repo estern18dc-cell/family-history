@@ -1,6 +1,6 @@
 ---
 name: Editha Stebbins
-relation: Your 10th great-grandmother
+relation: 10th great-grandmother
 dates: d. 1688
 parents: wmStebbing
 spouses: TrobertDay

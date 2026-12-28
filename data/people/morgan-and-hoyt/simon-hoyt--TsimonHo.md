@@ -1,6 +1,6 @@
 ---
 name: Simon Hoyt
-relation: Your 11th great-grandfather
+relation: 11th great-grandfather
 dates: c. 1590–1657
 parents: 
 spouses: 

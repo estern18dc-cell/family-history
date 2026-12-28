@@ -1,6 +1,6 @@
 ---
 name: Isabell Baldwin
-relation: Your 11th great-grandmother
+relation: 11th great-grandmother
 parents: 
 spouses: TrichBaldwin
 branch: b

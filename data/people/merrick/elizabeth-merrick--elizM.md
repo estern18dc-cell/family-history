@@ -1,6 +1,6 @@
 ---
 name: Elizabeth Merrick
-relation: Your 4th great-grandmother
+relation: 4th great-grandmother
 dates: 1825–1907
 parents: reuel, marcia
 spouses: johnD

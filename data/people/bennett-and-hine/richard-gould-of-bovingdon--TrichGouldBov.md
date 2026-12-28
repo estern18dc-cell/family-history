@@ -1,6 +1,6 @@
 ---
 name: Richard Gould of Bovingdon
-relation: Your 11th great-grandfather
+relation: 11th great-grandfather
 dates: c. 1553–1604 or later
 parents: TrichGouldStoke
 branch: b

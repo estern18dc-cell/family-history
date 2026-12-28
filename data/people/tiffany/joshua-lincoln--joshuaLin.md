@@ -1,6 +1,6 @@
 ---
 name: Joshua Lincoln
-relation: Your 9th great-grandfather
+relation: 9th great-grandfather
 dates: bp. 1645–1694
 parents: thomasLinHus, margLanger
 spouses: deborahHobart

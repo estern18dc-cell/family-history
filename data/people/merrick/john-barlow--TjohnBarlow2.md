@@ -1,6 +1,6 @@
 ---
 name: John Barlow
-relation: Your 9th great-grandfather
+relation: 9th great-grandfather
 dates: d. 1690/1
 parents: TjohnBarlow1, TannBarlow
 spouses: TabigailLockwood

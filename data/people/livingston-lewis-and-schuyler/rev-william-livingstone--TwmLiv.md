@@ -1,6 +1,6 @@
 ---
 name: Rev. William Livingstone
-relation: Your 11th great-grandfather
+relation: 11th great-grandfather
 dates: d. after 1613
 parents: TalexLiv, TbarbLiv
 spouses: TagnesL

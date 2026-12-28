@@ -1,6 +1,6 @@
 ---
 name: Hester Sherman
-relation: Your 10th great-grandmother
+relation: 10th great-grandmother
 dates: 1606–1666
 parents: TedmundSherman
 spouses: TandrewWard

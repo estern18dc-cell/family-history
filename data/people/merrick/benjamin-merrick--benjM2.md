@@ -1,6 +1,6 @@
 ---
 name: Benjamin Merrick
-relation: Your 6th great-grandfather
+relation: 6th great-grandfather
 dates: b. 1754
 parents: benjM1, mercyH
 spouses: maryMann

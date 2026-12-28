@@ -1,6 +1,6 @@
 ---
 name: William Wood
-relation: Your 11th great-grandfather
+relation: 11th great-grandfather
 dates: 1560/1–1631
 parents: TrobertWood
 spouses: TmaryStracy

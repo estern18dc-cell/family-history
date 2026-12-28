@@ -1,6 +1,6 @@
 ---
 name: Susanna Whiting
-relation: Your 10th great-grandmother
+relation: 10th great-grandmother
 dates: d. 1673
 spouses: wmWhiting
 branch: b

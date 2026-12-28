@@ -1,6 +1,6 @@
 ---
 name: Eliza Ann Robinson
-relation: Your 4th great-grandmother
+relation: 4th great-grandmother
 dates: 1815–1876
 parents: TsamuelRob, TruthCamp
 spouses: TelishaM

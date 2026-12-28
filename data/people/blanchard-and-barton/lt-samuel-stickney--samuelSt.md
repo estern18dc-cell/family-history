@@ -1,6 +1,6 @@
 ---
 name: Lt. Samuel Stickney
-relation: Your 10th great-grandfather
+relation: 10th great-grandfather
 dates: c. 1633–1709
 parents: williamSt, elizSt0
 spouses: julianS

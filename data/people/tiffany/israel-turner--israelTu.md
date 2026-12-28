@@ -1,6 +1,6 @@
 ---
 name: Israel Turner
-relation: Your 7th great-grandfather
+relation: 7th great-grandfather
 dates: 1707–1762
 parents: philipTu, elizNash
 spouses: deborahLi

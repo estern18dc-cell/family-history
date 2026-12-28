@@ -1,6 +1,6 @@
 ---
 name: Elizabeth Stickney
-relation: Your 9th great-grandmother
+relation: 9th great-grandmother
 dates: 1661–1694
 parents: samuelSt, julianS
 spouses: danielT0

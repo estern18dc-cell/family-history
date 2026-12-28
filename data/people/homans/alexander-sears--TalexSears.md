@@ -1,6 +1,6 @@
 ---
 name: Alexander Sears
-relation: Your 9th great-grandfather
+relation: 9th great-grandfather
 dates: d. after 1732
 parents: alexSeersSr, maryLemon
 spouses: TrebeccaSearsW

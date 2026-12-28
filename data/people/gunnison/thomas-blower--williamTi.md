@@ -1,6 +1,6 @@
 ---
 name: Thomas Blower
-relation: Your 11th great-grandfather
+relation: 11th great-grandfather
 dates: of Sudbury, Suffolk
 parents: 
 spouses: aliceTi

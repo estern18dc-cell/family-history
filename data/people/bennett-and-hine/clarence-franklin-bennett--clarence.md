@@ -1,6 +1,6 @@
 ---
 name: Clarence Franklin Bennett
-relation: Your 2nd great-grandfather
+relation: 2nd great-grandfather
 dates: b. 1872
 parents: franklin, almiraH
 spouses: blanche

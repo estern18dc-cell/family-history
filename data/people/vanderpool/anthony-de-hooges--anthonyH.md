@@ -1,6 +1,6 @@
 ---
 name: Anthony de Hooges
-relation: Your 10th great-grandfather
+relation: 10th great-grandfather
 dates: 1620–1655
 parents: TjohannesH, TmariaTij
 spouses: evaB

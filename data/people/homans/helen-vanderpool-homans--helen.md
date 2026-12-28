@@ -1,6 +1,6 @@
 ---
 name: Helen Vanderpool Homans
-relation: Your grandmother
+relation: Grandmother
 dates: 1939–2021
 parents: gene, marian
 spouses: Twalter

@@ -1,6 +1,6 @@
 ---
 name: Stephen Davis
-relation: Your 9th great-grandfather
+relation: 9th great-grandfather
 dates: d. c. 1691
 branch: v
 link to child: likely

@@ -1,6 +1,6 @@
 ---
 name: John West
-relation: Your 8th great-grandfather
+relation: 8th great-grandfather
 dates: 1667–1751
 parents: TthomasWest, TphebeWest
 spouses: TmaryWebster

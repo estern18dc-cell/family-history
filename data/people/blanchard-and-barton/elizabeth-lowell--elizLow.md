@@ -1,6 +1,6 @@
 ---
 name: Elizabeth Lowell
-relation: Your 9th great-grandmother
+relation: 9th great-grandmother
 dates: 1646–1731
 parents: TjohnLowell, TelizGood
 spouses: philipN

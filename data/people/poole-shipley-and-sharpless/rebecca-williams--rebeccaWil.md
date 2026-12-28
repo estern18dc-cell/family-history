@@ -1,6 +1,6 @@
 ---
 name: Rebecca Williams
-relation: Your 5th great-grandmother
+relation: 5th great-grandmother
 dates: 
 spouses: amosGeorge
 branch: gq

@@ -1,6 +1,6 @@
 ---
 name: Abigail Clark
-relation: Your 8th great-grandmother
+relation: 8th great-grandmother
 dates: c. 1685–1762
 parents: 
 spouses: charlesCl

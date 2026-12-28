@@ -1,6 +1,6 @@
 ---
 name: John Goad
-relation: Your 11th great-grandfather
+relation: 11th great-grandfather
 dates: of London
 parents: 
 spouses: TabigailDown

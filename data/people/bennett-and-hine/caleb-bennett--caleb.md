@@ -1,6 +1,6 @@
 ---
 name: Caleb Bennett
-relation: Your 6th great-grandfather
+relation: 6th great-grandfather
 dates: 1716–1790
 parents: isaacB, marthaIB
 spouses: abigailF

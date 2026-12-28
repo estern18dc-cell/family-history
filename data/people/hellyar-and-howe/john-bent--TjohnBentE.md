@@ -1,6 +1,6 @@
 ---
 name: John Bent
-relation: Your 12th great-grandfather
+relation: 12th great-grandfather
 dates: d. 1588
 parents: 
 spouses: TedithBent

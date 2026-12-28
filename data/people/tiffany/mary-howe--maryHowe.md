@@ -1,6 +1,6 @@
 ---
 name: Mary Howe
-relation: Your 6th great-grandmother
+relation: 6th great-grandmother
 dates: 1750–1823
 parents: 
 spouses: james4

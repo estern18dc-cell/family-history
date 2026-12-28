@@ -1,6 +1,6 @@
 ---
 name: Grace Jennison
-relation: Your 10th great-grandmother
+relation: 10th great-grandmother
 dates: d. 1686
 parents: 
 spouses: robertJ1

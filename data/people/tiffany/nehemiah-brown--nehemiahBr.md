@@ -1,6 +1,6 @@
 ---
 name: Nehemiah Brown
-relation: Your 8th great-grandfather
+relation: 8th great-grandfather
 dates: d. 1775
 parents: TpeterBrown, marthaDisbrow
 spouses: elizBrownN

@@ -1,6 +1,6 @@
 ---
 name: John James Jr.
-relation: Your 7th great-grandfather
+relation: 7th great-grandfather
 dates: 1709–?
 parents: TdeaJohnJ, TeuniceSt
 spouses: prudenceS

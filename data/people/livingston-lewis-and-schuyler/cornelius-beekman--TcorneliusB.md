@@ -1,6 +1,6 @@
 ---
 name: Cornelius Beekman
-relation: Your 13th great-grandfather
+relation: 13th great-grandfather
 spouses: TchristianaH
 branch: l
 link to child: likely

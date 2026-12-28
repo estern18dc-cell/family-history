@@ -1,6 +1,6 @@
 ---
 name: Magdalena Schmid
-relation: Your 6th great-grandmother
+relation: 6th great-grandmother
 dates: m. 1763
 spouses: TjohnShoreSr
 branch: sp

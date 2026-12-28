@@ -1,6 +1,6 @@
 ---
 name: Johanna de Loper
-relation: Your 9th great-grandmother
+relation: 9th great-grandmother
 dates: 
 parents: TjacobLo, TcorneliaM
 spouses: ThendrickB

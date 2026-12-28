@@ -1,6 +1,6 @@
 ---
 name: John Gold
-relation: Your 8th great-grandfather
+relation: 8th great-grandfather
 dates: d. 1720
 parents: TjohnGoldSr, ThannahSlaw
 spouses: ThannahHigg

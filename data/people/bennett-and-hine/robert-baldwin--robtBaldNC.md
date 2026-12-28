@@ -1,6 +1,6 @@
 ---
 name: Robert Baldwin
-relation: Your 11th great-grandfather
+relation: 11th great-grandfather
 dates: d. c. 1606
 branch: b
 link to child: likely

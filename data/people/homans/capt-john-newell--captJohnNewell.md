@@ -1,6 +1,6 @@
 ---
 name: Capt. John Newell
-relation: Your 6th great-grandfather
+relation: 6th great-grandfather
 dates: of Boston
 branch: h
 link to child: likely

@@ -1,6 +1,6 @@
 ---
 name: Abigail Sutton
-relation: Your 5th great-grandmother
+relation: 5th great-grandmother
 dates: c. 1771–1844
 spouses: amosMarsh
 branch: b

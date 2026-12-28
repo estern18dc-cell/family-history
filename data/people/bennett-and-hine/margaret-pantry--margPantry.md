@@ -1,6 +1,6 @@
 ---
 name: Margaret Pantry
-relation: Your 10th great-grandmother
+relation: 10th great-grandmother
 dates: d. c. 1651
 spouses: wmPantry
 branch: b

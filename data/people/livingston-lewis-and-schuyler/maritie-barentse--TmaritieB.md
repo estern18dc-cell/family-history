@@ -1,6 +1,6 @@
 ---
 name: Maritie Barentse
-relation: Your 11th great-grandmother
+relation: 11th great-grandmother
 parents: 
 spouses: TgerritVS
 branch: l

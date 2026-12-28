@@ -1,6 +1,6 @@
 ---
 name: Daniel Dimock
-relation: Your 7th great-grandfather
+relation: 7th great-grandfather
 dates: 
 spouses: thankfulMer
 branch: m

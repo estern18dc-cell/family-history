@@ -1,6 +1,6 @@
 ---
 name: Ambrose Hine
-relation: Your 7th great-grandfather
+relation: 7th great-grandfather
 dates: d. c. 1750
 parents: stephen0
 spouses: 

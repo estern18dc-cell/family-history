@@ -1,7 +1,7 @@
 ---
 name: Hinda Taub
 also known as: Chinda Nasturci
-relation: Your 3rd great-grandmother
+relation: 3rd great-grandmother
 dates: c. 1848–1899?
 parents: 
 spouses: moses

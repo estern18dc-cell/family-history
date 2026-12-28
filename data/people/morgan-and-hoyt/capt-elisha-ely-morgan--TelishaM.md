@@ -1,6 +1,6 @@
 ---
 name: Capt. Elisha Ely Morgan
-relation: Your 4th great-grandfather
+relation: 4th great-grandfather
 dates: d. 1864
 parents: TabramM
 spouses: TelizaR

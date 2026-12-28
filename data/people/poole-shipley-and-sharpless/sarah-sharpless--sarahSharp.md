@@ -1,6 +1,6 @@
 ---
 name: Sarah Sharpless
-relation: Your 5th great-grandmother
+relation: 5th great-grandmother
 dates: 1769–1823
 parents: benjSharp, marthaMend
 spouses: wmPoole1764

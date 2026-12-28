@@ -1,6 +1,6 @@
 ---
 name: Bela Tiffany
-relation: Your 5th great-grandfather
+relation: 5th great-grandfather
 dates: c. 1789–1851
 parents: james4, maryHowe
 spouses: deborah

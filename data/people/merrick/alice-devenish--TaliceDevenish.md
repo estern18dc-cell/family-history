@@ -1,6 +1,6 @@
 ---
 name: Alice Devenish
-relation: Your 11th great-grandmother
+relation: 11th great-grandmother
 dates: d. 1642
 parents: 
 spouses: TrevWmTilley

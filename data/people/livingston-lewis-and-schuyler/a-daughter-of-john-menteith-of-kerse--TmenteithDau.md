@@ -1,6 +1,6 @@
 ---
 name: A daughter of John Menteith of Kerse
-relation: Your 19th great-grandmother
+relation: 19th great-grandmother
 parents: TjohnMent
 spouses: TsirJohnCall
 branch: l

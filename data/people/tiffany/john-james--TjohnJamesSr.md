@@ -1,6 +1,6 @@
 ---
 name: John James
-relation: Your 9th great-grandfather
+relation: 9th great-grandfather
 dates: d. c. 1676
 parents: 
 spouses: TlydiaTurner

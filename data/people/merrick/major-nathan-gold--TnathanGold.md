@@ -1,6 +1,6 @@
 ---
 name: Major Nathan Gold
-relation: Your 9th great-grandfather
+relation: 9th great-grandfather
 dates: d. 1694
 parents: TjohnGould, TjudithGould
 spouses: 

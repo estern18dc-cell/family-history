@@ -1,6 +1,6 @@
 ---
 name: Ann Shaw
-relation: Your 8th great-grandmother
+relation: 8th great-grandmother
 dates: living 1745
 spouses: joshuaShaw
 branch: k

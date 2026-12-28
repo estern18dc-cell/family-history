@@ -1,6 +1,6 @@
 ---
 name: Rev. William Tilley
-relation: Your 11th great-grandfather
+relation: 11th great-grandfather
 dates: d. 1634
 parents: 
 spouses: TeleanorBonger, TaliceDevenish

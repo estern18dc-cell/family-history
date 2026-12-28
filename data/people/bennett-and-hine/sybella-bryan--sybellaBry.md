@@ -1,6 +1,6 @@
 ---
 name: Sybella Bryan
-relation: Your 7th great-grandmother
+relation: 7th great-grandmother
 dates: b. 1695
 parents: samuelBry, marthaWhi
 spouses: benedictBl

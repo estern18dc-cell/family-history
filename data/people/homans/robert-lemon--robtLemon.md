@@ -1,6 +1,6 @@
 ---
 name: Robert Lemon
-relation: Your 11th great-grandfather
+relation: 11th great-grandfather
 dates: of Salem
 branch: h
 link to child: likely

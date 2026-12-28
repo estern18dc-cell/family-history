@@ -1,6 +1,6 @@
 ---
 name: John Chambers
-relation: Your 8th great-grandfather
+relation: 8th great-grandfather
 dates: c. 1677–1747
 parents: 
 spouses: 

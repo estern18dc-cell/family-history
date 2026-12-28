@@ -1,6 +1,6 @@
 ---
 name: Joseph McClendon
-relation: Your 5th great-grandfather
+relation: 5th great-grandfather
 dates: b. c. 1786
 parents: 
 spouses: ToliveB

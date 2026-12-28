@@ -1,6 +1,6 @@
 ---
 name: Elizabeth Tilley
-relation: Your 9th great-grandmother
+relation: 9th great-grandmother
 dates: c. 1631–1684
 parents: TjohnTilley, TedithMoor
 spouses: thomasMe

@@ -1,6 +1,6 @@
 ---
 name: Eleanor Banker Tiffany
-relation: Your 3rd great-grandmother
+relation: 3rd great-grandmother
 dates: 1846–1900
 parents: sst, isabella
 spouses: eugeneV

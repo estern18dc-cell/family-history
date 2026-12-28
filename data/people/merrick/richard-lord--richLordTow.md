@@ -1,6 +1,6 @@
 ---
 name: Richard Lord
-relation: Your 12th great-grandfather
+relation: 12th great-grandfather
 dates: will 1610
 spouses: joanLordTow
 branch: k

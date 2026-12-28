@@ -1,6 +1,6 @@
 ---
 name: Reuel Merrick
-relation: Your 5th great-grandfather
+relation: 5th great-grandfather
 dates: 1780–1832
 parents: benjM2, maryMann
 spouses: marcia

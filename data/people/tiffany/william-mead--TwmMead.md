@@ -1,6 +1,6 @@
 ---
 name: William Mead
-relation: Your 6th great-grandfather
+relation: 6th great-grandfather
 dates: b. 1774
 parents: TnathMead2, TmarthaBr
 spouses: TjaneDil

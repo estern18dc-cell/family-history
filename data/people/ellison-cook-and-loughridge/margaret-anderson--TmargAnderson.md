@@ -1,6 +1,6 @@
 ---
 name: Margaret Anderson
-relation: Your 5th great-grandmother
+relation: 5th great-grandmother
 dates: 1774–1853
 spouses: TwmLoughridge
 branch: el

@@ -1,6 +1,6 @@
 ---
 name: Elizabeth Steenrod
-relation: Your 4th great-grandmother
+relation: 4th great-grandmother
 dates: 1817–1897
 parents: TdanielSt, TnancyGater
 spouses: TjudgeGW

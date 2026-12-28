@@ -1,6 +1,6 @@
 ---
 name: Ann Wilmot
-relation: Your 8th great-grandmother
+relation: 8th great-grandmother
 dates: 1670–after 1727
 parents: wmWilmot, sarahThW
 spouses: peterC

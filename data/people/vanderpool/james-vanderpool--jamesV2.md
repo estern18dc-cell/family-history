@@ -1,6 +1,6 @@
 ---
 name: James Vanderpool
-relation: Your 5th great-grandfather
+relation: 5th great-grandfather
 dates: 1776–1842
 parents: jamesV1, maryRy
 spouses: sarahEl

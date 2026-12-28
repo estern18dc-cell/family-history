@@ -1,6 +1,6 @@
 ---
 name: Wilhelmus Beekman
-relation: Your 10th great-grandfather
+relation: 10th great-grandfather
 dates: b. 1623
 parents: ThendrickB0, TmaryBau
 spouses: TcatalinaB

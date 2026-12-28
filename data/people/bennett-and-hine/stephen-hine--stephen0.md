@@ -1,6 +1,6 @@
 ---
 name: Stephen Hine
-relation: Your 8th great-grandfather
+relation: 8th great-grandfather
 dates: b. 1663
 parents: thomasHine
 spouses: 

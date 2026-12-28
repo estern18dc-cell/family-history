@@ -1,6 +1,6 @@
 ---
 name: Jeremiah Baldwin
-relation: Your 6th great-grandfather
+relation: 6th great-grandfather
 dates: c. 1733–1802
 parents: jeremBa4, hannahBa
 spouses: euniceBa

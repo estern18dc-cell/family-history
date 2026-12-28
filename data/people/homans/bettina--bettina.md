@@ -1,6 +1,6 @@
 ---
 name: Bettina
-relation: Your mother
+relation: Mother
 dates: 
 parents: Twalter, helen
 spouses: christopher

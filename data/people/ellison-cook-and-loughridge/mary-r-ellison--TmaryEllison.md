@@ -1,6 +1,6 @@
 ---
 name: Mary R. Ellison
-relation: Your 3rd great-grandmother
+relation: 3rd great-grandmother
 dates: 1841–1918
 parents: TmosesEllison, TmaryLoughridge
 spouses: ThughCook

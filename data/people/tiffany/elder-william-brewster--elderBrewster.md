@@ -1,6 +1,6 @@
 ---
 name: Elder William Brewster
-relation: Your 12th great-grandfather
+relation: 12th great-grandfather
 dates: c. 1566–1644
 spouses: maryBrewsterSr
 branch: f

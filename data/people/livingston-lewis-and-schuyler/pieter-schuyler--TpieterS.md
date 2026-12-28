@@ -1,6 +1,6 @@
 ---
 name: Pieter Schuyler
-relation: Your 9th great-grandfather
+relation: 9th great-grandfather
 dates: 1657–1724
 parents: TphilipS, TmargSl
 spouses: Tengeltie

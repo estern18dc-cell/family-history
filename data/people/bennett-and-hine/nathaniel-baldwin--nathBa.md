@@ -1,6 +1,6 @@
 ---
 name: Nathaniel Baldwin
-relation: Your 10th great-grandfather
+relation: 10th great-grandfather
 dates: d. 1658
 parents: TrichBaldwin, TisabellBa
 spouses: abigailCa

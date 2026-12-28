@@ -1,6 +1,6 @@
 ---
 name: Judith
-relation: Your 10th great-grandmother
+relation: 10th great-grandmother
 dates: d. 1650
 parents: 
 spouses: TjohnGould

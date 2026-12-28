@@ -1,6 +1,6 @@
 ---
 name: Jireh Bull
-relation: Your 8th great-grandfather
+relation: 8th great-grandfather
 dates: 1659–1709
 parents: jirehBull1
 spouses: godsgiftArn

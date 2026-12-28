@@ -1,6 +1,6 @@
 ---
 name: Alexander Livingston
-relation: Your 12th great-grandfather
+relation: 12th great-grandfather
 dates: d. c. 1597
 parents: TmagJames
 spouses: TbarbLiv

@@ -1,6 +1,6 @@
 ---
 name: Tryntje Melchers Rochals
-relation: Your 10th great-grandmother
+relation: 10th great-grandmother
 dates: bapt. 1619
 parents: TmelchiorR, TneeltjeC
 spouses: wynantG

@@ -1,6 +1,6 @@
 ---
 name: Mary A. Loughridge
-relation: Your 4th great-grandmother
+relation: 4th great-grandmother
 dates: 1809–1869
 parents: TwmLoughridge, TmargAnderson
 spouses: TmosesEllison

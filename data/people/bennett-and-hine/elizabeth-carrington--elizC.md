@@ -1,6 +1,6 @@
 ---
 name: Elizabeth Carrington
-relation: Your 6th great-grandmother
+relation: 6th great-grandmother
 dates: bapt. 1730–1755
 parents: johnC2, deborahTh
 spouses: stephen1

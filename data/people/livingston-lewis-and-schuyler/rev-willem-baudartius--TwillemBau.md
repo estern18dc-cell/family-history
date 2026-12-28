@@ -1,6 +1,6 @@
 ---
 name: Rev. Willem Baudartius
-relation: Your 12th great-grandfather
+relation: 12th great-grandfather
 dates: 1565–1640
 parents: TguliaemBau, TmariaZach
 spouses: TbarbaraMaer

@@ -1,6 +1,6 @@
 ---
 name: Eunice Stetson
-relation: Your 8th great-grandmother
+relation: 8th great-grandmother
 dates: b. 1683
 parents: benjStet, bethiaHawke
 spouses: TdeaJohnJ

@@ -1,6 +1,6 @@
 ---
 name: William Overton
-relation: Your 8th great-grandfather
+relation: 8th great-grandfather
 dates: b. 1628
 spouses: TelizWaters
 branch: hb

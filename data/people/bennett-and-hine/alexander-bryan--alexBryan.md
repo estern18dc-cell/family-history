@@ -1,6 +1,6 @@
 ---
 name: Alexander Bryan
-relation: Your 10th great-grandfather
+relation: 10th great-grandfather
 dates: bp. 1602
 parents: thosBryanAyl
 spouses: annBaldBr

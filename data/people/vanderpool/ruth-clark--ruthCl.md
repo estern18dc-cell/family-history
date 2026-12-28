@@ -1,6 +1,6 @@
 ---
 name: Ruth Clark
-relation: Your 6th great-grandmother
+relation: 6th great-grandmother
 dates: 1755–1813
 parents: danielCl, elizLott
 spouses: davidCh

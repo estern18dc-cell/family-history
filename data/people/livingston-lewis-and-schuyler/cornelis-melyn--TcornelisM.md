@@ -1,6 +1,6 @@
 ---
 name: Cornelis Melyn
-relation: Your 11th great-grandfather
+relation: 11th great-grandfather
 dates: c. 1601–1674
 parents: TandriesM, TmariaGh
 spouses: TjannekeA

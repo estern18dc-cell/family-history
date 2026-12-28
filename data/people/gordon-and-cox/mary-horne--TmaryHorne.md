@@ -1,6 +1,6 @@
 ---
 name: Mary Horne
-relation: Your 6th great-grandmother
+relation: 6th great-grandmother
 dates: d. 1823
 parents: 
 spouses: TcaryCox

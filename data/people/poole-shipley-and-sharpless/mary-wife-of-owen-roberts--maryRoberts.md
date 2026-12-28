@@ -1,6 +1,6 @@
 ---
 name: Mary, wife of Owen Roberts
-relation: Your 8th great-grandmother
+relation: 8th great-grandmother
 dates: ?
 spouses: owenRoberts
 branch: gq

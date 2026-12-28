@@ -1,6 +1,6 @@
 ---
 name: Maria Tijron
-relation: Your 11th great-grandmother
+relation: 11th great-grandmother
 parents: 
 spouses: TjohannesH
 branch: v

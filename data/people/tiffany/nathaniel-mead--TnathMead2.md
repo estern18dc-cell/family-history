@@ -1,6 +1,6 @@
 ---
 name: Nathaniel Mead
-relation: Your 7th great-grandfather
+relation: 7th great-grandfather
 dates: b. 1746
 parents: TnathMead1
 spouses: TmarthaBr

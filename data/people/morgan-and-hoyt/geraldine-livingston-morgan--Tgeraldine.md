@@ -1,6 +1,6 @@
 ---
 name: Geraldine Livingston Morgan
-relation: Your 2nd great-grandmother
+relation: 2nd great-grandmother
 dates: 1872–1967
 parents: TwmDare, Tangelica
 spouses: TlewisSr

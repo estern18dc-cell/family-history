@@ -1,6 +1,6 @@
 ---
 name: William Pope Mahon
-relation: Your 4th great-grandfather
+relation: 4th great-grandfather
 dates: 1796–1871
 parents: TtdMahon, TelizJohnson
 spouses: TmillyGoodman

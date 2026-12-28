@@ -1,6 +1,6 @@
 ---
 name: Jane Pinkney
-relation: Your 8th great-grandmother
+relation: 8th great-grandmother
 parents: philipPinkney
 spouses: TmosesDimonJr
 branch: m

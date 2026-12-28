@@ -1,6 +1,6 @@
 ---
 name: Thomas Tenney
-relation: Your 10th great-grandfather
+relation: 10th great-grandfather
 dates: b. c. 1614
 parents: 
 spouses: annT

@@ -1,6 +1,6 @@
 ---
 name: Sarah Leavitt
-relation: Your 8th great-grandmother
+relation: 8th great-grandmother
 dates: 1659–1726
 parents: johnL, sarahLv
 spouses: samuelHowe

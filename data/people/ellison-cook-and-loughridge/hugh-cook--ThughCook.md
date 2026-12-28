@@ -1,6 +1,6 @@
 ---
 name: Hugh Cook
-relation: Your 3rd great-grandfather
+relation: 3rd great-grandfather
 dates: 1830–1915
 spouses: TmaryEllison
 branch: el

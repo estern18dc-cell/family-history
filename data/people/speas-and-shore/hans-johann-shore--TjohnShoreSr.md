@@ -1,6 +1,6 @@
 ---
 name: Hans (Johann) Shore
-relation: Your 6th great-grandfather
+relation: 6th great-grandfather
 dates: d. 1770
 parents: TfrederickSchor
 spouses: TmagdalenaShore

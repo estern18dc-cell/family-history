@@ -1,6 +1,6 @@
 ---
 name: John Webster of Ipswich
-relation: Your 10th great-grandfather
+relation: 10th great-grandfather
 dates: d. c. 1646
 spouses: maryShatswell
 branch: h

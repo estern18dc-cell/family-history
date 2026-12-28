@@ -1,6 +1,6 @@
 ---
 name: Sarah Thomas
-relation: Your 9th great-grandmother
+relation: 9th great-grandmother
 dates: c. 1640–1711
 parents: johnThomasNH, tabithaTh
 spouses: wmWilmot

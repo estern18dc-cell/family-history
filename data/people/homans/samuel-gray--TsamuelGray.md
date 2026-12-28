@@ -1,6 +1,6 @@
 ---
 name: Samuel Gray
-relation: Your 9th great-grandfather
+relation: 9th great-grandfather
 dates: c. 1657–c. 1705
 parents: 
 spouses: TsusannaBaster

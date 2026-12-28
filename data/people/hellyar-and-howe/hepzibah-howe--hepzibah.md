@@ -1,6 +1,6 @@
 ---
 name: Hepzibah Howe
-relation: Your 6th great-grandmother
+relation: 6th great-grandmother
 dates: b. 1742
 parents: eliphalet4, hepM
 spouses: josephH

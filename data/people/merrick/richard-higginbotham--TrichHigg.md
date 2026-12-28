@@ -1,6 +1,6 @@
 ---
 name: Richard Higginbotham
-relation: Your 9th great-grandfather
+relation: 9th great-grandfather
 parents: 
 spouses: TelizMunson
 branch: k

@@ -1,6 +1,6 @@
 ---
 name: Leota Cook
-relation: Your 2nd great-grandmother
+relation: 2nd great-grandmother
 dates: ?
 parents: ThughCook, TmaryEllison
 spouses: TjmSommers

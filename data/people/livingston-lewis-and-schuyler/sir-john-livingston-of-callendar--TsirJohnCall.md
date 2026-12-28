@@ -1,6 +1,6 @@
 ---
 name: Sir John Livingston of Callendar
-relation: Your 19th great-grandfather
+relation: 19th great-grandfather
 dates: d. 1402
 parents: TsirWmLiv, TchristianCall
 spouses: TmenteithDau

@@ -1,6 +1,6 @@
 ---
 name: Mary Day
-relation: Your 8th great-grandmother
+relation: 8th great-grandmother
 dates: 1666–1723
 parents: thomasDay, sarahDay
 spouses: captJohn

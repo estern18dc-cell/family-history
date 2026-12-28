@@ -1,6 +1,6 @@
 ---
 name: Frank Thomson
-relation: Brother of your 4th great-grandfather
+relation: Brother of a 4th great-grandfather
 dates: 1841–1899
 parents: TalexT, TjaneGr
 spouses: 

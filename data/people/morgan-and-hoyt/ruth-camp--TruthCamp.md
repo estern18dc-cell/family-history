@@ -1,6 +1,6 @@
 ---
 name: Ruth Camp
-relation: Your 5th great-grandmother
+relation: 5th great-grandmother
 dates: 1786–1854
 parents: 
 spouses: TsamuelRob

@@ -1,6 +1,6 @@
 ---
 name: Lewis Steenrod
-relation: Brother of your 4th great-grandmother
+relation: Brother of a 4th great-grandmother
 dates: 1810–1862
 parents: TdanielSt, TnancyGater
 spouses: 

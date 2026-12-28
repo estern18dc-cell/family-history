@@ -1,6 +1,6 @@
 ---
 name: Elizabeth Yeomans
-relation: Your 8th great-grandmother
+relation: 8th great-grandmother
 dates: adm. 1690
 spouses: wmMarshSton
 branch: b

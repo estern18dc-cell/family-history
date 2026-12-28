@@ -1,6 +1,6 @@
 ---
 name: John Leavitt
-relation: Your 9th great-grandfather
+relation: 9th great-grandfather
 dates: c. 1608–1691
 parents: 
 spouses: sarahLv

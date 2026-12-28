@@ -1,6 +1,6 @@
 ---
 name: Lydig Monson Hoyt
-relation: Your 4th great-grandfather
+relation: 4th great-grandfather
 dates: 1821–1868
 parents: TgooldJr, Tsabina
 spouses: TblancheL

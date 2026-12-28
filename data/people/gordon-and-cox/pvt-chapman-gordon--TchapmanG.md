@@ -1,6 +1,6 @@
 ---
 name: Pvt. Chapman Gordon
-relation: Your 5th great-grandfather
+relation: 5th great-grandfather
 dates: c. 1758–1813
 parents: 
 spouses: TcharityK

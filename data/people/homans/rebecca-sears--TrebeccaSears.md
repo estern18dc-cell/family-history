@@ -1,6 +1,6 @@
 ---
 name: Rebecca Sears
-relation: Your 8th great-grandmother
+relation: 8th great-grandmother
 dates: 1686–after 1732
 parents: TalexSears, TrebeccaSearsW
 spouses: TjosephGray1

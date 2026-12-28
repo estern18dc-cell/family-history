@@ -1,6 +1,6 @@
 ---
 name: Sir John Menteith
-relation: Your 22nd great-grandfather
+relation: 22nd great-grandfather
 dates: fl. 1286–1323
 parents: TwalterStewart5
 branch: l

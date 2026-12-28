@@ -1,6 +1,6 @@
 ---
 name: William Stickney
-relation: Your 11th great-grandfather
+relation: 11th great-grandfather
 dates: 1592–1665
 parents: 
 spouses: elizSt0

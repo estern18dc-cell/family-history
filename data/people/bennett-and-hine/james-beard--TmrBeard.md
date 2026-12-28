@@ -1,6 +1,6 @@
 ---
 name: James Beard
-relation: Your 10th great-grandfather
+relation: 10th great-grandfather
 dates: 1585–1639
 parents: TjohnBeardA, TagnesAdams
 spouses: TmarthaBeard

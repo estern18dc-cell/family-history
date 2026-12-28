@@ -1,6 +1,6 @@
 ---
 name: Joseph Hayt
-relation: Your 8th great-grandfather
+relation: 8th great-grandfather
 dates: c. 1677–1730
 parents: Tzerub
 spouses: sarahHo

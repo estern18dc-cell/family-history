@@ -1,6 +1,6 @@
 ---
 name: Edward Collins
-relation: Your 10th great-grandfather
+relation: 10th great-grandfather
 dates: of Cambridge
 spouses: marthaCollins
 branch: b

@@ -1,6 +1,6 @@
 ---
 name: William Dare Morgan
-relation: Your 3rd great-grandfather
+relation: 3rd great-grandfather
 dates: 1838–1887
 parents: TelishaM, TelizaR
 spouses: Tangelica

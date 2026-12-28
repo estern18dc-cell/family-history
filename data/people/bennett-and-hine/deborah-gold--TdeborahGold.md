@@ -1,6 +1,6 @@
 ---
 name: Deborah Gold
-relation: Your 8th great-grandmother
+relation: 8th great-grandmother
 dates: d. 1697
 parents: TnathanGold
 spouses: TensGeorgeCl

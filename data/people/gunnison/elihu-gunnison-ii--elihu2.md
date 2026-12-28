@@ -1,6 +1,6 @@
 ---
 name: Elihu Gunnison II
-relation: Your 8th great-grandfather
+relation: 8th great-grandfather
 dates: c. 1676–c. 1754
 parents: elihu1, marthaT
 spouses: maryR

@@ -1,6 +1,6 @@
 ---
 name: John Moulton
-relation: Your 7th great-grandfather
+relation: 7th great-grandfather
 dates: 1721–c. 1791
 parents: robertMo4, hannahGr
 spouses: dorothyMo

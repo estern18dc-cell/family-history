@@ -1,6 +1,6 @@
 ---
 name: Elizabeth Goodale
-relation: Your 10th great-grandmother
+relation: 10th great-grandmother
 parents: TjohnGoodale
 spouses: TjohnLowell
 branch: a

@@ -1,6 +1,6 @@
 ---
 name: John Winston
-relation: Your 7th great-grandfather
+relation: 7th great-grandfather
 dates: ?
 spouses: TbarbOverton
 branch: hb

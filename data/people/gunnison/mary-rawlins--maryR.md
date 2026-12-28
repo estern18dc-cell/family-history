@@ -1,6 +1,6 @@
 ---
 name: Mary Rawlins
-relation: Your 8th great-grandmother
+relation: 8th great-grandmother
 dates: c. 1684–1726
 parents: benjR, euniceR
 spouses: elihu2

@@ -1,6 +1,6 @@
 ---
 name: Marcia Fenton
-relation: Your 5th great-grandmother
+relation: 5th great-grandmother
 dates: d. 1876
 parents: johnFe, marciaMo
 spouses: reuel

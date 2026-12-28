@@ -1,6 +1,6 @@
 ---
 name: David Howe
-relation: Your 8th great-grandfather
+relation: 8th great-grandfather
 dates: 1674–1759
 parents: samuelHowe, marthaBe
 spouses: hepD

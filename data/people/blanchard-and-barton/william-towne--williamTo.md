@@ -1,6 +1,6 @@
 ---
 name: William Towne
-relation: Your 10th great-grandfather
+relation: 10th great-grandfather
 dates: bp. 1599–c. 1673
 parents: johnTowneY
 spouses: joannaTo

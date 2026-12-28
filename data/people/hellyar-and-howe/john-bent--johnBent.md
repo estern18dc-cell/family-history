@@ -1,6 +1,6 @@
 ---
 name: John Bent
-relation: Your 10th great-grandfather
+relation: 10th great-grandfather
 dates: 1596–1672
 parents: TrobertBent, TagnesGos
 spouses: marthaJB

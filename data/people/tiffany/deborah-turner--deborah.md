@@ -1,6 +1,6 @@
 ---
 name: Deborah Turner
-relation: Your 5th great-grandmother
+relation: 5th great-grandmother
 dates: d. 1839
 parents: joshuaT, euniceJ
 spouses: bela

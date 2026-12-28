@@ -1,6 +1,6 @@
 ---
 name: Edmund Sherman
-relation: Your 11th great-grandfather
+relation: 11th great-grandfather
 dates: of Dedham, Essex
 branch: k
 link to child: likely

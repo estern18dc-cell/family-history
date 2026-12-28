@@ -1,6 +1,6 @@
 ---
 name: Samuel Blanchard
-relation: Your 6th great-grandfather
+relation: 6th great-grandfather
 dates: 1749–1825
 parents: 
 spouses: susannaT

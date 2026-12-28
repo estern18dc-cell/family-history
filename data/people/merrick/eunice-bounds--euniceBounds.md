@@ -1,6 +1,6 @@
 ---
 name: Eunice Bounds
-relation: Your 8th great-grandmother
+relation: 8th great-grandmother
 dates: living 1726
 spouses: johnBounds
 branch: k

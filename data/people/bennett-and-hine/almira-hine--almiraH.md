@@ -1,6 +1,6 @@
 ---
 name: Almira Hine
-relation: Your 3rd great-grandmother
+relation: 3rd great-grandmother
 dates: m. 1853
 parents: anan, almiraM
 spouses: franklin

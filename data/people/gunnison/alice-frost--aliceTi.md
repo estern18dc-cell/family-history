@@ -1,6 +1,6 @@
 ---
 name: Alice Frost
-relation: Your 11th great-grandmother
+relation: 11th great-grandmother
 dates: 1594–1649
 parents: TedwardFr, TthomasinaB
 spouses: williamTi

@@ -1,6 +1,6 @@
 ---
 name: Matthew Hawke
-relation: Your 10th great-grandfather
+relation: 10th great-grandfather
 dates: of Hingham
 branch: f
 link to child: likely

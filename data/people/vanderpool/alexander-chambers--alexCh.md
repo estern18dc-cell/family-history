@@ -1,6 +1,6 @@
 ---
 name: Alexander Chambers
-relation: Your 7th great-grandfather
+relation: 7th great-grandfather
 dates: 1716–1798
 parents: johnCh
 spouses: roseCr

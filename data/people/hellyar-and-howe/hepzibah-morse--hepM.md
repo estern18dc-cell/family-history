@@ -1,6 +1,6 @@
 ---
 name: Hepzibah Morse
-relation: Your 7th great-grandmother
+relation: 7th great-grandmother
 dates: 1714–before 1765
 parents: jonM, maryStow
 spouses: eliphalet4

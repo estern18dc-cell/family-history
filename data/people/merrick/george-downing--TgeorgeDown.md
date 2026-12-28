@@ -1,6 +1,6 @@
 ---
 name: George Downing
-relation: Your 12th great-grandfather
+relation: 12th great-grandfather
 dates: c. 1552–1610
 parents: TgeoDownBeccles, TcicelyDown
 spouses: 

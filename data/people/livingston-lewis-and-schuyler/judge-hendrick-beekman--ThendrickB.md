@@ -1,6 +1,6 @@
 ---
 name: Judge Hendrick Beekman
-relation: Your 9th great-grandfather
+relation: 9th great-grandfather
 dates: 1652–1716
 parents: Twilhelmus, TcatalinaB
 spouses: TjohannaL

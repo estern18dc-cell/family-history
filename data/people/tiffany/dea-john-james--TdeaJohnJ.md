@@ -1,6 +1,6 @@
 ---
 name: Dea. John James
-relation: Your 8th great-grandfather
+relation: 8th great-grandfather
 dates: 1676–
 parents: TjohnJamesSr, TlydiaTurner
 spouses: TeuniceSt

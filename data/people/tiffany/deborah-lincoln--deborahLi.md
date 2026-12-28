@@ -1,6 +1,6 @@
 ---
 name: Deborah Lincoln
-relation: Your 7th great-grandmother
+relation: 7th great-grandmother
 dates: b. 1716
 parents: solomonLin, hannahStetL
 spouses: israelTu

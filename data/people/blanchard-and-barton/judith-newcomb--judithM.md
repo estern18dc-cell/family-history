@@ -1,7 +1,7 @@
 ---
 name: Judith Newcomb
 also known as: long miscalled Judith Macomber
-relation: Your 9th great-grandmother
+relation: 9th great-grandmother
 dates: 1645/6–1723
 parents: TfrancisNew, TrachelNew
 spouses: samuelJ2

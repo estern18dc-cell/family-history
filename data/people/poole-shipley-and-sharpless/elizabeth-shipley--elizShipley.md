@@ -1,6 +1,6 @@
 ---
 name: Elizabeth Shipley
-relation: Your 6th great-grandmother
+relation: 6th great-grandmother
 dates: 1722–1789
 parents: wmShipley, maryAnnTat
 spouses: wmPoole1728

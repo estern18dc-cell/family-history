@@ -1,6 +1,6 @@
 ---
 name: Mary Camp
-relation: Your 8th great-grandmother
+relation: 8th great-grandmother
 dates: b. 1660
 parents: nichCamp, sarahBe
 spouses: josephP2

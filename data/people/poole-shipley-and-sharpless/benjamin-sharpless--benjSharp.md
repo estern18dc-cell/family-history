@@ -1,6 +1,6 @@
 ---
 name: Benjamin Sharpless
-relation: Your 6th great-grandfather
+relation: 6th great-grandfather
 dates: 1709–1785
 parents: josephSharp, lydiaLewis
 spouses: marthaMend

@@ -1,6 +1,6 @@
 ---
 name: Peter Brown
-relation: Your 9th great-grandfather
+relation: 9th great-grandfather
 dates: c. 1670–1733
 parents: 
 spouses: marthaDisbrow

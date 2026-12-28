@@ -1,6 +1,6 @@
 ---
 name: William Dalton Davis
-relation: Your great-granduncle
+relation: Great-granduncle
 dates: c. 1889–?
 parents: TleviDavis, TmarthaJDavis
 branch: dv

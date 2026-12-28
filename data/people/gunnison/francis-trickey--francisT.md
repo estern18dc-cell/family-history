@@ -1,6 +1,6 @@
 ---
 name: Francis Trickey
-relation: Your 10th great-grandfather
+relation: 10th great-grandfather
 dates: d. c. 1682
 parents: 
 spouses: sarahTr

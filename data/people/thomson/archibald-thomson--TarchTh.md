@@ -1,6 +1,6 @@
 ---
 name: Archibald Thomson
-relation: Your 5th great-grandfather
+relation: 5th great-grandfather
 dates: 1755–1801
 parents: TimmAlexTh
 spouses: TannAndr

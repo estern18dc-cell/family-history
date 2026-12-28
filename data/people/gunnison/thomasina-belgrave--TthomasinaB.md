@@ -1,6 +1,6 @@
 ---
 name: Thomasina Belgrave
-relation: Your 12th great-grandmother
+relation: 12th great-grandmother
 dates: b. c. 1565
 parents: 
 spouses: TedwardFr

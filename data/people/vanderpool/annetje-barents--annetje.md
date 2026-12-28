@@ -1,6 +1,6 @@
 ---
 name: Annetje Barents
-relation: Your 11th great-grandmother
+relation: 11th great-grandmother
 dates: 1608–1661
 parents: 
 spouses: albertB

@@ -1,6 +1,6 @@
 ---
 name: John Gold
-relation: Your 9th great-grandfather
+relation: 9th great-grandfather
 dates: d. 1712
 parents: 
 spouses: ThannahSlaw

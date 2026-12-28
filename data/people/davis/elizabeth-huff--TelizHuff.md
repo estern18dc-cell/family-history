@@ -1,6 +1,6 @@
 ---
 name: Elizabeth Huff
-relation: Your 5th great-grandmother
+relation: 5th great-grandmother
 dates: c. 1750–bef. 1840
 spouses: TwilliamDavisVA
 branch: dv

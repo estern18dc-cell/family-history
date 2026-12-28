@@ -1,6 +1,6 @@
 ---
 name: Alexander Thomson
-relation: Your 6th great-grandfather
+relation: 6th great-grandfather
 dates: 1722–1800
 parents: 
 spouses: TelizEdm

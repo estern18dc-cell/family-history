@@ -1,7 +1,7 @@
 ---
 name: Almira Marsh
 also known as: Amira
-relation: Your 4th great-grandmother
+relation: 4th great-grandmother
 dates: 1794–1832
 parents: amosMarsh, abigailSut
 spouses: anan

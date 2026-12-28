@@ -1,6 +1,6 @@
 ---
 name: John Mead
-relation: Your 10th great-grandfather
+relation: 10th great-grandfather
 parents: TwmMeadImm
 spouses: 
 branch: f

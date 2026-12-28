@@ -1,6 +1,6 @@
 ---
 name: Philip Pieterse Schuyler
-relation: Your 10th great-grandfather
+relation: 10th great-grandfather
 dates: 1628–1683
 parents: TpieterTj, Tgeertruy
 spouses: TmargSl

@@ -1,6 +1,6 @@
 ---
 name: Mary Lemon
-relation: Your 10th great-grandmother
+relation: 10th great-grandmother
 dates: bp. 1639
 parents: robtLemon
 spouses: alexSeersSr

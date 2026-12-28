@@ -1,6 +1,6 @@
 ---
 name: Edward Frost
-relation: Your 12th great-grandfather
+relation: 12th great-grandfather
 dates: 1560–1616
 parents: 
 spouses: TthomasinaB

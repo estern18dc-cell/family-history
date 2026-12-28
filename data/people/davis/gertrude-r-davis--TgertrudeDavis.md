@@ -1,6 +1,6 @@
 ---
 name: Gertrude R. Davis
-relation: Your great-grandaunt
+relation: Great-grandaunt
 dates: c. 1886–?
 parents: TleviDavis, TmarthaJDavis
 branch: dv

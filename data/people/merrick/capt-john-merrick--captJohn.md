@@ -1,6 +1,6 @@
 ---
 name: Capt. John Merrick
-relation: Your 8th great-grandfather
+relation: 8th great-grandfather
 dates: 1658–1748
 parents: thomasMe, elizTi
 spouses: maryDay

@@ -1,6 +1,6 @@
 ---
 name: Robert Stanton
-relation: Your 9th great-grandfather
+relation: 9th great-grandfather
 dates: b. 1653
 parents: TthomasStanton1, TannaLord
 spouses: TjoannaGard

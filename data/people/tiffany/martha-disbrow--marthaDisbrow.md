@@ -1,6 +1,6 @@
 ---
 name: Martha Disbrow
-relation: Your 9th great-grandmother
+relation: 9th great-grandmother
 dates: living 1733
 spouses: TpeterBrown
 branch: f

@@ -1,6 +1,6 @@
 ---
 name: Deacon Phineas Peck
-relation: Your 6th great-grandfather
+relation: 6th great-grandfather
 dates: 1723–1803
 parents: jeremP, hannahFi
 spouses: deborahCl

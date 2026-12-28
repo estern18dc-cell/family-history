@@ -1,7 +1,7 @@
 ---
 name: Mattie Jane Mahon
 also known as: known to her family as Mattie, and recorded in the family’s tree only as “Martha J. Davis”
-relation: Your 2nd great-grandmother
+relation: 2nd great-grandmother
 dates: 1855–1923
 parents: TtjMahon, TrebeccaBaker
 spouses: TleviDavis

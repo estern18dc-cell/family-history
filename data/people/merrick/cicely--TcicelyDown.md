@@ -1,6 +1,6 @@
 ---
 name: Cicely
-relation: Your 13th great-grandmother
+relation: 13th great-grandmother
 parents: 
 spouses: TgeoDownBeccles
 branch: k

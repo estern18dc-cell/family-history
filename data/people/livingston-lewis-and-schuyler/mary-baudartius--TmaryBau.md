@@ -1,6 +1,6 @@
 ---
 name: Mary Baudartius
-relation: Your 11th great-grandmother
+relation: 11th great-grandmother
 dates: 1600–1630
 parents: TwillemBau, TbarbaraMaer
 spouses: ThendrickB0

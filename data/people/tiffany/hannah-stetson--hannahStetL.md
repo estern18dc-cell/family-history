@@ -1,6 +1,6 @@
 ---
 name: Hannah Stetson
-relation: Your 8th great-grandmother
+relation: 8th great-grandmother
 dates: b. 1682
 parents: josephStet, prudenceStet
 spouses: solomonLin

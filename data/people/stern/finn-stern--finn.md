@@ -1,6 +1,6 @@
 ---
 name: Finn Stern
-relation: Your sibling
+relation: Child of Christopher and Bettina
 dates: 
 parents: christopher, bettina
 spouses: 

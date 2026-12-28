@@ -1,6 +1,6 @@
 ---
 name: Commodore Thomas Truxtun
-relation: Your 5th great-grandfather
+relation: 5th great-grandfather
 dates: 1755–1822
 parents: truxSr, sarahAx
 spouses: maryF

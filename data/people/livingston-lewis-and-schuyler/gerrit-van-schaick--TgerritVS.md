@@ -1,6 +1,6 @@
 ---
 name: Gerrit Van Schaick
-relation: Your 11th great-grandfather
+relation: 11th great-grandfather
 parents: 
 spouses: TmaritieB
 branch: l

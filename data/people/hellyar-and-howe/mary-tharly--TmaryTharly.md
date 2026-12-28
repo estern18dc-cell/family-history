@@ -1,6 +1,6 @@
 ---
 name: Mary Tharly
-relation: Your 9th great-grandmother
+relation: 9th great-grandmother
 dates: m. 1653
 parents: 
 spouses: TjohnWoollcutt

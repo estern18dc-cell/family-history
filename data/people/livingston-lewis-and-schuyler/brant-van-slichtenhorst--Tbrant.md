@@ -1,6 +1,6 @@
 ---
 name: Brant Van Slichtenhorst
-relation: Your 11th great-grandfather
+relation: 11th great-grandfather
 dates: 
 parents: TaertHerm
 spouses: 

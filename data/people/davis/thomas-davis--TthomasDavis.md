@@ -1,6 +1,6 @@
 ---
 name: Thomas Davis
-relation: Your 3rd great-grandfather
+relation: 3rd great-grandfather
 dates: 1820–1898
 parents: TthomasLDavis, TannHill
 spouses: TannaSpeas

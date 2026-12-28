@@ -1,6 +1,6 @@
 ---
 name: Thomas Delaware Mahon
-relation: Your 5th great-grandfather
+relation: 5th great-grandfather
 dates: 1759–1840
 parents: TjohnMahon, TjaneByrd
 spouses: TelizJohnson

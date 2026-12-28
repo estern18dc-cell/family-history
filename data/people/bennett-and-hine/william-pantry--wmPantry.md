@@ -1,6 +1,6 @@
 ---
 name: William Pantry
-relation: Your 10th great-grandfather
+relation: 10th great-grandfather
 dates: d. 1649
 spouses: margPantry
 branch: b

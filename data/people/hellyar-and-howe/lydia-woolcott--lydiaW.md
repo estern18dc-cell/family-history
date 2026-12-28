@@ -1,6 +1,6 @@
 ---
 name: Lydia Woolcott
-relation: Your 7th great-grandmother
+relation: 7th great-grandmother
 dates: m. 1724, d. c. 1750
 parents: johnWo, joannaE
 spouses: ebenezer

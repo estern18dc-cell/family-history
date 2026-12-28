@@ -1,6 +1,6 @@
 ---
 name: Nancy Weary
-relation: Your 5th great-grandmother
+relation: 5th great-grandmother
 dates: 
 parents: 
 spouses: thomasSh

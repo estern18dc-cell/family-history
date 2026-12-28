@@ -1,6 +1,6 @@
 ---
 name: Francis Lewis
-relation: Your 7th great-grandfather
+relation: 7th great-grandfather
 dates: 1713–1802
 parents: TmorganL0, TannePett
 spouses: TelizAnn

@@ -1,6 +1,6 @@
 ---
 name: Robert Bird
-relation: Your 12th great-grandfather
+relation: 12th great-grandfather
 dates: of Towcester
 branch: k
 link to child: likely

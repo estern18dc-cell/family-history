@@ -1,6 +1,6 @@
 ---
 name: Barbara Overton
-relation: Your 7th great-grandmother
+relation: 7th great-grandmother
 dates: 1690–1766
 parents: TwmOverton, TelizWaters
 spouses: TwmJWinston

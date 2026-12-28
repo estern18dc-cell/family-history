@@ -1,6 +1,6 @@
 ---
 name: Anna
-relation: Your 6th great-grandmother
+relation: 6th great-grandmother
 dates: ?
 spouses: ThumphreyBaker
 branch: bk

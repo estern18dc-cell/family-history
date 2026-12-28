@@ -1,6 +1,6 @@
 ---
 name: Elizabeth Beckle
-relation: Your 5th great-grandmother
+relation: 5th great-grandmother
 dates: d. 1816
 spouses: TjohannesShore
 branch: sp

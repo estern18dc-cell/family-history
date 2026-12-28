@@ -1,6 +1,6 @@
 ---
 name: Lydia Gamer
-relation: Your 10th great-grandmother
+relation: 10th great-grandmother
 dates: d. before 1673
 spouses: humphreyTu
 branch: f

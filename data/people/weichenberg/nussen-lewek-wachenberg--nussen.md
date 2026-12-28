@@ -1,7 +1,7 @@
 ---
 name: Nussen Lewek Wachenberg
 also known as: Nussen Leib
-relation: Your 3rd great-grandfather
+relation: 3rd great-grandfather
 dates: c. 1822–before 1896
 parents: josekC, ittaC
 spouses: ittaB, chaia

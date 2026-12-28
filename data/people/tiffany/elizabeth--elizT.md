@@ -1,6 +1,6 @@
 ---
 name: Elizabeth
-relation: Your 10th great-grandmother
+relation: 10th great-grandmother
 dates: c. 1645–
 parents: 
 spouses: humphrey

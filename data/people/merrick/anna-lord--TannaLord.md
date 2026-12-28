@@ -1,6 +1,6 @@
 ---
 name: Anna Lord
-relation: Your 10th great-grandmother
+relation: 10th great-grandmother
 dates: c. 1621–1688
 parents: thomasLordHart, dorothyLord
 spouses: TthomasStanton1

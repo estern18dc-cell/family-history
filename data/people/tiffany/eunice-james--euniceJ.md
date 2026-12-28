@@ -1,6 +1,6 @@
 ---
 name: Eunice James
-relation: Your 6th great-grandmother
+relation: 6th great-grandmother
 dates: 1747–1825
 parents: johnJ, prudenceS
 spouses: joshuaT

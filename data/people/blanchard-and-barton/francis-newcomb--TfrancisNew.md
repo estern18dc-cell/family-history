@@ -1,6 +1,6 @@
 ---
 name: Francis Newcomb
-relation: Your 10th great-grandfather
+relation: 10th great-grandfather
 dates: c. 1605–1692
 parents: 
 spouses: TrachelNew

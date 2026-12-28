@@ -1,6 +1,6 @@
 ---
 name: Martha Brown
-relation: Your 7th great-grandmother
+relation: 7th great-grandmother
 dates: 1749–1818
 parents: nehemiahBr, elizBrownN
 spouses: TnathMead2

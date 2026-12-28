@@ -1,6 +1,6 @@
 ---
 name: William Stebbing
-relation: Your 11th great-grandfather
+relation: 11th great-grandfather
 dates: of Black Notley
 branch: k
 link to child: likely

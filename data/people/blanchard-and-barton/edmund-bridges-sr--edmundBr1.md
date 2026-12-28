@@ -1,6 +1,6 @@
 ---
 name: Edmund Bridges Sr.
-relation: Your 10th great-grandfather
+relation: 10th great-grandfather
 dates: c. 1612–1686
 parents: 
 spouses: aliceBr

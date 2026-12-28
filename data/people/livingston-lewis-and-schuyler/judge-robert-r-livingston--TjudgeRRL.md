@@ -1,6 +1,6 @@
 ---
 name: Judge Robert R. Livingston
-relation: Your 7th great-grandfather
+relation: 7th great-grandfather
 dates: 1718–1775
 parents: TrobClermont, TmargHow
 spouses: TmargBeek

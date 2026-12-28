@@ -1,6 +1,6 @@
 ---
 name: Lovicy Tolleson
-relation: Your 6th great-grandmother
+relation: 6th great-grandmother
 parents: TjohnTolleson
 spouses: TrichardKirby
 branch: mc

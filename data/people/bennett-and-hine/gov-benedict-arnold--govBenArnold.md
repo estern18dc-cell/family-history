@@ -1,6 +1,6 @@
 ---
 name: Gov. Benedict Arnold
-relation: Your 9th great-grandfather
+relation: 9th great-grandfather
 dates: 1615–1678
 spouses: damarisWest
 branch: b

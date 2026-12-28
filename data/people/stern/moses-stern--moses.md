@@ -1,7 +1,7 @@
 ---
 name: Moses Stern
 also known as: Mosiek Nasturaya; Moische Nasturice; Morris
-relation: Your 3rd great-grandfather
+relation: 3rd great-grandfather
 dates: c. 1845–c. 1910–15
 parents: 
 spouses: hinda

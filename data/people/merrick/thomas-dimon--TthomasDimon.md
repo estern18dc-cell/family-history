@@ -1,6 +1,6 @@
 ---
 name: Thomas Dimon
-relation: Your 10th great-grandfather
+relation: 10th great-grandfather
 parents: 
 spouses: 
 branch: k

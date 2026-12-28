@@ -1,6 +1,6 @@
 ---
 name: Abigail Goade
-relation: Your 10th great-grandmother
+relation: 10th great-grandmother
 dates: 1619–1666
 parents: TjohnGoad, TabigailDown
 spouses: robertMo2

@@ -1,6 +1,6 @@
 ---
 name: Mary Bratton
-relation: Wife of your 4th great-grandfather’s brother
+relation: Wife of a 4th great-grandfather’s brother
 dates: 1767–1866?
 spouses: TjohnEllisonJr
 branch: el

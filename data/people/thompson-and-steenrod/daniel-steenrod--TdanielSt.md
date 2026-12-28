@@ -1,6 +1,6 @@
 ---
 name: Daniel Steenrod
-relation: Your 5th great-grandfather
+relation: 5th great-grandfather
 dates: 1784–1864
 parents: TcornSt, TamySteenrod
 spouses: TnancyGater

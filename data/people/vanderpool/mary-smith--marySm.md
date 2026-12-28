@@ -1,6 +1,6 @@
 ---
 name: Mary Smith
-relation: Your 6th great-grandmother
+relation: 6th great-grandmother
 dates: 
 parents: 
 spouses: samuelEl

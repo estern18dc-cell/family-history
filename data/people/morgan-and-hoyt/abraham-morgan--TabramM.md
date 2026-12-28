@@ -1,6 +1,6 @@
 ---
 name: Abraham Morgan
-relation: Your 5th great-grandfather
+relation: 5th great-grandfather
 dates: 1756–1839
 parents: 
 spouses: 

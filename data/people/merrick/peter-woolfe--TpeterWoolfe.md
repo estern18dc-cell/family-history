@@ -1,6 +1,6 @@
 ---
 name: Peter Woolfe
-relation: Your 11th great-grandfather
+relation: 11th great-grandfather
 dates: d. 1675
 parents: 
 spouses: 

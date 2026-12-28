@@ -1,6 +1,6 @@
 ---
 name: Hannah A. Poole
-relation: Your 4th great-grandmother
+relation: 4th great-grandmother
 dates: 1798–1873
 parents: wmPoole1764, sarahSharp
 spouses: TwmEdGeorge

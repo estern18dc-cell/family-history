@@ -1,6 +1,6 @@
 ---
 name: Olive Jennison
-relation: Your 6th great-grandmother
+relation: 6th great-grandmother
 dates: b. 1751
 parents: eliasJ, hannahTw
 spouses: reuben

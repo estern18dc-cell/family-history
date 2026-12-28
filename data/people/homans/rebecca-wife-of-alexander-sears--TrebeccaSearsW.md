@@ -1,6 +1,6 @@
 ---
 name: Rebecca, wife of Alexander Sears
-relation: Your 9th great-grandmother
+relation: 9th great-grandmother
 parents: 
 spouses: TalexSears
 branch: h

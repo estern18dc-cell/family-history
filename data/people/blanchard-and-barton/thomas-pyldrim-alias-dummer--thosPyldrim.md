@@ -1,6 +1,6 @@
 ---
 name: Thomas Pyldrim alias Dummer
-relation: Your 12th great-grandfather
+relation: 12th great-grandfather
 dates: d. c. 1625
 parents: johnPyldryn, alicePyldryn
 spouses: joanePyldrim

@@ -1,6 +1,6 @@
 ---
 name: Elizabeth Sale
-relation: Your 10th great-grandmother
+relation: 10th great-grandmother
 dates: bp. 1590–1634
 spouses: wmPreston
 branch: b

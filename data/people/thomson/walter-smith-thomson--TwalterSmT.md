@@ -1,6 +1,6 @@
 ---
 name: Walter Smith Thomson
-relation: Your 2nd great-grandfather
+relation: 2nd great-grandfather
 dates: 1873–1947
 parents: TdrWmT, TrebeccaG
 spouses: TloulieG

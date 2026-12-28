@@ -1,6 +1,6 @@
 ---
 name: Jacobus Kierstede
-relation: Your 8th great-grandfather
+relation: 8th great-grandfather
 parents: 
 spouses: TelisabethL
 branch: l

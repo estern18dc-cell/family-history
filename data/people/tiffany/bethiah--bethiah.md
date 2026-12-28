@@ -1,6 +1,6 @@
 ---
 name: Bethiah
-relation: Your 9th great-grandmother
+relation: 9th great-grandmother
 dates: 
 parents: 
 spouses: james1

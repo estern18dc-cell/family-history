@@ -1,6 +1,6 @@
 ---
 name: Dr. John Fiske
-relation: Your 8th great-grandfather
+relation: 8th great-grandfather
 dates: d. by 1719
 parents: johnFiske2
 spouses: hannahBal

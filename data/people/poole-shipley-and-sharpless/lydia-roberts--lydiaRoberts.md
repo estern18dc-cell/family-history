@@ -1,6 +1,6 @@
 ---
 name: Lydia Roberts
-relation: Your 7th great-grandmother
+relation: 7th great-grandmother
 dates: c. 1694–1752
 parents: owenRoberts, maryRoberts
 spouses: benjMend2

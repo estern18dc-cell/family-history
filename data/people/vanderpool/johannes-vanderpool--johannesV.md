@@ -1,6 +1,6 @@
 ---
 name: Johannes Vanderpool
-relation: Your 7th great-grandfather
+relation: 7th great-grandfather
 dates: 1707–1763
 parents: wynantV, catharinaH
 spouses: apphia

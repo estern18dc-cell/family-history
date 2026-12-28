@@ -1,6 +1,6 @@
 ---
 name: Malinda Cox
-relation: Your 4th great-grandmother
+relation: 4th great-grandmother
 dates: 1802–1867
 parents: TichabodC, TmaryRo
 spouses: TzachG

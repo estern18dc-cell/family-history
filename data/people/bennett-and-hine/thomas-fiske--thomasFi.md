@@ -1,6 +1,6 @@
 ---
 name: Thomas Fiske
-relation: Your 11th great-grandfather
+relation: 11th great-grandfather
 dates: 
 parents: robertFi, sybilGould
 branch: b

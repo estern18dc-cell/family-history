@@ -1,6 +1,6 @@
 ---
 name: Levi J. Davis
-relation: Your 2nd great-grandfather
+relation: 2nd great-grandfather
 dates: 1845–1915
 parents: TthomasDavis, TannaSpeas
 spouses: TmarthaJDavis

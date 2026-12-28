@@ -1,6 +1,6 @@
 ---
 name: Pieter Tjercks
-relation: Your 11th great-grandfather
+relation: 11th great-grandfather
 dates: b. c. 1601
 parents: TtjerckJans
 spouses: Tgeertruy

@@ -1,6 +1,6 @@
 ---
 name: Amy Steenrod
-relation: Your 6th great-grandmother
+relation: 6th great-grandmother
 dates: 1743–1827
 parents: 
 spouses: TcornSt

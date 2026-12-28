@@ -1,6 +1,6 @@
 ---
 name: William Fenton the settler
-relation: Your 8th great-grandfather
+relation: 8th great-grandfather
 dates: of Rutland
 parents: 
 spouses: 

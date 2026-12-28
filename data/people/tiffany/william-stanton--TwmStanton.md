@@ -1,6 +1,6 @@
 ---
 name: William Stanton
-relation: Your 8th great-grandfather
+relation: 8th great-grandfather
 dates: 1677–
 parents: TthosStanton2
 spouses: TannaStanton

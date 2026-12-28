@@ -1,6 +1,6 @@
 ---
 name: John Towne
-relation: Your 11th great-grandfather
+relation: 11th great-grandfather
 dates: of Great Yarmouth
 branch: a
 link to child: proved

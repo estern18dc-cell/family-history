@@ -1,6 +1,6 @@
 ---
 name: Joseph Sharples
-relation: Your 7th great-grandfather
+relation: 7th great-grandfather
 dates: 1678–1757
 parents: johnSharp, janeMoore
 spouses: lydiaLewis

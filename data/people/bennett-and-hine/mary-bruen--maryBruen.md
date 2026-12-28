@@ -1,6 +1,6 @@
 ---
 name: Mary Bruen
-relation: Your 9th great-grandmother
+relation: 9th great-grandmother
 dates: d. 1670
 spouses: johnBald1
 branch: b

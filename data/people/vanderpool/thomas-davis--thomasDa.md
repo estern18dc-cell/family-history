@@ -1,6 +1,6 @@
 ---
 name: Thomas Davis
-relation: Your 8th great-grandfather
+relation: 8th great-grandfather
 dates: c. 1660–1738
 parents: stephenDavis
 branch: v

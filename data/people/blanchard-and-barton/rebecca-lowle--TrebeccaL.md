@@ -1,6 +1,6 @@
 ---
 name: Rebecca Lowle
-relation: Your 11th great-grandmother
+relation: 11th great-grandmother
 dates: d. 1645
 parents: 
 spouses: TpercivalL

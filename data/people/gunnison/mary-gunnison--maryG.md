@@ -1,6 +1,6 @@
 ---
 name: Mary Gunnison
-relation: Your 7th great-grandmother
+relation: 7th great-grandmother
 dates: 1709–c. 1757
 parents: elihu2, maryR
 spouses: thomas

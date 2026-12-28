@@ -1,6 +1,6 @@
 ---
 name: Jane Moore
-relation: Your 8th great-grandmother
+relation: 8th great-grandmother
 dates: c. 1638–1722
 spouses: johnSharp
 branch: gq

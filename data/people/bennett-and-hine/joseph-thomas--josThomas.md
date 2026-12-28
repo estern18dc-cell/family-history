@@ -1,6 +1,6 @@
 ---
 name: Joseph Thomas
-relation: Your 8th great-grandfather
+relation: 8th great-grandfather
 dates: bp. 1661–1739
 parents: johnThomasNH, tabithaTh
 spouses: abigPreston

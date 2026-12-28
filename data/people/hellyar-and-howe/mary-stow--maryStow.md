@@ -1,6 +1,6 @@
 ---
 name: Mary Stow
-relation: Your 8th great-grandmother
+relation: 8th great-grandmother
 dates: 1685–1727
 parents: TsamuelStow, TelizStow
 spouses: jonM

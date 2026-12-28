@@ -1,7 +1,7 @@
 ---
 name: Loulie Josephine Thomson
 also known as: Loulie Gordon Thompson
-relation: Your great-grandmother
+relation: Great-grandmother
 dates: 1906–1976
 parents: TwalterSmT, TloulieG
 spouses: TlewisJr

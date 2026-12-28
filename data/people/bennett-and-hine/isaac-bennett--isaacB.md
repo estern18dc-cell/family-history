@@ -1,6 +1,6 @@
 ---
 name: Isaac Bennett
-relation: Your 7th great-grandfather
+relation: 7th great-grandfather
 dates: b. c. 1685
 parents: jamesB2, joy
 spouses: marthaIB

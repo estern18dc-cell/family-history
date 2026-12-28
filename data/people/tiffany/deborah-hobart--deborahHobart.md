@@ -1,6 +1,6 @@
 ---
 name: Deborah Hobart
-relation: Your 9th great-grandmother
+relation: 9th great-grandmother
 dates: bp. 1647–1684
 parents: captJoshHobart, ellenIbrook
 spouses: joshuaLin

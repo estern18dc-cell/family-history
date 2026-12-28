@@ -1,6 +1,6 @@
 ---
 name: Benjamin Homans II
-relation: Your 5th great-grandfather
+relation: 5th great-grandfather
 dates: 1765–1823
 parents: ben1, susannah
 spouses: martha

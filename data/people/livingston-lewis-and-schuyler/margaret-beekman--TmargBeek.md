@@ -1,6 +1,6 @@
 ---
 name: Margaret Beekman
-relation: Your 7th great-grandmother
+relation: 7th great-grandmother
 dates: 1724–1800
 parents: ThenryB, TjanetL
 spouses: TjudgeRRL

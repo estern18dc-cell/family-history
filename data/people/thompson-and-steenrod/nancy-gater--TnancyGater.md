@@ -1,6 +1,6 @@
 ---
 name: Nancy Gater
-relation: Your 5th great-grandmother
+relation: 5th great-grandmother
 dates: 1785–1823
 parents: 
 spouses: TdanielSt

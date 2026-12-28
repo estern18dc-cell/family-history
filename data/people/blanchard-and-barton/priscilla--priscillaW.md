@@ -1,7 +1,7 @@
 ---
 name: Priscilla
 also known as: often given, wrongly, as Priscilla Wood
-relation: Your 8th great-grandmother
+relation: 8th great-grandmother
 dates: 
 parents: 
 spouses: danielT1

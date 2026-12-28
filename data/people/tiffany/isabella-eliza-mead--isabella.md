@@ -1,6 +1,6 @@
 ---
 name: Isabella Eliza Mead
-relation: Your 4th great-grandmother
+relation: 4th great-grandmother
 dates: b. 1815
 parents: mead, baxter
 spouses: sst

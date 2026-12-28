@@ -1,6 +1,6 @@
 ---
 name: Nicholas Camp Jr.
-relation: Your 9th great-grandfather
+relation: 9th great-grandfather
 dates: 1627–1706
 parents: TnichCampSr, TsarahCampSr
 spouses: sarahBe

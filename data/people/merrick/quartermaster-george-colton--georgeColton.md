@@ -1,6 +1,6 @@
 ---
 name: Quartermaster George Colton
-relation: Your 10th great-grandfather
+relation: 10th great-grandfather
 dates: d. 1699
 spouses: deborahGardner
 branch: k

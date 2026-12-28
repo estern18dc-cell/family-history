@@ -1,6 +1,6 @@
 ---
 name: John Bounds
-relation: Your 8th great-grandfather
+relation: 8th great-grandfather
 dates: of Sutton
 spouses: euniceBounds
 branch: k

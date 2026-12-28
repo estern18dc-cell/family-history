@@ -1,6 +1,6 @@
 ---
 name: Mary Allen
-relation: Your 7th great-grandmother
+relation: 7th great-grandmother
 dates: d. 1766
 parents: joshAllen, maryAllenSr
 spouses: ebenAbbe

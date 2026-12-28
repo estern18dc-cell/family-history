@@ -1,6 +1,6 @@
 ---
 name: John Beard
-relation: Your 11th great-grandfather
+relation: 11th great-grandfather
 dates: d. 1602
 parents: TjohnBeardB, TclemenceB
 spouses: TagnesAdams

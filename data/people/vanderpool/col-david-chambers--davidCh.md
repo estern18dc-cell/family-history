@@ -1,6 +1,6 @@
 ---
 name: Col. David Chambers
-relation: Your 6th great-grandfather
+relation: 6th great-grandfather
 dates: 1748–1842
 parents: alexCh, roseCr
 spouses: ruthCl

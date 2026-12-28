@@ -1,6 +1,6 @@
 ---
 name: Ebenezer Howe
-relation: Your 7th great-grandfather
+relation: 7th great-grandfather
 dates: c. 1697–1753
 parents: samuelHowe, sarahL
 spouses: lydiaW

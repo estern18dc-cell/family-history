@@ -1,6 +1,6 @@
 ---
 name: Charity King
-relation: Your 5th great-grandmother
+relation: 5th great-grandmother
 dates: c. 1769–after 1858
 parents: 
 spouses: TchapmanG

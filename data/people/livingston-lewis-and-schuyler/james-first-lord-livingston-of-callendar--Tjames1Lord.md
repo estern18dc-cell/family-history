@@ -1,6 +1,6 @@
 ---
 name: James, first Lord Livingston of Callendar
-relation: Your 17th great-grandfather
+relation: 17th great-grandfather
 dates: d. 1467
 parents: TsirAlexCall
 spouses: 

@@ -1,6 +1,6 @@
 ---
 name: Zachariah Herndon Gordon
-relation: Your 4th great-grandfather
+relation: 4th great-grandfather
 dates: 1794–1886
 parents: TchapmanG, TcharityK
 spouses: TmalindaC

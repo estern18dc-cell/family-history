@@ -1,6 +1,6 @@
 ---
 name: Em Goodale
-relation: Your 12th great-grandmother
+relation: 12th great-grandmother
 spouses: TthomasGoodale
 branch: b
 link to child: likely

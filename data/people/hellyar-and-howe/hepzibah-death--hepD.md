@@ -1,6 +1,6 @@
 ---
 name: Hepzibah Death
-relation: Your 8th great-grandmother
+relation: 8th great-grandmother
 dates: 1680–1769
 parents: johnDeath, maryPe
 spouses: davidHowe

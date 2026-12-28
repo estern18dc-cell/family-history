@@ -1,6 +1,6 @@
 ---
 name: Col. William Payne Thompson
-relation: Your 3rd great-grandfather
+relation: 3rd great-grandfather
 dates: 1837–1896
 parents: TjudgeGW, TelizSt
 spouses: 

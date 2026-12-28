@@ -1,6 +1,6 @@
 ---
 name: James Tiffany
-relation: Your 6th great-grandfather
+relation: 6th great-grandfather
 dates: 1760–1823
 parents: james3, keziah
 spouses: maryHowe

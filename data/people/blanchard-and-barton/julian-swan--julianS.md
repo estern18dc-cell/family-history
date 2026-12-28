@@ -1,6 +1,6 @@
 ---
 name: Julian Swan
-relation: Your 10th great-grandmother
+relation: 10th great-grandmother
 dates: 
 parents: TrichardSwan, TannSwan
 spouses: samuelSt

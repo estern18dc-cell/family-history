@@ -1,6 +1,6 @@
 ---
 name: Richard Bryan
-relation: Your 9th great-grandfather
+relation: 9th great-grandfather
 dates: of Milford
 parents: alexBryan, annBaldBr
 spouses: maryPantry

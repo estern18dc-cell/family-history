@@ -1,6 +1,6 @@
 ---
 name: Thomas Day
-relation: Your 9th great-grandfather
+relation: 9th great-grandfather
 dates: d. 1711
 parents: TrobertDay, TedithaSteb
 spouses: sarahDay

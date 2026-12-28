@@ -1,6 +1,6 @@
 ---
 name: Maria Kierstede
-relation: Your 7th great-grandmother
+relation: 7th great-grandmother
 dates: 1704–1762
 parents: TjacobusK, TelisabethL
 spouses: TjamesL3

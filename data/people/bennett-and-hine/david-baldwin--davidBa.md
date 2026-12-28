@@ -1,6 +1,6 @@
 ---
 name: David Baldwin
-relation: Your 5th great-grandfather
+relation: 5th great-grandfather
 dates: 1768–1816
 parents: jeremBa5, euniceBa
 spouses: abigailBu

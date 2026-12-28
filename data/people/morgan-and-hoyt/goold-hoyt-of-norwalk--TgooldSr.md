@@ -1,6 +1,6 @@
 ---
 name: Goold Hoyt of Norwalk
-relation: Your 6th great-grandfather
+relation: 6th great-grandfather
 dates: 1738–1803
 parents: TjamesHo, ThannahGo
 spouses: TelizDim

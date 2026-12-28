@@ -1,7 +1,7 @@
 ---
 name: Zelman Luzer Markusfeld
 also known as: Zalman Eliezer HaCohen; Eleazer
-relation: Your 2nd great-grandfather
+relation: 2nd great-grandfather
 dates: 1868–before 1920?
 parents: 
 spouses: chaja

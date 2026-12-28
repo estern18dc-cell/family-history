@@ -1,6 +1,6 @@
 ---
 name: Susan Smith
-relation: Your 6th great-grandmother
+relation: 6th great-grandmother
 dates: 1729–1791
 parents: TjudgeWS, TmaryHet
 spouses: TrobJames

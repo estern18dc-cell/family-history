@@ -1,6 +1,6 @@
 ---
 name: Maria Vigne
-relation: Your 10th great-grandmother
+relation: 10th great-grandmother
 dates: c. 1613–
 parents: guillaumeV, adrienne
 spouses: abrahamVp

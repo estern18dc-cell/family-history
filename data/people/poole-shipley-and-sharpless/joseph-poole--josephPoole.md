@@ -1,6 +1,6 @@
 ---
 name: Joseph Poole
-relation: Your 7th great-grandfather
+relation: 7th great-grandfather
 dates: b. 1704
 parents: wmPooleCumb, jeannottT
 spouses: rebeccaJan

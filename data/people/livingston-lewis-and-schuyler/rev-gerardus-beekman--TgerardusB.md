@@ -1,6 +1,6 @@
 ---
 name: Rev. Gerardus Beekman
-relation: Your 12th great-grandfather
+relation: 12th great-grandfather
 dates: 1558–1625
 parents: TcorneliusB, TchristianaH
 spouses: TagnesS

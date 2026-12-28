@@ -1,6 +1,6 @@
 ---
 name: Elizabeth F. Jones
-relation: Your 6th great-grandmother
+relation: 6th great-grandmother
 dates: b. 1718
 spouses: TjoelHalbert
 branch: hb

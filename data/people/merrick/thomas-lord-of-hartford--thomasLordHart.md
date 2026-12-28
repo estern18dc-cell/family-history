@@ -1,6 +1,6 @@
 ---
 name: Thomas Lord of Hartford
-relation: Your 11th great-grandfather
+relation: 11th great-grandfather
 dates: b. c. 1585
 parents: richLordTow, joanLordTow
 spouses: dorothyLord

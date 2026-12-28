@@ -1,6 +1,6 @@
 ---
 name: William Fenton
-relation: Your 7th great-grandfather
+relation: 7th great-grandfather
 dates: 1716–1804
 parents: TwmFentonSr
 spouses: TanneShaw

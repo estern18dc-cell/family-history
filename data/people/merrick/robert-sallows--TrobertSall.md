@@ -1,6 +1,6 @@
 ---
 name: Robert Sallows
-relation: Your 10th great-grandfather
+relation: 10th great-grandfather
 dates: d. 1663
 parents: michaelSall
 spouses: TfreebornW

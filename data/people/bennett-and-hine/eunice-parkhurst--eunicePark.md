@@ -1,6 +1,6 @@
 ---
 name: Eunice Parkhurst
-relation: Your 7th great-grandmother
+relation: 7th great-grandmother
 dates: m. 1712
 spouses: thomasMarsh
 branch: b

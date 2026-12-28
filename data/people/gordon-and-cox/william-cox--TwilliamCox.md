@@ -1,6 +1,6 @@
 ---
 name: William Cox
-relation: Your 7th great-grandfather
+relation: 7th great-grandfather
 dates: d. 1752
 parents: 
 spouses: TmarthaCox

@@ -1,6 +1,6 @@
 ---
 name: Ben Thompson
-relation: Your mother’s half-sibling
+relation: Bettina’s half-sibling
 dates: 
 parents: Twalter
 spouses: 

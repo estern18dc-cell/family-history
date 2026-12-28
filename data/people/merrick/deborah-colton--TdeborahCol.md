@@ -1,6 +1,6 @@
 ---
 name: Deborah Colton
-relation: Your 8th great-grandmother
+relation: 8th great-grandmother
 dates: 1684–
 parents: TisaacColton, TmaryCooper
 spouses: TdavidMorg

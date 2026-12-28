@@ -1,6 +1,6 @@
 ---
 name: Angelica Livingston Hoyt
-relation: Your 3rd great-grandmother
+relation: 3rd great-grandmother
 dates: 1847–1933
 parents: Tlydig, TblancheL
 spouses: TwmDare

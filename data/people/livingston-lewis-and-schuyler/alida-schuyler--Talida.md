@@ -1,6 +1,6 @@
 ---
 name: Alida Schuyler
-relation: Your 9th great-grandmother
+relation: 9th great-grandmother
 dates: 1656–1727
 parents: TphilipS, TmargSl
 spouses: TrobElder

@@ -1,6 +1,6 @@
 ---
 name: William Poole
-relation: Your 5th great-grandfather
+relation: 5th great-grandfather
 dates: 1764–1829
 parents: wmPoole1728, elizShipley
 spouses: sarahSharp

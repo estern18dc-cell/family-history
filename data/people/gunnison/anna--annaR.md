@@ -1,7 +1,7 @@
 ---
 name: Anna
 also known as: probably Hannah Fry
-relation: Your 10th great-grandmother
+relation: 10th great-grandmother
 dates: d. c. 1691
 parents: 
 spouses: thomasR

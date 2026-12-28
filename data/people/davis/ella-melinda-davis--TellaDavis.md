@@ -1,6 +1,6 @@
 ---
 name: Ella Melinda Davis
-relation: Your great-grandaunt
+relation: Great-grandaunt
 dates: 1883–1951
 parents: TleviDavis, TmarthaJDavis
 branch: dv

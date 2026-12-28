@@ -1,6 +1,6 @@
 ---
 name: Daniel Tenney of Sutton
-relation: Your 7th great-grandfather
+relation: 7th great-grandfather
 dates: 1720–1812
 parents: danielT1, priscillaW
 spouses: rebeccaD

@@ -1,6 +1,6 @@
 ---
 name: Blanche Geraldine Livingston
-relation: Your 4th great-grandmother
+relation: 4th great-grandmother
 dates: 1822–1897
 parents: Tmaturin, TmargLewis
 spouses: Tlydig

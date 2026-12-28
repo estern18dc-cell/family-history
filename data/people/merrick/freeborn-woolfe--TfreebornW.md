@@ -1,6 +1,6 @@
 ---
 name: Freeborn Woolfe
-relation: Your 10th great-grandmother
+relation: 10th great-grandmother
 parents: TpeterWoolfe
 spouses: TrobertSall
 branch: k

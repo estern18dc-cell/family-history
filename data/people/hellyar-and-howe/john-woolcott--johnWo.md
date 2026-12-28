@@ -1,6 +1,6 @@
 ---
 name: John Woolcott
-relation: Your 8th great-grandfather
+relation: 8th great-grandfather
 dates: 
 parents: TjohnWoollcutt, TmaryTharly
 spouses: joannaE

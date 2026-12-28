@@ -1,6 +1,6 @@
 ---
 name: Anne Shaw
-relation: Your 7th great-grandmother
+relation: 7th great-grandmother
 dates: 1725–1812
 parents: joshuaShaw, annShawSr
 spouses: TwmFentonJr

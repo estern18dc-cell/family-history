@@ -1,6 +1,6 @@
 ---
 name: Elisabeth Louwerens
-relation: Your 8th great-grandmother
+relation: 8th great-grandmother
 parents: 
 spouses: TjacobusK
 branch: l

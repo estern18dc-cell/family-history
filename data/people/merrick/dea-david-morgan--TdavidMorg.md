@@ -1,6 +1,6 @@
 ---
 name: Dea. David Morgan
-relation: Your 8th great-grandfather
+relation: 8th great-grandfather
 dates: 1679–1760
 parents: davidMorgSr, maryClarkM
 spouses: TdeborahCol

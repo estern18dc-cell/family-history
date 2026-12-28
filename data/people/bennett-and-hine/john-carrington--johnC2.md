@@ -1,6 +1,6 @@
 ---
 name: John Carrington
-relation: Your 7th great-grandfather
+relation: 7th great-grandfather
 dates: 1692–1757
 parents: peterC, annWil
 spouses: deborahTh

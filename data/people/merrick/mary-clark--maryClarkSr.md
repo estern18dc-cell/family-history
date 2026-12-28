@@ -1,6 +1,6 @@
 ---
 name: Mary Clark
-relation: Your 10th great-grandmother
+relation: 10th great-grandmother
 dates: ?
 spouses: johnClarkSp
 branch: k

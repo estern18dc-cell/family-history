@@ -1,6 +1,6 @@
 ---
 name: Rebecca Dickinson
-relation: Your 7th great-grandmother
+relation: 7th great-grandmother
 dates: 1719–1803
 parents: samuelDi, ruthN
 spouses: danielT2

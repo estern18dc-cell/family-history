@@ -1,6 +1,6 @@
 ---
 name: Edith Bent
-relation: Your 12th great-grandmother
+relation: 12th great-grandmother
 dates: d. 1601
 parents: 
 spouses: TjohnBentE

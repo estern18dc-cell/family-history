@@ -1,6 +1,6 @@
 ---
 name: Robert James Livingston
-relation: Your 6th great-grandfather
+relation: 6th great-grandfather
 dates: 1725–1771
 parents: TjamesL3, TmariaK
 spouses: TsusanSm

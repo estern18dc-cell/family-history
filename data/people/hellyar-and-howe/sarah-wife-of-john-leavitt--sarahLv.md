@@ -1,6 +1,6 @@
 ---
 name: Sarah, wife of John Leavitt
-relation: Your 9th great-grandmother
+relation: 9th great-grandmother
 dates: d. 1700
 parents: 
 spouses: johnL

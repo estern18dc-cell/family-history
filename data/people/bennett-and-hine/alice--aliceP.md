@@ -1,7 +1,7 @@
 ---
 name: Alice
 also known as: Alice Burwell
-relation: Your 9th great-grandmother
+relation: 9th great-grandmother
 dates: d. 1666
 parents: 
 spouses: josephP1

@@ -1,6 +1,6 @@
 ---
 name: Rev. John Livingstone
-relation: Your 10th great-grandfather
+relation: 10th great-grandfather
 dates: 1603–1672
 parents: TwmLiv, TagnesL
 spouses: TjanetF

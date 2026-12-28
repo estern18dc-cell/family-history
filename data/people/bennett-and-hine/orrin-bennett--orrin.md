@@ -1,6 +1,6 @@
 ---
 name: Orrin Bennett
-relation: Your 4th great-grandfather
+relation: 4th great-grandfather
 dates: 1788–1858
 parents: gershom
 spouses: marthaB

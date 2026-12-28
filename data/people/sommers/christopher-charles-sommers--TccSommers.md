@@ -1,6 +1,6 @@
 ---
 name: Christopher Charles Sommers
-relation: Your 3rd great-grandfather
+relation: 3rd great-grandfather
 dates: 1832–1902
 spouses: TjuliaOSull
 branch: sm

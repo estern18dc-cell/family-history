@@ -1,6 +1,6 @@
 ---
 name: Sabina Lydig
-relation: Your 6th great-grandmother
+relation: 6th great-grandmother
 parents: 
 spouses: ThenrySheaff
 branch: m

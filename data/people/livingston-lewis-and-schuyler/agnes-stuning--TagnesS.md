@@ -1,6 +1,6 @@
 ---
 name: Agnes Stuning
-relation: Your 12th great-grandmother
+relation: 12th great-grandmother
 dates: 1557–1614
 parents: 
 spouses: TgerardusB

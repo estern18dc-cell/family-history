@@ -1,6 +1,6 @@
 ---
 name: Janet Fleming
-relation: Your 10th great-grandmother
+relation: 10th great-grandmother
 dates: 1613–1694
 parents: TbarthF, TmarionH
 spouses: TrevJohn

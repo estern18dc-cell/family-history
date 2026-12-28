@@ -1,6 +1,6 @@
 ---
 name: Abraham Isaacsen Verplanck
-relation: Your 10th great-grandfather
+relation: 10th great-grandfather
 dates: 1606–1690
 parents: 
 spouses: mariaV

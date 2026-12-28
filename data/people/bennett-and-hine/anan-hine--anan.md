@@ -1,6 +1,6 @@
 ---
 name: Anan Hine
-relation: Your 4th great-grandfather
+relation: 4th great-grandfather
 dates: 1789–1860
 parents: stephen2, naomi
 spouses: almiraM

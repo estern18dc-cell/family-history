@@ -1,6 +1,6 @@
 ---
 name: Susanna Smithers
-relation: Your 6th great-grandmother
+relation: 6th great-grandmother
 dates: fl. 1736
 spouses: TwilliamHill
 branch: hb

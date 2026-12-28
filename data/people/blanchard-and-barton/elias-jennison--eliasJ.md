@@ -1,6 +1,6 @@
 ---
 name: Elias Jennison
-relation: Your 7th great-grandfather
+relation: 7th great-grandfather
 dates: 1724–c. 1760
 parents: robertJ3, dorothyTh
 spouses: hannahTw

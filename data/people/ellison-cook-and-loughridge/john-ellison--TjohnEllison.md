@@ -1,6 +1,6 @@
 ---
 name: John Ellison
-relation: Your 6th great-grandfather
+relation: 6th great-grandfather
 dates: 1730–1806
 branch: el
 x-bc: ["578"]

@@ -1,6 +1,6 @@
 ---
 name: Alexander Thompson
-relation: Your 6th great-grandfather
+relation: 6th great-grandfather
 dates: b. c. 1739
 parents: 
 spouses: 

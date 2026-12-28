@@ -1,6 +1,6 @@
 ---
 name: James Vanderpool
-relation: Your 6th great-grandfather
+relation: 6th great-grandfather
 dates: 1748–1778
 parents: johannesV, apphia
 spouses: maryRy

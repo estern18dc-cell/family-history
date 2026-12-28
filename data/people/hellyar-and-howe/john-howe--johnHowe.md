@@ -1,6 +1,6 @@
 ---
 name: John Howe
-relation: Your 9th great-grandfather
+relation: 9th great-grandfather
 dates: d. c. 1680
 parents: 
 spouses: maryJH

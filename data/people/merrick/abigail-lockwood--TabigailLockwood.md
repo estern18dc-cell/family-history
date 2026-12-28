@@ -1,6 +1,6 @@
 ---
 name: Abigail Lockwood
-relation: Your 9th great-grandmother
+relation: 9th great-grandmother
 dates: fl. 1681–1691
 parents: TrobLockwood, TsusannaLockwood
 spouses: TjohnBarlow2

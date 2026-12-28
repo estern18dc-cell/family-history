@@ -1,6 +1,6 @@
 ---
 name: Deborah Barlow
-relation: Your 8th great-grandmother
+relation: 8th great-grandmother
 dates: c. 1675–1726
 parents: TjohnBarlow2, TabigailLockwood
 spouses: TcolJohnBurr

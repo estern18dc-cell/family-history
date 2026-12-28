@@ -1,6 +1,6 @@
 ---
 name: Thomas Dummer
-relation: Your 11th great-grandfather
+relation: 11th great-grandfather
 dates: d. 1650
 parents: thosPyldrim, joanePyldrim
 spouses: 

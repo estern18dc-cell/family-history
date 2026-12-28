@@ -1,6 +1,6 @@
 ---
 name: Rachel Newcomb
-relation: Your 10th great-grandmother
+relation: 10th great-grandmother
 parents: 
 spouses: TfrancisNew
 branch: a

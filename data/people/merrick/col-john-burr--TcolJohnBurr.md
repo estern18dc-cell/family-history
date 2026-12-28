@@ -1,6 +1,6 @@
 ---
 name: Col. John Burr
-relation: Your 8th great-grandfather
+relation: 8th great-grandfather
 dates: c. 1672–1750
 parents: TnathBurr
 spouses: TdeborahBarlow

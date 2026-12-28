@@ -1,7 +1,7 @@
 ---
 name: John Henry Speas
 also known as: Heinrich Spiess in the Moravian register
-relation: Your 4th great-grandfather
+relation: 4th great-grandfather
 dates: c. 1789–1862
 spouses: TannaShore
 branch: sp

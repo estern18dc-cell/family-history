@@ -1,6 +1,6 @@
 ---
 name: Margaret Howarden
-relation: Your 8th great-grandmother
+relation: 8th great-grandmother
 dates: 1693–1758
 parents: 
 spouses: TrobClermont

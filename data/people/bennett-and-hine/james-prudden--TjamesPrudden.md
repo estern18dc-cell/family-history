@@ -1,6 +1,6 @@
 ---
 name: James Prudden
-relation: Your 10th great-grandfather
+relation: 10th great-grandfather
 dates: d. 1648
 parents: 
 spouses: 

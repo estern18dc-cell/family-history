@@ -1,6 +1,6 @@
 ---
 name: Andrew Ward
-relation: Your 10th great-grandfather
+relation: 10th great-grandfather
 dates: fl. 1636–1658
 spouses: ThesterSherman
 branch: k

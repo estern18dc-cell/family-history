@@ -1,6 +1,6 @@
 ---
 name: John Sharples
-relation: Your 8th great-grandfather
+relation: 8th great-grandfather
 dates: 1624–1685
 parents: jeffreySharp, margAshley
 spouses: janeMoore

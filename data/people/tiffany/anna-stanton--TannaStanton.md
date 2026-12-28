@@ -1,6 +1,6 @@
 ---
 name: Anna Stanton
-relation: Your 8th great-grandmother
+relation: 8th great-grandmother
 dates: 1684–
 parents: TrobertStanton, TjoannaGard
 spouses: TwmStanton

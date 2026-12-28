@@ -1,6 +1,6 @@
 ---
 name: Rebecca West
-relation: Your 7th great-grandmother
+relation: 7th great-grandmother
 dates: 1706–1761
 parents: TjohnWest, TmaryWebster
 spouses: josephGray

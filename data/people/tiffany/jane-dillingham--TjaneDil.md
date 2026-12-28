@@ -1,6 +1,6 @@
 ---
 name: Jane Dillingham
-relation: Your 6th great-grandmother
+relation: 6th great-grandmother
 parents: 
 spouses: TwmMead
 branch: f

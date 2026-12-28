@@ -1,6 +1,6 @@
 ---
 name: Charles Clark
-relation: Your 8th great-grandfather
+relation: 8th great-grandfather
 dates: c. 1688–1776
 parents: 
 spouses: abigailCl

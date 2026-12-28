@@ -1,6 +1,6 @@
 ---
 name: William Davis
-relation: Your 5th great-grandfather
+relation: 5th great-grandfather
 dates: 1737–1815
 parents: TisaacDavis, TsarahWinston
 spouses: TelizHuff

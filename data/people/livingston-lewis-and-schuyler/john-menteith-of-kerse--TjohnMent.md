@@ -1,6 +1,6 @@
 ---
 name: John Menteith of Kerse
-relation: Your 20th great-grandfather
+relation: 20th great-grandfather
 dates: d. before Oct. 1382
 parents: TwalterRusky
 spouses: TmarjorieStirling

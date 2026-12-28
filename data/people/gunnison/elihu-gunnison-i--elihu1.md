@@ -1,6 +1,6 @@
 ---
 name: Elihu Gunnison I
-relation: Your 9th great-grandfather
+relation: 9th great-grandfather
 dates: 1649–after 1729
 parents: hugh, sarahTi
 spouses: marthaT

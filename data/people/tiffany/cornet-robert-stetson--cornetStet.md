@@ -1,6 +1,6 @@
 ---
 name: Cornet Robert Stetson
-relation: Your 10th great-grandfather
+relation: 10th great-grandfather
 dates: 1613–1703
 branch: f
 link to child: proved

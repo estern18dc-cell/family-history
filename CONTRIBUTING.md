@@ -15,7 +15,7 @@ A file looks like this:
 ```
 ---
 name: Dea. David Morgan
-relation: Your 8th great-grandfather
+relation: 8th great-grandfather
 dates: 1679–1760
 parents: davidMorgSr, maryClarkM
 spouses: TdeborahCol
@@ -29,7 +29,7 @@ Of Brimfield, born in February 1679 and married to Deborah Colton in 1703. {1013
 | Line | Meaning |
 |---|---|
 | `name` | name as shown on the site |
-| `relation` | relationship to Emmett, August and Finn, written out |
+| `relation` | relationship to Emmett, August and Finn, such as `4th great-grandmother`. No “your”: the site is for the whole family |
 | `dates` | `1679–1760`, `b. 1679`, `d. 1760` or `c. 1700` |
 | `parents` | ids of father, then mother. An id is the last part of that person's file name, after the `--` |
 | `spouses` | ids of spouses. Both people must list each other |

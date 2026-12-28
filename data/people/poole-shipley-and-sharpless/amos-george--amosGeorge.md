@@ -1,6 +1,6 @@
 ---
 name: Amos George
-relation: Your 5th great-grandfather
+relation: 5th great-grandfather
 dates: d. 1790
 spouses: rebeccaWil
 branch: gq

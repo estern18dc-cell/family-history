@@ -1,6 +1,6 @@
 ---
 name: Dr William Thomson
-relation: Your 3rd great-grandfather
+relation: 3rd great-grandfather
 dates: 1833–1907
 parents: TalexT, TjaneGr
 spouses: TrebeccaG

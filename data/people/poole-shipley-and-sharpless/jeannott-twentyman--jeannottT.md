@@ -1,6 +1,6 @@
 ---
 name: Jeannott Twentyman
-relation: Your 8th great-grandmother
+relation: 8th great-grandmother
 dates: 
 spouses: wmPooleCumb
 branch: gq

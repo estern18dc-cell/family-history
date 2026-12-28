@@ -1,6 +1,6 @@
 ---
 name: Sir Andrew Livingston
-relation: Your 22nd great-grandfather
+relation: 22nd great-grandfather
 dates: fl. 1296
 spouses: TelenaLiv
 branch: l

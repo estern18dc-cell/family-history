@@ -1,6 +1,6 @@
 ---
 name: Emmett Stern
-relation: You
+relation: Child of Christopher and Bettina
 dates: 
 parents: christopher, bettina
 spouses: 

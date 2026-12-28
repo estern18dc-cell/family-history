@@ -1,6 +1,6 @@
 ---
 name: Thomas Merrick
-relation: Your 9th great-grandfather
+relation: 9th great-grandfather
 dates: b. 1620
 parents: 
 spouses: elizTi

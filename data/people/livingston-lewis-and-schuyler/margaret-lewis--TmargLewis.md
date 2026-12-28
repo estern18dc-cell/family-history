@@ -1,6 +1,6 @@
 ---
 name: Margaret Lewis
-relation: Your 5th great-grandmother
+relation: 5th great-grandmother
 dates: 1780–1860
 parents: TmorganL, TgertrudeL
 spouses: Tmaturin

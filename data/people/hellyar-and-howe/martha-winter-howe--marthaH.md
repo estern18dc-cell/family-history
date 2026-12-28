@@ -1,6 +1,6 @@
 ---
 name: Martha Winter Howe
-relation: Your 4th great-grandmother
+relation: 4th great-grandmother
 dates: 1822–1914
 parents: eliphalet, susannaW
 spouses: 

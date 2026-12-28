@@ -1,6 +1,6 @@
 ---
 name: Mary Cook
-relation: Your 9th great-grandmother
+relation: 9th great-grandmother
 dates: 1650–after 1732
 parents: ThenryCook, TjudithBird
 spouses: robertMo3

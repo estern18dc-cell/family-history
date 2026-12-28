@@ -1,6 +1,6 @@
 ---
 name: George Thomas
-relation: Your 9th great-grandfather
+relation: 9th great-grandfather
 spouses: rebeccaTh
 branch: a
 link to child: likely

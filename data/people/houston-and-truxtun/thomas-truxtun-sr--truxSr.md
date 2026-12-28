@@ -1,6 +1,6 @@
 ---
 name: Thomas Truxtun Sr.
-relation: Your 6th great-grandfather
+relation: 6th great-grandfather
 dates: d. after 1761
 parents: 
 spouses: sarahAx

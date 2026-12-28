@@ -1,6 +1,6 @@
 ---
 name: Anna Malinda Speas
-relation: Your 3rd great-grandmother
+relation: 3rd great-grandmother
 dates: 1820–1900
 parents: TjohnHSpeas, TannaShore
 spouses: TthomasDavis

@@ -1,6 +1,6 @@
 ---
 name: Rose Craig
-relation: Your 7th great-grandmother
+relation: 7th great-grandmother
 dates: 1720–1780
 parents: 
 spouses: alexCh

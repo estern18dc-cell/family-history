@@ -1,6 +1,6 @@
 ---
 name: Alexander Livingston, portioner of Falkirk
-relation: Your 12th great-grandfather
+relation: 12th great-grandfather
 parents: 
 spouses: 
 branch: l

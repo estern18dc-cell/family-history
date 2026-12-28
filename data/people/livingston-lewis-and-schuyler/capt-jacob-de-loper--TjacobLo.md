@@ -1,6 +1,6 @@
 ---
 name: Capt. Jacob de Loper
-relation: Your 10th great-grandfather
+relation: 10th great-grandfather
 dates: d. by 1653
 parents: 
 spouses: TcorneliaM

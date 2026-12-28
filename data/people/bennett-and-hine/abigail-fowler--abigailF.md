@@ -1,6 +1,6 @@
 ---
 name: Abigail Fowler
-relation: Your 6th great-grandmother
+relation: 6th great-grandmother
 dates: c. 1727–1771
 parents: 
 spouses: caleb

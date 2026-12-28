@@ -1,6 +1,6 @@
 ---
 name: Daniel Clark
-relation: Your 7th great-grandfather
+relation: 7th great-grandfather
 dates: d. 1811 or 1812
 parents: charlesCl, abigailCl
 spouses: elizLott

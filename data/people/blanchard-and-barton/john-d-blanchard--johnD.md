@@ -1,6 +1,6 @@
 ---
 name: John D. Blanchard
-relation: Your 4th great-grandfather
+relation: 4th great-grandfather
 dates: 1815–1872
 parents: majJohn, silence
 spouses: elizM

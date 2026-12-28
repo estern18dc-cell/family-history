@@ -1,6 +1,6 @@
 ---
 name: Walter Hoyt
-relation: Your 10th great-grandfather
+relation: 10th great-grandfather
 dates: 
 parents: TsimonHo
 spouses: 

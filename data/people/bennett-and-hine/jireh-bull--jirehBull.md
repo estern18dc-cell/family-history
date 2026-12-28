@@ -1,6 +1,6 @@
 ---
 name: Jireh Bull
-relation: Your 6th great-grandfather
+relation: 6th great-grandfather
 dates: 1721–c. 1774
 parents: benedictBl, sybellaBry
 spouses: sibellaPk

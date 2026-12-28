@@ -1,6 +1,6 @@
 ---
 name: Ebenezer Dimon
-relation: Your 7th great-grandfather
+relation: 7th great-grandfather
 dates: 1704/5–1746
 parents: TmosesDimonJr, TjanePinkney
 spouses: TmaryBurr

@@ -1,6 +1,6 @@
 ---
 name: Samuel Robinson
-relation: Your 5th great-grandfather
+relation: 5th great-grandfather
 dates: 1785–1837
 parents: jamesRobJr, thankfulD
 spouses: TruthCamp

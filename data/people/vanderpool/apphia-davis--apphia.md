@@ -1,6 +1,6 @@
 ---
 name: Apphia Davis
-relation: Your 7th great-grandmother
+relation: 7th great-grandmother
 dates: m. 1732–after 1769
 parents: thomasDa
 spouses: johannesV

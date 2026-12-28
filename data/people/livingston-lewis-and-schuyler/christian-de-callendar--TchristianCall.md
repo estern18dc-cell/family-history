@@ -1,6 +1,6 @@
 ---
 name: Christian de Callendar
-relation: Your 20th great-grandmother
+relation: 20th great-grandmother
 parents: TsirPatCall
 spouses: TsirWmLiv
 branch: l

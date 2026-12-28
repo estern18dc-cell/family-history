@@ -1,6 +1,6 @@
 ---
 name: Gershom Bennett
-relation: Your 5th great-grandfather
+relation: 5th great-grandfather
 dates: 1765–1815
 parents: caleb, abigailF
 spouses: 

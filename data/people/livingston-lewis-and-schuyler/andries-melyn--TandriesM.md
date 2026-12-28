@@ -1,6 +1,6 @@
 ---
 name: Andries Melyn
-relation: Your 12th great-grandfather
+relation: 12th great-grandfather
 dates: d. 1606
 parents: 
 spouses: TmariaGh

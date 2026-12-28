@@ -1,6 +1,6 @@
 ---
 name: Edward Preston
-relation: Your 9th great-grandfather
+relation: 9th great-grandfather
 dates: bp. 1619–1699
 parents: wmPreston, elizSale
 spouses: margHurst

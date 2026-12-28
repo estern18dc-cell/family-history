@@ -1,6 +1,6 @@
 ---
 name: Martha Mendenhall
-relation: Your 6th great-grandmother
+relation: 6th great-grandmother
 dates: 1724–1812
 parents: benjMend2, lydiaRoberts
 spouses: benjSharp

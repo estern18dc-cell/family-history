@@ -1,6 +1,6 @@
 ---
 name: Rebekah Lockhart
-relation: Your 5th great-grandmother
+relation: 5th great-grandmother
 dates: 1781–1829
 spouses: TrobEllison
 branch: el

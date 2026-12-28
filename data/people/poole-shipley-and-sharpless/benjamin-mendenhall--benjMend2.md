@@ -1,6 +1,6 @@
 ---
 name: Benjamin Mendenhall
-relation: Your 7th great-grandfather
+relation: 7th great-grandfather
 dates: d. 1743
 parents: benjMend1, annPennell
 spouses: lydiaRoberts

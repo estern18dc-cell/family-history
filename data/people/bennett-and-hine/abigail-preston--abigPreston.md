@@ -1,6 +1,6 @@
 ---
 name: Abigail Preston
-relation: Your 8th great-grandmother
+relation: 8th great-grandmother
 dates: b. 1664
 parents: edwPreston, margHurst
 spouses: josThomas

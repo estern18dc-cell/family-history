@@ -1,6 +1,6 @@
 ---
 name: Sir Alexander Livingston of Callendar
-relation: Your 18th great-grandfather
+relation: 18th great-grandfather
 dates: d. c. 1451
 parents: TsirJohnCall, TmenteithDau
 spouses: 

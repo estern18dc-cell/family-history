@@ -1,6 +1,6 @@
 ---
 name: Capt. Philip Nelson
-relation: Your 9th great-grandfather
+relation: 9th great-grandfather
 dates: c. 1635–1691
 parents: thomasN, joanD
 spouses: elizLow

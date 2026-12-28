@@ -1,6 +1,6 @@
 ---
 name: John Gould
-relation: Your 10th great-grandfather
+relation: 10th great-grandfather
 dates: d. 1633
 parents: TrichGouldBov
 spouses: TjudithGould

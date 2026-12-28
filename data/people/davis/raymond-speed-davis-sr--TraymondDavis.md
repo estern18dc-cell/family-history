@@ -1,6 +1,6 @@
 ---
 name: Raymond Speed Davis Sr.
-relation: Your great-grandfather
+relation: Great-grandfather
 dates: 1892–1975
 parents: TleviDavis, TmarthaJDavis
 spouses: TjuleDavis

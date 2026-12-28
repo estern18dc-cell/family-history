@@ -1,6 +1,6 @@
 ---
 name: Joseph Howe
-relation: Your 6th great-grandfather
+relation: 6th great-grandfather
 dates: b. 1743
 parents: ebenezer, lydiaW
 spouses: hepzibah

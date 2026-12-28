@@ -1,6 +1,6 @@
 ---
 name: Zerubbabel Hoyt
-relation: Your 9th great-grandfather
+relation: 9th great-grandfather
 dates: b. c. 1652
 parents: TwalterHo
 spouses: 

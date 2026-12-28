@@ -1,6 +1,6 @@
 ---
 name: Alexander Seers
-relation: Your 10th great-grandfather
+relation: 10th great-grandfather
 dates: d. 1667
 spouses: maryLemon
 branch: h

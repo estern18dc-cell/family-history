@@ -1,6 +1,6 @@
 ---
 name: James, third Lord Livingston of Callendar
-relation: Your 15th great-grandfather
+relation: 15th great-grandfather
 dates: d. c. 1503
 parents: TalexLiv2nd
 spouses: TagnesHou

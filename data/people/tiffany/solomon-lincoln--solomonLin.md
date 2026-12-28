@@ -1,6 +1,6 @@
 ---
 name: Solomon Lincoln
-relation: Your 8th great-grandfather
+relation: 8th great-grandfather
 dates: b. 1682
 parents: joshuaLin, deborahHobart
 spouses: hannahStetL

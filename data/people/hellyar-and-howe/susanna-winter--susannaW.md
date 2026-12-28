@@ -1,6 +1,6 @@
 ---
 name: Susanna Winter
-relation: Your 5th great-grandmother
+relation: 5th great-grandmother
 dates: m. 1809
 parents: 
 spouses: eliphalet

@@ -1,6 +1,6 @@
 ---
 name: Thomas Stanton Jr.
-relation: Your 9th great-grandfather
+relation: 9th great-grandfather
 dates: 1638–1718
 parents: TthomasStanton1, TannaLord
 spouses: TsarahDenison

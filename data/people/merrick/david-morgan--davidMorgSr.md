@@ -1,6 +1,6 @@
 ---
 name: David Morgan
-relation: Your 9th great-grandfather
+relation: 9th great-grandfather
 dates: 1648–1731
 parents: milesMorgan, prudenceMorg
 spouses: maryClarkM

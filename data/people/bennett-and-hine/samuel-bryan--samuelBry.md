@@ -1,6 +1,6 @@
 ---
 name: Samuel Bryan
-relation: Your 8th great-grandfather
+relation: 8th great-grandfather
 dates: bp. 1659
 parents: richBryan, maryPantry
 spouses: marthaWhi

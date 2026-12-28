@@ -1,6 +1,6 @@
 ---
 name: Mary Peabody
-relation: Your 9th great-grandmother
+relation: 9th great-grandmother
 dates: b. c. 1656
 parents: francisP, maryFo
 spouses: johnDeath

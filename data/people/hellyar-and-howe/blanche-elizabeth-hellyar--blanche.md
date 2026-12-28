@@ -1,6 +1,6 @@
 ---
 name: Blanche Elizabeth Hellyar
-relation: Your 2nd great-grandmother
+relation: 2nd great-grandmother
 dates: b. 1880
 parents: samuelH, lizzie
 spouses: clarence

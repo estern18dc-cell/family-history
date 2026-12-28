@@ -1,6 +1,6 @@
 ---
 name: Sybil Gould
-relation: Your 12th great-grandmother
+relation: 12th great-grandmother
 dates: 
 spouses: robertFi
 branch: b

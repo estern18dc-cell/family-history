@@ -1,6 +1,6 @@
 ---
 name: Deborah Gardner
-relation: Your 10th great-grandmother
+relation: 10th great-grandmother
 dates: d. 1689
 spouses: georgeColton
 branch: k

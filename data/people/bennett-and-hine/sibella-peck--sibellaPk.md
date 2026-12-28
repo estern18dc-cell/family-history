@@ -1,6 +1,6 @@
 ---
 name: Sibella Peck
-relation: Your 6th great-grandmother
+relation: 6th great-grandmother
 dates: 1728–1787
 parents: jeremP, hannahFi
 spouses: jirehBull

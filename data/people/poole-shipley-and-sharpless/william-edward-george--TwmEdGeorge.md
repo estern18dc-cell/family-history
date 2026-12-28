@@ -1,6 +1,6 @@
 ---
 name: William Edward George
-relation: Your 4th great-grandfather
+relation: 4th great-grandfather
 dates: 1788–1863
 parents: amosGeorge, rebeccaWil
 spouses: ThannahPoole

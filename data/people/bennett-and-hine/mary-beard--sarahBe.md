@@ -1,7 +1,7 @@
 ---
 name: Mary Beard
 also known as: long recorded as Sarah
-relation: Your 9th great-grandmother
+relation: 9th great-grandmother
 dates: 1624–1689
 parents: TmrBeard, TmarthaBeard
 spouses: nichCamp

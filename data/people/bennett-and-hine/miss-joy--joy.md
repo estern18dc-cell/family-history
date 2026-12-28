@@ -1,6 +1,6 @@
 ---
 name: Miss Joy
-relation: Your 8th great-grandmother
+relation: 8th great-grandmother
 dates: m. c. 1667
 parents: walterJoy
 spouses: jamesB2

@@ -1,6 +1,6 @@
 ---
 name: William Hill Sr.
-relation: Your 6th great-grandfather
+relation: 6th great-grandfather
 dates: c. 1710–1787
 spouses: TsusSmithers
 branch: hb

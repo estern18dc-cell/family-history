@@ -1,6 +1,6 @@
 ---
 name: Christopher Stern
-relation: Your father
+relation: Father
 dates: 
 parents: laurence, joan
 spouses: bettina

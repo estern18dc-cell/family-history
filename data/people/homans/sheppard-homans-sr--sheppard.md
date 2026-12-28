@@ -1,6 +1,6 @@
 ---
 name: Sheppard Homans Sr.
-relation: Your 3rd great-grandfather
+relation: 3rd great-grandfather
 dates: 1831–1898
 parents: ismith, sarahS
 spouses: sally

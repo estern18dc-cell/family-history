@@ -1,7 +1,7 @@
 ---
 name: Zerviah Abbe
 also known as: Sarah Abby; Sariah; Savial Abbey
-relation: Your 6th great-grandmother
+relation: 6th great-grandmother
 dates: b. 1721
 parents: ebenAbbe, maryAllenAb
 spouses: elihuMarsh

@@ -1,6 +1,6 @@
 ---
 name: Bartholomew Fleming
-relation: Your 11th great-grandfather
+relation: 11th great-grandfather
 dates: d. 1624
 parents: 
 spouses: TmarionH

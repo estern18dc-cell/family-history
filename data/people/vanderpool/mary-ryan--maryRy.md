@@ -1,6 +1,6 @@
 ---
 name: Mary Ryan
-relation: Your 6th great-grandmother
+relation: 6th great-grandmother
 dates: 1756–1810
 parents: 
 spouses: jamesV1

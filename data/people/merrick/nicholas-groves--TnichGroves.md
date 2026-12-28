@@ -1,6 +1,6 @@
 ---
 name: Nicholas Groves
-relation: Your 9th great-grandfather
+relation: 9th great-grandfather
 parents: 
 spouses: ThannahSall
 branch: k

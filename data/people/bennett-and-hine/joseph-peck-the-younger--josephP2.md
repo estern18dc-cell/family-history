@@ -1,6 +1,6 @@
 ---
 name: Joseph Peck the younger
-relation: Your 8th great-grandfather
+relation: 8th great-grandfather
 dates: 1653–1731
 parents: josephP1, aliceP
 spouses: maryCamp

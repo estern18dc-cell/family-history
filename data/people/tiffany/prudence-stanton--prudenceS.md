@@ -1,6 +1,6 @@
 ---
 name: Prudence Stanton
-relation: Your 7th great-grandmother
+relation: 7th great-grandmother
 dates: 1711–?
 parents: TwmStanton, TannaStanton
 spouses: johnJ

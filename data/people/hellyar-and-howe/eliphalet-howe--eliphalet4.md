@@ -1,6 +1,6 @@
 ---
 name: Eliphalet Howe
-relation: Your 7th great-grandfather
+relation: 7th great-grandfather
 dates: 1710–c. 1785
 parents: davidHowe, hepD
 spouses: hepM

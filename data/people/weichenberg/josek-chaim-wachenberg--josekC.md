@@ -1,7 +1,7 @@
 ---
 name: Josek Chaim Wachenberg
 also known as: Josek Haim Eliasz
-relation: Your 4th great-grandfather
+relation: 4th great-grandfather
 dates: c. 1786–
 parents: eliasz0
 spouses: ittaC

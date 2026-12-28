@@ -1,6 +1,6 @@
 ---
 name: Reginald Foster
-relation: Your 11th great-grandfather
+relation: 11th great-grandfather
 dates: d. c. 1681
 parents: 
 spouses: judithF

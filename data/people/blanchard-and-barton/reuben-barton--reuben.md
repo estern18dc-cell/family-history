@@ -1,6 +1,6 @@
 ---
 name: Reuben Barton
-relation: Your 6th great-grandfather
+relation: 6th great-grandfather
 dates: m. 1770
 parents: calebBa, susannaM
 spouses: oliveJ

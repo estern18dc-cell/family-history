@@ -1,6 +1,6 @@
 ---
 name: Margaret Hurst
-relation: Your 9th great-grandmother
+relation: 9th great-grandmother
 dates: d. 1690
 spouses: edwPreston
 branch: b

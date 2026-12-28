@@ -1,6 +1,6 @@
 ---
 name: John Abbe
-relation: Your 9th great-grandfather
+relation: 9th great-grandfather
 dates: c. 1613–c. 1690
 branch: b
 link to child: proved

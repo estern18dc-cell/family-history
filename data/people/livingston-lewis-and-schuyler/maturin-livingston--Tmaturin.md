@@ -1,6 +1,6 @@
 ---
 name: Maturin Livingston
-relation: Your 5th great-grandfather
+relation: 5th great-grandfather
 dates: 1769–1847
 parents: TrobJames, TsusanSm
 spouses: TmargLewis

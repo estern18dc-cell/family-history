@@ -1,6 +1,6 @@
 ---
 name: Hannah Groves
-relation: Your 8th great-grandmother
+relation: 8th great-grandmother
 dates: 1676–after 1755
 parents: TnichGroves, ThannahSall
 spouses: robertMo4

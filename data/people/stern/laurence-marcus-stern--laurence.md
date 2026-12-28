@@ -1,7 +1,7 @@
 ---
 name: Laurence Marcus Stern
 also known as: Larry Stern
-relation: Your grandfather
+relation: Grandfather
 dates: 1929–1979
 parents: august, marciaMk
 spouses: joan

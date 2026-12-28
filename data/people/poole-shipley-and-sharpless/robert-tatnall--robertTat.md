@@ -1,6 +1,6 @@
 ---
 name: Robert Tatnall
-relation: Your 8th great-grandfather
+relation: 8th great-grandfather
 dates: d. 1715
 spouses: annTat
 branch: gq

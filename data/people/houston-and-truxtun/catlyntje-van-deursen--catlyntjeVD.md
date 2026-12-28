@@ -1,6 +1,6 @@
 ---
 name: Catlyntje Van Deursen
-relation: Your 7th great-grandmother
+relation: 7th great-grandmother
 dates: living 1725
 spouses: jacobYsel
 branch: t

@@ -1,6 +1,6 @@
 ---
 name: Wynant Vanderpoel
-relation: Your 8th great-grandfather
+relation: 8th great-grandfather
 dates: 1683–1750
 parents: melgertV, ariaantje
 spouses: catharinaH

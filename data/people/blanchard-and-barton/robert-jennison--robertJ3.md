@@ -1,6 +1,6 @@
 ---
 name: Robert Jennison
-relation: Your 8th great-grandfather
+relation: 8th great-grandfather
 dates: b. 1684
 parents: samuelJ2, judithM
 spouses: dorothyTh

@@ -1,6 +1,6 @@
 ---
 name: Jeremiah Peck
-relation: Your 7th great-grandfather
+relation: 7th great-grandfather
 dates: 1688–1768
 parents: josephP2, maryCamp
 spouses: hannahFi

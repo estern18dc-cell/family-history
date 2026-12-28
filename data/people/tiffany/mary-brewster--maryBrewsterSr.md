@@ -1,6 +1,6 @@
 ---
 name: Mary Brewster
-relation: Your 12th great-grandmother
+relation: 12th great-grandmother
 dates: d. 1627
 spouses: elderBrewster
 branch: f

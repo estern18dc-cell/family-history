@@ -1,6 +1,6 @@
 ---
 name: James Robinson junior
-relation: Your 6th great-grandfather
+relation: 6th great-grandfather
 dates: 
 spouses: thankfulD
 branch: m

@@ -1,6 +1,6 @@
 ---
 name: Benjamin Homans I
-relation: Your 6th great-grandfather
+relation: 6th great-grandfather
 dates: 1741–1802
 parents: thomas, maryG
 spouses: susannah

@@ -1,6 +1,6 @@
 ---
 name: Ruth Bound
-relation: Your 7th great-grandmother
+relation: 7th great-grandmother
 dates: 
 parents: johnBounds, euniceBounds
 spouses: johnMo

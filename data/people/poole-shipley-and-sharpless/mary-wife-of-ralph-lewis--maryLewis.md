@@ -1,6 +1,6 @@
 ---
 name: Mary, wife of Ralph Lewis
-relation: Your 8th great-grandmother
+relation: 8th great-grandmother
 dates: d. c. 1704
 spouses: ralphLewis
 branch: gq

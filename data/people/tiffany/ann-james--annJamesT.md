@@ -1,6 +1,6 @@
 ---
 name: Ann James
-relation: Your 9th great-grandmother
+relation: 9th great-grandmother
 dates: m. 1649
 spouses: johnTurnerYg
 branch: f

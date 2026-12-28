@@ -1,6 +1,6 @@
 ---
 name: Isaac Colton
-relation: Your 9th great-grandfather
+relation: 9th great-grandfather
 dates: 1646–1700
 parents: georgeColton, deborahGardner
 spouses: TmaryCooper

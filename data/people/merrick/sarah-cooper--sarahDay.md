@@ -1,6 +1,6 @@
 ---
 name: Sarah Cooper
-relation: Your 9th great-grandmother
+relation: 9th great-grandmother
 dates: d. 1726
 parents: TthomasCoop, sarahCoopW
 spouses: thomasDay

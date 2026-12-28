@@ -1,6 +1,6 @@
 ---
 name: Sir William Livingston
-relation: Your 20th great-grandfather
+relation: 20th great-grandfather
 dates: d. 1364
 parents: TwmGorgyn, TmargGorgyn
 spouses: TchristianCall

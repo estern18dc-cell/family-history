@@ -1,6 +1,6 @@
 ---
 name: Tjerck Jansz
-relation: Your 12th great-grandfather
+relation: 12th great-grandfather
 dates: living 1627
 branch: l
 link to child: proved

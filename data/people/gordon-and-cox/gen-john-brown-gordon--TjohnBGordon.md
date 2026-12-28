@@ -1,6 +1,6 @@
 ---
 name: Gen. John Brown Gordon
-relation: Brother of your 3rd great-grandfather
+relation: Brother of a 3rd great-grandfather
 dates: 1832–1904
 parents: TzachG, TmalindaC
 spouses: 

@@ -1,6 +1,6 @@
 ---
 name: John Thomas
-relation: Your 9th great-grandfather
+relation: 9th great-grandfather
 dates: d. 1671
 spouses: tabithaTh
 branch: b

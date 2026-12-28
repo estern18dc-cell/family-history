@@ -1,6 +1,6 @@
 ---
 name: Susannah Gray
-relation: Your 6th great-grandmother
+relation: 6th great-grandmother
 dates: c. 1736–c. 1779
 parents: josephGray, rebeccaW
 spouses: ben1

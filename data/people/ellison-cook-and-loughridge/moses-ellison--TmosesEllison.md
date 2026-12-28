@@ -1,6 +1,6 @@
 ---
 name: Moses Ellison
-relation: Your 4th great-grandfather
+relation: 4th great-grandfather
 dates: 1808–1889
 parents: TrobEllison, TrebLockhart
 spouses: TmaryLoughridge

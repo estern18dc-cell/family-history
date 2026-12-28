@@ -1,6 +1,6 @@
 ---
 name: Ann Swan
-relation: Your 11th great-grandmother
+relation: 11th great-grandmother
 dates: d. 1658
 parents: 
 spouses: TrichardSwan

@@ -1,6 +1,6 @@
 ---
 name: Robert Ellison
-relation: Your 5th great-grandfather
+relation: 5th great-grandfather
 dates: 1770–1839
 parents: TjohnEllison
 spouses: TrebLockhart

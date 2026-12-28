@@ -1,6 +1,6 @@
 ---
 name: Capt. Moses Dimon
-relation: Your 8th great-grandfather
+relation: 8th great-grandfather
 dates: 1672–1748
 parents: TmosesDimonSr, TabigailWard
 spouses: TjanePinkney

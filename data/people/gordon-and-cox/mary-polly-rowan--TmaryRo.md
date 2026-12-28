@@ -1,6 +1,6 @@
 ---
 name: Mary “Polly” Rowan
-relation: Your 5th great-grandmother
+relation: 5th great-grandmother
 dates: c. 1773–1843
 parents: 
 spouses: TichabodC

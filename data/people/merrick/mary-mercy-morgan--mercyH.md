@@ -1,6 +1,6 @@
 ---
 name: Mary “Mercy” Morgan
-relation: Your 7th great-grandmother
+relation: 7th great-grandmother
 dates: c. 1715–
 parents: TdavidMorg, TdeborahCol
 spouses: benjM1

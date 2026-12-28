@@ -1,6 +1,6 @@
 ---
 name: Jenet Dickinson
-relation: Your 10th great-grandmother
+relation: 10th great-grandmother
 parents: 
 spouses: TthomasDick
 branch: a

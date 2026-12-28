@@ -1,6 +1,6 @@
 ---
 name: John Turner senior
-relation: Your 10th great-grandfather
+relation: 10th great-grandfather
 dates: living 1683
 parents: humphreyTu, lydiaGamer
 spouses: maryBrewster

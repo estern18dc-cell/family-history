@@ -1,7 +1,7 @@
 ---
 name: Anne Halsey
 also known as: Ann Wheeler
-relation: Your 10th great-grandmother
+relation: 10th great-grandmother
 dates: 1591–1659
 parents: 
 spouses: thomasW

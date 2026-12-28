@@ -1,6 +1,6 @@
 ---
 name: Thomas Nelson
-relation: Your 10th great-grandfather
+relation: 10th great-grandfather
 dates: 
 parents: 
 spouses: joanD

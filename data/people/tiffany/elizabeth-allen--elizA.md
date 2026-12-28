@@ -1,6 +1,6 @@
 ---
 name: Elizabeth Allen
-relation: Your 8th great-grandmother
+relation: 8th great-grandmother
 dates: 1704–1796
 parents: 
 spouses: james2

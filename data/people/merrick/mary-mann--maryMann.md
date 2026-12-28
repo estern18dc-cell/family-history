@@ -1,7 +1,7 @@
 ---
 name: Mary Mann
 also known as: Mary Munn
-relation: Your 6th great-grandmother
+relation: 6th great-grandmother
 dates: 
 parents: 
 spouses: benjM2

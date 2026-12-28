@@ -1,6 +1,6 @@
 ---
 name: Philip Turner
-relation: Your 8th great-grandfather
+relation: 8th great-grandfather
 dates: b. 1673
 parents: johnTurnerYg, annJamesT
 spouses: elizNash

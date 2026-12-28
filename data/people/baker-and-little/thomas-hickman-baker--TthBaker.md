@@ -1,6 +1,6 @@
 ---
 name: Thomas Hickman Baker
-relation: Your 4th great-grandfather
+relation: 4th great-grandfather
 dates: 1800–1890
 parents: TrobertBaker, TrebeccaLNU
 spouses: TpollyLittle

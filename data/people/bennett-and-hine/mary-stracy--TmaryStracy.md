@@ -1,6 +1,6 @@
 ---
 name: Mary Stracy
-relation: Your 11th great-grandmother
+relation: 11th great-grandmother
 parents: 
 spouses: TwmWood
 branch: b

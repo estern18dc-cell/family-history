@@ -1,6 +1,6 @@
 ---
 name: Sir Walter Menteith of Rusky
-relation: Your 21st great-grandfather
+relation: 21st great-grandfather
 dates: fl. c. 1330
 parents: TsirJohnMenteith
 branch: l

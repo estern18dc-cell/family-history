@@ -1,6 +1,6 @@
 ---
 name: Sarah E. Winston
-relation: Your 6th great-grandmother
+relation: 6th great-grandmother
 dates: ?
 parents: TwmJWinston, TbarbOverton
 spouses: TisaacDavis

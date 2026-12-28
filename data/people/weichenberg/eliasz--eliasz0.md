@@ -1,6 +1,6 @@
 ---
 name: Eliasz
-relation: Your 5th great-grandfather
+relation: 5th great-grandfather
 dates: born before c. 1770
 parents: 
 spouses: 

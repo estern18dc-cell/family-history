@@ -1,6 +1,6 @@
 ---
 name: Mary Foster
-relation: Your 10th great-grandmother
+relation: 10th great-grandmother
 dates: 
 parents: reginaldF, judithF
 spouses: francisP

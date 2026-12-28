@@ -1,6 +1,6 @@
 ---
 name: Elizabeth Annesley
-relation: Your 7th great-grandmother
+relation: 7th great-grandmother
 dates: d. 1779
 parents: 
 spouses: TfrancisL

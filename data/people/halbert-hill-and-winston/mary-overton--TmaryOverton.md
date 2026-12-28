@@ -1,6 +1,6 @@
 ---
 name: Mary Overton
-relation: Sister of your 7th great-grandmother
+relation: Sister of a 7th great-grandmother
 parents: TwmOverton, TelizWaters
 branch: hb
 link to child: likely

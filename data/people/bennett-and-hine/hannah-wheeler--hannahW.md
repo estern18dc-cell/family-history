@@ -1,6 +1,6 @@
 ---
 name: Hannah Wheeler
-relation: Your 9th great-grandmother
+relation: 9th great-grandmother
 dates: 
 parents: thomasW, annW
 spouses: jamesB1

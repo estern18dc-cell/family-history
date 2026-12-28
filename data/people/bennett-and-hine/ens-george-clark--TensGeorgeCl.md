@@ -1,6 +1,6 @@
 ---
 name: Ens. George Clark
-relation: Your 8th great-grandfather
+relation: 8th great-grandfather
 dates: 1648–1734
 parents: TdeaGeorgeCl
 spouses: TdeborahGold

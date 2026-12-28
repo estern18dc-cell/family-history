@@ -1,6 +1,6 @@
 ---
 name: Samuel Barton
-relation: Your 8th great-grandfather
+relation: 8th great-grandfather
 dates: c. 1664–1732
 parents: 
 spouses: hannahBr

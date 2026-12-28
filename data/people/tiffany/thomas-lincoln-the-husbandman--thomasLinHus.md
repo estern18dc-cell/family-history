@@ -1,6 +1,6 @@
 ---
 name: Thomas Lincoln “the husbandman”
-relation: Your 10th great-grandfather
+relation: 10th great-grandfather
 dates: of Hingham
 spouses: margLanger
 branch: f

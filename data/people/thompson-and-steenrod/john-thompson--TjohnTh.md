@@ -1,6 +1,6 @@
 ---
 name: John Thompson
-relation: Your 5th great-grandfather
+relation: 5th great-grandfather
 dates: c. 1767–1852
 parents: TalexTh
 spouses: TsarahTa

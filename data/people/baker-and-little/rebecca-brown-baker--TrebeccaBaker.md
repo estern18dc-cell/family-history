@@ -1,6 +1,6 @@
 ---
 name: Rebecca Brown Baker
-relation: Your 3rd great-grandmother
+relation: 3rd great-grandmother
 dates: 1823–1886
 parents: TthBaker, TpollyLittle
 spouses: TtjMahon

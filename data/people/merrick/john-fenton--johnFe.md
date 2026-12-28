@@ -1,6 +1,6 @@
 ---
 name: John Fenton
-relation: Your 6th great-grandfather
+relation: 6th great-grandfather
 dates: 1760–1826
 parents: TwmFentonJr, TanneShaw
 spouses: marciaMo

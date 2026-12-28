@@ -1,6 +1,6 @@
 ---
 name: John Lowle
-relation: Your 13th great-grandfather
+relation: 13th great-grandfather
 dates: of Portbury
 spouses: apolynLev
 branch: a

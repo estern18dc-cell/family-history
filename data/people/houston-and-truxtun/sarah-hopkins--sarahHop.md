@@ -1,6 +1,6 @@
 ---
 name: Sarah Hopkins
-relation: Your 5th great-grandmother
+relation: 5th great-grandmother
 dates: m. 1787
 parents: johnHop, maryHop
 spouses: samHou

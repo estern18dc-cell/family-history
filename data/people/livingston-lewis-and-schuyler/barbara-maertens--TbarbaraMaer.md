@@ -1,6 +1,6 @@
 ---
 name: Barbara Maertens
-relation: Your 12th great-grandmother
+relation: 12th great-grandmother
 dates: d. 1612
 spouses: TwillemBau
 branch: l

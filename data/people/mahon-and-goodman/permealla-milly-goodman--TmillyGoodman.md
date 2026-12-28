@@ -1,6 +1,6 @@
 ---
 name: Permealla “Milly” Goodman
-relation: Your 4th great-grandmother
+relation: 4th great-grandmother
 dates: 1790–1855
 spouses: TwpMahon
 branch: mh

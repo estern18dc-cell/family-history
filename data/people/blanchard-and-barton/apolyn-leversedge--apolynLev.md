@@ -1,6 +1,6 @@
 ---
 name: Apolyn Leversedge
-relation: Your 13th great-grandmother
+relation: 13th great-grandmother
 dates: living 1547
 parents: richLeversedge
 spouses: johnLowleP

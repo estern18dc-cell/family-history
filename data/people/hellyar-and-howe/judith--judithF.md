@@ -1,6 +1,6 @@
 ---
 name: Judith
-relation: Your 11th great-grandmother
+relation: 11th great-grandmother
 dates: d. 1664
 parents: 
 spouses: reginaldF

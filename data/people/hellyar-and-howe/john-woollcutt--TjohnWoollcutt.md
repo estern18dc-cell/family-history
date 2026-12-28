@@ -1,6 +1,6 @@
 ---
 name: John Woollcutt
-relation: Your 9th great-grandfather
+relation: 9th great-grandfather
 dates: m. 1653
 parents: 
 spouses: TmaryTharly

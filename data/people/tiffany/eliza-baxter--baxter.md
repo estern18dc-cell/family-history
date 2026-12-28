@@ -1,6 +1,6 @@
 ---
 name: Eliza Baxter
-relation: Your 5th great-grandmother
+relation: 5th great-grandmother
 dates: 
 parents: 
 spouses: mead

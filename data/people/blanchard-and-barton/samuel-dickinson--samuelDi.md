@@ -1,6 +1,6 @@
 ---
 name: Samuel Dickinson
-relation: Your 8th great-grandfather
+relation: 8th great-grandfather
 dates: 1680–1757
 parents: TjamesDick, TrebeccaDick
 spouses: ruthN

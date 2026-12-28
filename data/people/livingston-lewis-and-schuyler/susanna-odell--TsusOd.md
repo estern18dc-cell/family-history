@@ -1,6 +1,6 @@
 ---
 name: Susanna Odell
-relation: Your 8th great-grandmother
+relation: 8th great-grandmother
 dates: c. 1677–1729
 parents: 
 spouses: TthomasSm

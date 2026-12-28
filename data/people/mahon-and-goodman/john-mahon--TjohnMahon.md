@@ -1,6 +1,6 @@
 ---
 name: John Mahon
-relation: Your 6th great-grandfather
+relation: 6th great-grandfather
 dates: ?
 spouses: TjaneByrd
 branch: mh

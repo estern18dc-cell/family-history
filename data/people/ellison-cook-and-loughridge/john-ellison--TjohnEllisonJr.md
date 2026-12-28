@@ -1,6 +1,6 @@
 ---
 name: John Ellison
-relation: Brother of your 4th great-grandfather
+relation: Brother of a 4th great-grandfather
 dates: 1752–1826
 parents: TjohnEllison
 spouses: TmaryBratton

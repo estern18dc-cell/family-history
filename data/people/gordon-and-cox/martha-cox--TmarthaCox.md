@@ -1,6 +1,6 @@
 ---
 name: Martha Cox
-relation: Your 7th great-grandmother
+relation: 7th great-grandmother
 dates: d. by 1812
 parents: 
 spouses: TwilliamCox

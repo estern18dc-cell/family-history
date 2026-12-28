@@ -1,6 +1,6 @@
 ---
 name: Melchior Rochals
-relation: Your 11th great-grandfather
+relation: 11th great-grandfather
 parents: 
 spouses: TneeltjeC
 branch: v

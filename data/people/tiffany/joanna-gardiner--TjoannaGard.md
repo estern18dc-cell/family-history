@@ -1,6 +1,6 @@
 ---
 name: Joanna Gardiner
-relation: Your 9th great-grandmother
+relation: 9th great-grandmother
 dates: b. 1657
 parents: thomasGardRox, lucySmithG
 spouses: TrobertStanton

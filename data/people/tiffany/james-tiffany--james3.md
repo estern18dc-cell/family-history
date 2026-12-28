@@ -1,6 +1,6 @@
 ---
 name: James Tiffany
-relation: Your 7th great-grandfather
+relation: 7th great-grandfather
 dates: 1732–after 1776
 parents: james2, elizA
 spouses: keziah

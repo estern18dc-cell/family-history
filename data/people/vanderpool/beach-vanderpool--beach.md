@@ -1,6 +1,6 @@
 ---
 name: Beach Vanderpool
-relation: Your 4th great-grandfather
+relation: 4th great-grandfather
 dates: 1808–1884
 parents: jamesV2, sarahEl
 spouses: susanF

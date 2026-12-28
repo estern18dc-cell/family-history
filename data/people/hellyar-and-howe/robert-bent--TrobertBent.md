@@ -1,6 +1,6 @@
 ---
 name: Robert Bent
-relation: Your 11th great-grandfather
+relation: 11th great-grandfather
 dates: 1566–1631
 parents: TjohnBentE, TedithBent
 spouses: TagnesGos

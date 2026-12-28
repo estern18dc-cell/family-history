@@ -1,6 +1,6 @@
 ---
 name: Sheppard “Shep” Homans Jr.
-relation: Your 2nd great-grandfather
+relation: 2nd great-grandfather
 dates: 1870–1952
 parents: sheppard, sally
 spouses: loraine

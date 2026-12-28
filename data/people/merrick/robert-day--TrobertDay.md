@@ -1,6 +1,6 @@
 ---
 name: Robert Day
-relation: Your 10th great-grandfather
+relation: 10th great-grandfather
 dates: c. 1604–1648
 parents: 
 spouses: TedithaSteb

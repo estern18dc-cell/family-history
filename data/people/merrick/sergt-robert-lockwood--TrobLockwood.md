@@ -1,6 +1,6 @@
 ---
 name: Sergt. Robert Lockwood
-relation: Your 10th great-grandfather
+relation: 10th great-grandfather
 dates: of Fairfield
 spouses: TsusannaLockwood
 branch: k

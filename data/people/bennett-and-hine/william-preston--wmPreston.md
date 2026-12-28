@@ -1,6 +1,6 @@
 ---
 name: William Preston
-relation: Your 10th great-grandfather
+relation: 10th great-grandfather
 dates: bp. 1591–1647
 parents: adamPreston, isabelBraith
 spouses: elizSale

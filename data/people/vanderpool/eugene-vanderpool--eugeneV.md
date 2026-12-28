@@ -1,6 +1,6 @@
 ---
 name: Eugene Vanderpool
-relation: Your 3rd great-grandfather
+relation: 3rd great-grandfather
 dates: 1844–1903
 parents: beach, susanF
 spouses: eleanorT

@@ -1,6 +1,6 @@
 ---
 name: Hon. Amos Marsh
-relation: Your 5th great-grandfather
+relation: 5th great-grandfather
 dates: d. 1811
 parents: elihuMarsh, sariahAbby
 spouses: abigailSut

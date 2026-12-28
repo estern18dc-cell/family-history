@@ -1,6 +1,6 @@
 ---
 name: Ebenezer Abbe
-relation: Your 7th great-grandfather
+relation: 7th great-grandfather
 dates: 1683–1758
 parents: samAbbe, maryKnowlton
 spouses: maryAllenAb

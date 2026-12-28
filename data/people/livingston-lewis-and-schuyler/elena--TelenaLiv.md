@@ -1,6 +1,6 @@
 ---
 name: Elena
-relation: Your 22nd great-grandmother
+relation: 22nd great-grandmother
 dates: fl. before 1328
 spouses: TsirAndrewLiv
 branch: l

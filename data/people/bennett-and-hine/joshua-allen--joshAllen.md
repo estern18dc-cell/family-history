@@ -1,6 +1,6 @@
 ---
 name: Joshua Allen
-relation: Your 8th great-grandfather
+relation: 8th great-grandfather
 dates: of Mansfield
 spouses: maryAllenSr
 branch: b

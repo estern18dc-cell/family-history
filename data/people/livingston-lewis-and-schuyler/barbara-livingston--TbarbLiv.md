@@ -1,6 +1,6 @@
 ---
 name: Barbara Livingston
-relation: Your 12th great-grandmother
+relation: 12th great-grandmother
 parents: 
 spouses: TalexLiv
 branch: l

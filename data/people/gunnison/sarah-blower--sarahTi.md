@@ -1,7 +1,7 @@
 ---
 name: Sarah Blower
 also known as: Sarah Lynn, Sarah Gunnison, Sarah Tilly
-relation: Your 10th great-grandmother
+relation: 10th great-grandmother
 dates: c. 1619–
 parents: williamTi, aliceTi
 spouses: hugh

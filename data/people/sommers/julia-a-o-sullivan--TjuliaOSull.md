@@ -1,6 +1,6 @@
 ---
 name: Julia A. O’Sullivan
-relation: Your 3rd great-grandmother
+relation: 3rd great-grandmother
 dates: 1833–1911
 spouses: TccSommers
 branch: sm

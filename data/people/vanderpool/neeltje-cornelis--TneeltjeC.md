@@ -1,6 +1,6 @@
 ---
 name: Neeltje Cornelis
-relation: Your 11th great-grandmother
+relation: 11th great-grandmother
 parents: 
 spouses: TmelchiorR
 branch: v

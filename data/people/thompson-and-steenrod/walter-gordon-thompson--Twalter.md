@@ -1,6 +1,6 @@
 ---
 name: Walter Gordon Thompson
-relation: Your grandfather
+relation: Grandfather
 dates: 1938–2021
 parents: TlewisJr, Tloulie
 spouses: helen

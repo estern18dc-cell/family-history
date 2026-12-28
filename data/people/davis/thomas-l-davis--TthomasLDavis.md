@@ -1,6 +1,6 @@
 ---
 name: Thomas L. Davis
-relation: Your 4th great-grandfather
+relation: 4th great-grandfather
 dates: 1789–1862
 parents: TwilliamDavisVA, TelizHuff
 spouses: TannHill

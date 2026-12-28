@@ -1,6 +1,6 @@
 ---
 name: Godsgift Arnold
-relation: Your 8th great-grandmother
+relation: 8th great-grandmother
 dates: 1658–1691
 parents: govBenArnold, damarisWest
 spouses: jirehBull2

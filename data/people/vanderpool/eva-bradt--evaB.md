@@ -1,6 +1,6 @@
 ---
 name: Eva Bradt
-relation: Your 10th great-grandmother
+relation: 10th great-grandmother
 dates: c. 1633–1689
 parents: albertB, annetje
 spouses: anthonyH

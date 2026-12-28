@@ -1,6 +1,6 @@
 ---
 name: Elizabeth Stow
-relation: Your 9th great-grandmother
+relation: 9th great-grandmother
 parents: 
 spouses: TsamuelStow
 branch: y

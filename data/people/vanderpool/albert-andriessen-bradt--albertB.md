@@ -1,6 +1,6 @@
 ---
 name: Albert Andriessen Bradt
-relation: Your 11th great-grandfather
+relation: 11th great-grandfather
 dates: 1607–1686
 parents: 
 spouses: annetje

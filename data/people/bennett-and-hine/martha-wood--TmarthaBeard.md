@@ -1,7 +1,7 @@
 ---
 name: Martha Wood
 also known as: widow Martha Beard
-relation: Your 10th great-grandmother
+relation: 10th great-grandmother
 dates: 1598–1647
 parents: TwmWood, TmaryStracy
 spouses: TmrBeard

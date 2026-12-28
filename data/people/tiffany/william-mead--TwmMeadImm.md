@@ -1,6 +1,6 @@
 ---
 name: William Mead
-relation: Your 11th great-grandfather
+relation: 11th great-grandfather
 dates: c. 1600–c. 1663
 parents: 
 spouses: 

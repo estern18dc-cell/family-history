@@ -1,6 +1,6 @@
 ---
 name: Daniel Tenney the twin
-relation: Your 8th great-grandfather
+relation: 8th great-grandfather
 dates: 1690–1756
 parents: danielT0, elizSt
 spouses: priscillaW

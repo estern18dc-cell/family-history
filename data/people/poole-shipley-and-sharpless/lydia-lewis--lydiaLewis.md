@@ -1,6 +1,6 @@
 ---
 name: Lydia Lewis
-relation: Your 7th great-grandmother
+relation: 7th great-grandmother
 dates: 1683–1763
 parents: ralphLewis, maryLewis
 spouses: josephSharp

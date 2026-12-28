@@ -1,6 +1,6 @@
 ---
 name: Ichabod Cox
-relation: Your 5th great-grandfather
+relation: 5th great-grandfather
 dates: 1769–1861
 parents: TcaryCox, TmaryHorne
 spouses: TmaryRo

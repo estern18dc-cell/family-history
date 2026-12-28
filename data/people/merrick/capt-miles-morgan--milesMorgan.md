@@ -1,6 +1,6 @@
 ---
 name: Capt. Miles Morgan
-relation: Your 10th great-grandfather
+relation: 10th great-grandfather
 dates: d. 1699
 spouses: prudenceMorg
 branch: k

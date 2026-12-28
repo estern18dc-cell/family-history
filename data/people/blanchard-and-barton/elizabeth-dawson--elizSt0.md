@@ -1,6 +1,6 @@
 ---
 name: Elizabeth Dawson
-relation: Your 11th great-grandmother
+relation: 11th great-grandmother
 dates: bapt. 1605/6
 parents: TthomasDaw, TelizBurr
 spouses: williamSt

@@ -1,6 +1,6 @@
 ---
 name: Eunice Baldwin
-relation: Your 6th great-grandmother
+relation: 6th great-grandmother
 dates: c. 1737–1825
 parents: 
 spouses: jeremBa5

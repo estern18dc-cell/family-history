@@ -1,6 +1,6 @@
 ---
 name: Joshua Shaw
-relation: Your 8th great-grandfather
+relation: 8th great-grandfather
 dates: c. 1687–1776
 spouses: annShawSr
 branch: k

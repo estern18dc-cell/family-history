@@ -1,6 +1,6 @@
 ---
 name: Mary Het
-relation: Your 7th great-grandmother
+relation: 7th great-grandmother
 dates: 1710–1754
 parents: TreneHet, TblancheD
 spouses: TjudgeWS

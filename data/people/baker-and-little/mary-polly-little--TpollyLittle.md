@@ -1,6 +1,6 @@
 ---
 name: Mary “Polly” Little
-relation: Your 4th great-grandmother
+relation: 4th great-grandmother
 dates: 1799–1875
 spouses: TthBaker
 branch: bk

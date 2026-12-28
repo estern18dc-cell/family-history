@@ -1,6 +1,6 @@
 ---
 name: Capt. Walter Scott Gordon
-relation: Your 3rd great-grandfather
+relation: 3rd great-grandfather
 dates: 1848–1886
 parents: TzachG, TmalindaC
 spouses: TloulieMc

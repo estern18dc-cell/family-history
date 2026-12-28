@@ -1,6 +1,6 @@
 ---
 name: Ann Prudden
-relation: Your 9th great-grandmother
+relation: 9th great-grandmother
 dates: 1617/8–1689
 parents: TjamesPrudden
 spouses: TsamColey

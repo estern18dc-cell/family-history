@@ -1,6 +1,6 @@
 ---
 name: Ensign Samuel Jennison
-relation: Your 9th great-grandfather
+relation: 9th great-grandfather
 dates: 1645–1701
 parents: robertJ1, graceJ
 spouses: judithM

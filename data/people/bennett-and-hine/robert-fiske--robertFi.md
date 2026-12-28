@@ -1,6 +1,6 @@
 ---
 name: Robert Fiske
-relation: Your 12th great-grandfather
+relation: 12th great-grandfather
 dates: c. 1525–1600
 spouses: sybilGould
 branch: b

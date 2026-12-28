@@ -1,6 +1,6 @@
 ---
 name: Hugh Gunnison
-relation: Your 10th great-grandfather
+relation: 10th great-grandfather
 dates: c. 1612–c. 1660
 parents: 
 spouses: sarahTi

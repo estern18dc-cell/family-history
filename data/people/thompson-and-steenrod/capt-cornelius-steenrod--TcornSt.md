@@ -1,6 +1,6 @@
 ---
 name: Capt. Cornelius Steenrod
-relation: Your 6th great-grandfather
+relation: 6th great-grandfather
 dates: 1735–1796
 parents: 
 spouses: TamySteenrod

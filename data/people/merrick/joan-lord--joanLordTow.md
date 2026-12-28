@@ -1,6 +1,6 @@
 ---
 name: Joan Lord
-relation: Your 12th great-grandmother
+relation: 12th great-grandmother
 dates: living 1610
 spouses: richLordTow
 branch: k

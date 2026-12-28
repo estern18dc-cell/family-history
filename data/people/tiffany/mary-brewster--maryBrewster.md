@@ -1,6 +1,6 @@
 ---
 name: Mary Brewster
-relation: Your 10th great-grandmother
+relation: 10th great-grandmother
 dates: m. 1645
 parents: jonBrewster
 spouses: johnTurnerSr

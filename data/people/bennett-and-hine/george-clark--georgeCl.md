@@ -1,6 +1,6 @@
 ---
 name: George Clark
-relation: Your 7th great-grandfather
+relation: 7th great-grandfather
 dates: 1682–1762
 parents: TensGeorgeCl, TdeborahGold
 spouses: maryCo

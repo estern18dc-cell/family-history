@@ -1,6 +1,6 @@
 ---
 name: Susanna March
-relation: Your 7th great-grandmother
+relation: 7th great-grandmother
 dates: m. 1748
 parents: 
 spouses: calebBa

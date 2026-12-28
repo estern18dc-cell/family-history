@@ -1,6 +1,6 @@
 ---
 name: Samuel Howe
-relation: Your 8th great-grandfather
+relation: 8th great-grandfather
 dates: 1642–1713
 parents: johnHowe, maryJH
 spouses: marthaBe, sarahL

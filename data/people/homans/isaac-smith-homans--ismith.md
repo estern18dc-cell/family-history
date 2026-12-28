@@ -1,7 +1,7 @@
 ---
 name: Isaac Smith Homans
 also known as: Known as I. Smith Homans
-relation: Your 4th great-grandfather
+relation: 4th great-grandfather
 dates: 1807–1874
 parents: ben2, martha
 spouses: sarahS

@@ -1,6 +1,6 @@
 ---
 name: Lewis Steenrod Thompson Jr.
-relation: Your great-grandfather
+relation: Great-grandfather
 dates: 1904–1965
 parents: TlewisSr, Tgeraldine
 spouses: Tloulie

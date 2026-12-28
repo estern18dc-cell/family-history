@@ -1,6 +1,6 @@
 ---
 name: Rebecca Thomas
-relation: Your 9th great-grandmother
+relation: 9th great-grandmother
 spouses: georgeTh
 branch: a
 link to child: likely

@@ -1,6 +1,6 @@
 ---
 name: Dorothy Thomas
-relation: Your 8th great-grandmother
+relation: 8th great-grandmother
 dates: b. 1690
 parents: georgeTh, rebeccaTh
 spouses: robertJ3

@@ -1,6 +1,6 @@
 ---
 name: Samuel H. Hellyar
-relation: Your 3rd great-grandfather
+relation: 3rd great-grandfather
 dates: 1856–1915
 parents: marthaH
 spouses: lizzie

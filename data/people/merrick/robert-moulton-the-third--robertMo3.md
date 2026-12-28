@@ -1,6 +1,6 @@
 ---
 name: Robert Moulton the third
-relation: Your 9th great-grandfather
+relation: 9th great-grandfather
 dates: 1644–1730
 parents: robertMo2, abigailG
 spouses: maryCk

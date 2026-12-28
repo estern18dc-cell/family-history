@@ -1,6 +1,6 @@
 ---
 name: Lydia Turner
-relation: Your 9th great-grandmother
+relation: 9th great-grandmother
 dates: b. 1652
 parents: johnTurnerSr, maryBrewster
 spouses: TjohnJamesSr

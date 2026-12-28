@@ -1,6 +1,6 @@
 ---
 name: John Tolleson
-relation: Your 7th great-grandfather
+relation: 7th great-grandfather
 parents: 
 spouses: 
 branch: mc

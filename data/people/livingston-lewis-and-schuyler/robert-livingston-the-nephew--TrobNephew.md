@@ -1,6 +1,6 @@
 ---
 name: Robert Livingston, “the Nephew”
-relation: Your 8th great-grandfather
+relation: 8th great-grandfather
 dates: 1663–1725
 parents: TjamesLiv
 spouses: TmargSch

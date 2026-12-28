@@ -1,6 +1,6 @@
 ---
 name: Marion Hamilton
-relation: Your 11th great-grandmother
+relation: 11th great-grandmother
 dates: 
 parents: 
 spouses: TbarthF

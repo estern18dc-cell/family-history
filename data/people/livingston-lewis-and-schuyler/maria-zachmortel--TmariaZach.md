@@ -1,7 +1,7 @@
 ---
 name: Maria Zachmortel
 also known as: Vermortel, Zach-Martel
-relation: Your 13th great-grandmother
+relation: 13th great-grandmother
 dates: d. 1581
 spouses: TguliaemBau
 branch: l

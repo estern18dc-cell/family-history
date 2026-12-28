@@ -1,6 +1,6 @@
 ---
 name: Marian Bennett
-relation: Your great-grandmother
+relation: Great-grandmother
 dates: 1908–2003
 parents: clarence, blanche
 spouses: gene

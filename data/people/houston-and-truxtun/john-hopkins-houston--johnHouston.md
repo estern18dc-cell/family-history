@@ -1,6 +1,6 @@
 ---
 name: John Hopkins Houston
-relation: Your 4th great-grandfather
+relation: 4th great-grandfather
 dates: b. 1796
 parents: samHou, sarahHop
 spouses: gertrude

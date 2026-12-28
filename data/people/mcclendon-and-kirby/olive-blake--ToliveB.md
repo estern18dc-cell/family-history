@@ -1,6 +1,6 @@
 ---
 name: Olive Blake
-relation: Your 5th great-grandmother
+relation: 5th great-grandmother
 dates: 1794–1835
 parents: 
 spouses: TjosephMc

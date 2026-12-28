@@ -1,6 +1,6 @@
 ---
 name: Capt. James Overton
-relation: Brother of your 7th great-grandmother
+relation: Brother of a 7th great-grandmother
 parents: TwmOverton, TelizWaters
 branch: hb
 link to child: likely

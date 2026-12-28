@@ -1,6 +1,6 @@
 ---
 name: Thomas Dickinson
-relation: Your 10th great-grandfather
+relation: 10th great-grandfather
 dates: of Rowley
 parents: 
 spouses: TjenetDick

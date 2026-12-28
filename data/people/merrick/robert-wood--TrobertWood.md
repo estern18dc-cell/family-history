@@ -1,6 +1,6 @@
 ---
 name: Robert Wood
-relation: Your 12th great-grandfather
+relation: 12th great-grandfather
 parents: 
 spouses: 
 branch: k

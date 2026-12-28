@@ -1,6 +1,6 @@
 ---
 name: Martha Newell
-relation: Your 5th great-grandmother
+relation: 5th great-grandmother
 dates: c. 1768–1850
 parents: captJohnNewell
 spouses: ben2

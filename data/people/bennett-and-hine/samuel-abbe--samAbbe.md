@@ -1,6 +1,6 @@
 ---
 name: Samuel Abbe
-relation: Your 8th great-grandfather
+relation: 8th great-grandfather
 dates: c. 1646–1698
 parents: johnAbbe
 spouses: maryKnowlton

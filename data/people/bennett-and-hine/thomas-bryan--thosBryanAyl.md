@@ -1,6 +1,6 @@
 ---
 name: Thomas Bryan
-relation: Your 11th great-grandfather
+relation: 11th great-grandfather
 dates: of Aylesbury
 branch: b
 link to child: likely

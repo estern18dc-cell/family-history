@@ -1,6 +1,6 @@
 ---
 name: John Clark
-relation: Your 10th great-grandfather
+relation: 10th great-grandfather
 dates: of Springfield
 spouses: maryClarkSr
 branch: k

@@ -1,6 +1,6 @@
 ---
 name: Susan Chambers Fisher
-relation: Your 4th great-grandmother
+relation: 4th great-grandmother
 dates: 1819–1892
 parents: johnFi, roseCh
 spouses: beach

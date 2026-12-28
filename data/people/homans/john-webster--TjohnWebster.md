@@ -1,6 +1,6 @@
 ---
 name: John Webster
-relation: Your 9th great-grandfather
+relation: 9th great-grandfather
 dates: b. c. 1632
 parents: johnWebIps, maryShatswell
 spouses: anneBatt

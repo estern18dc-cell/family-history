@@ -1,7 +1,7 @@
 ---
 name: Adriana Cuvilje
 also known as: Adrienne Cuvellier, Aryaentie
-relation: Your 11th great-grandmother
+relation: 11th great-grandmother
 dates: d. 1655
 parents: 
 spouses: guillaumeV

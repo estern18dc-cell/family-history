@@ -1,6 +1,6 @@
 ---
 name: Rebecca Dickinson
-relation: Your 9th great-grandmother
+relation: 9th great-grandmother
 parents: 
 spouses: TjamesDick
 branch: a

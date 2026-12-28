@@ -1,6 +1,6 @@
 ---
 name: Richard Leversedge
-relation: Your 14th great-grandfather
+relation: 14th great-grandfather
 dates: will 1547
 branch: a
 link to child: likely

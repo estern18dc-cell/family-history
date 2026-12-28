@@ -1,6 +1,6 @@
 ---
 name: Deborah Islestine
-relation: Your 6th great-grandmother
+relation: 6th great-grandmother
 parents: jacobYsel, catlyntjeVD
 spouses: TwmFundran
 branch: t

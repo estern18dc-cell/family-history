@@ -1,6 +1,6 @@
 ---
 name: Judge William Smith
-relation: Your 7th great-grandfather
+relation: 7th great-grandfather
 dates: 1697–1769
 parents: TthomasSm, TsusOd
 spouses: TmaryHet

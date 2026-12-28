@@ -1,6 +1,6 @@
 ---
 name: James Tiffany
-relation: Your 8th great-grandfather
+relation: 8th great-grandfather
 dates: m. 1725
 parents: james1, bethiah
 spouses: elizA

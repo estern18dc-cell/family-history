@@ -1,6 +1,6 @@
 ---
 name: Frederick Schor
-relation: Your 7th great-grandfather
+relation: 7th great-grandfather
 dates: c. 1700–after 1762
 branch: sp
 link to child: likely

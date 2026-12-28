@@ -1,6 +1,6 @@
 ---
 name: Benedict Bull
-relation: Your 7th great-grandfather
+relation: 7th great-grandfather
 dates: 1687–bef. 1759
 parents: jirehBull2, godsgiftArn
 spouses: sybellaBry
