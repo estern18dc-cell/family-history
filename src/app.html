@@ -125,7 +125,7 @@ const GPR=[['laurence','Stern','st'],['joan','Davis','dv'],['Twalter','Thompson'
 const gpSets=GPR.map(([id,lab,ln])=>{const b=new Set();(function w(k){if(!k||b.has(k)||!PEOPLE[k])return;b.add(k);(PEOPLE[k].par||[]).forEach(x=>w(x))})(id);const f=new Set(b);b.forEach(k=>(PEOPLE[k].sp||[]).forEach(q=>{if(q&&PEOPLE[q])f.add(q)}));const lines=new Set();b.forEach(k=>{const l=PEOPLE[k].line;if(l&&l!=='o')lines.add(l)});return {lab,ln,b,f,lines}});
 const recGP=r=>{const ps=r.p||[];for(const g of gpSets){if(ps.some(p=>g.b.has(p)))return g}for(const g of gpSets){if(ps.some(p=>g.f.has(p)))return g}for(const g of gpSets){if(ps.some(p=>PEOPLE[p]&&g.lines.has(PEOPLE[p].line)))return g}return null};
 const rEra=y=>y<1750?'Before 1750':y<1800?'1750 to 1799':y<1850?'1800 to 1849':y<1900?'1850 to 1899':y<1930?'1900 to 1929':y<1950?'1930 to 1949':'1950 and after';
-const RTY=['All','Newspaper','Official record','Census','Printed book','Photograph','Portrait','Deed or will','Letter','Gravestone'];
+const RTY=['All','Newspaper','Official record','Census','Printed book','Map','Photograph','Portrait','Deed or will','Letter','Gravestone'];
 $('#rf').innerHTML=RTY.map((t,i)=>{const n=i?Object.values(REC).filter(r=>r.ty===t).length:Object.keys(REC).length;return n?`<button data-rf="${t}" aria-pressed="${!i}">${t} <span class="rn">${n}</span></button>`:''}).join('');
 function drawR(f){const rs=Object.entries(REC).filter(([k,r])=>f==='All'||r.ty===f).sort((a,b)=>a[1].y-b[1].y||String(a[1].t).localeCompare(String(b[1].t)));
  let h='',cur='';
