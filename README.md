@@ -1,5 +1,7 @@
 # Family history
 
+Live site: https://estern18dc-cell.github.io/family-tree/ · How to edit: [CONTRIBUTING.md](CONTRIBUTING.md)
+
 Research and source for a private interactive family tree covering the Stern/Markusfeld line
 (Poland, via Washington D.C.) and the Homans/Bennett/Thompson line (New England, the Hudson
 Valley, Georgia and the British Isles).
@@ -17,7 +19,7 @@ As of the last push: **965 people, 1,046 citations, 95 records, 322 rated links.
 data/people/   one file per person, grouped by branch — the source of truth. See CONTRIBUTING.md
 data/sources.txt   every citation, one numbered line each
 data/other/    events, places, records, proof verdicts, leads (JSON, one item per line)
-src/           the site: app.html (template), shared.js, fanrows.js, assets.js, fonts.css, build.py
+src/           the site: app.html (template), shared.js, chart.js (fan and tree), assets.js, fonts.css, build.py
 scripts/       datafiles.js  join (data/ -> src/data.js) and split (src/data.js -> data/)
                check.js      data integrity check, run by GitHub on every change
                dig*.js       research writers; full.js is the Playwright check of the built page
