@@ -8,9 +8,9 @@ const D2R=Math.PI/180,GREY=['#6B7785','#E1E6EA','#C3CCD4'];
 const has=q=>Object.prototype.hasOwnProperty.call(PEOPLE,q);
 const parents=id=>(PEOPLE[id].par||[]).filter(has);
 const colour=p=>LC[p.line]||GREY;
-const S={view:'fan',base:'laurence',trail:['laurence'],fanDepth:6,treeDepth:4,upright:false,open:new Set(),sel:null};
+const S={view:'fan',base:'laurence',trail:['laurence'],fanDepth:6,fanAuto:true,treeDepth:4,upright:false,open:new Set(),sel:null};
 const V={k:1,x:0,y:0};
-let el,svg,world,labels,over,tip,mini,crumbs,live,hint,nodes=[],byPath={},box=[0,0,1,1],kFit=1,frame=0,tween=0,hooks={},cursor=null;
+let el,svg,world,labels,over,tip,mini,crumbs,live,nodes=[],byPath={},box=[0,0,1,1],kFit=1,frame=0,tween=0,hooks={},cursor=null;
 const calm=()=>matchMedia('(prefers-reduced-motion:reduce)').matches;
 const narrow=()=>innerWidth<760;
 
@@ -40,16 +40,48 @@ function build(root,stop){
 
 /* ================= FAN ================= */
 const R0=64,ringW=d=>d<=3?92:120,radii=n=>{const r=[0,R0+4];for(let d=1;d<=n;d++)r.push(r[d]+ringW(d));return r};
+/* The largest comfortable setting of a name in a slice at scale k, or null if
+   nothing of at least `floor` pixels fits. */
+function setName(n,c,k,floor,side,zoomed=1){
+  const cl=(x,a,b)=>Math.max(a,Math.min(b,x)),a=(c.a0+c.a1)/2,rm=(c.r0+c.r1)/2*k,span=(c.a1-c.a0)*D2R,arc=span*rm,arcIn=span*(c.r0*k+Math.min(12,(c.r1-c.r0)*k*.2)),rad=(c.r1-c.r0)*k-cl(k*20-9,3,12),pad=cl(k*20-5,5,14);
+  const name=n.p.n,brief=shortName(name),top=Math.round((n.d<=2?16:n.d<=4?14.5:13)*zoomed);
+  /* two ways to set a name: bent along the ring, or straight out from the centre */
+  const curved=(w,lh)=>w.every((x,i)=>Math.min(...[1,-1].map(q=>span*(rm+q*(i-(w.length-1)/2)*lh)))>=x+pad*.6);
+  const along=(t,fs)=>{if(arc<fs*3)return null;const L=wrap(t,fs,arc-pad,Math.floor((rad+2)/(fs*1.18)));
+    /* the line nearest the centre has the shortest arc */
+    return L&&curved(L.map(x=>tw(x,fs)),fs*1.18)?{a:1,L}:null};
+  const out=(t,fs)=>{const L=wrap(t,fs,rad,Math.max(arcIn>=fs*.95?1:0,Math.floor((arcIn-2)/(fs*1.12))));return L&&{a:0,L}};
+  const pref=(side&&n.d>=2)||arc<rad*1.25?[out,along]:[along,out],roomy=(name!==brief);
+  for(const t of [...new Set([name,brief,brief.replace(/^(\p{L})\S+ (?=\p{Lu})/u,'$1. ')])])for(let fs=top;fs>=(t===name&&roomy?Math.max(floor,11.5):floor);fs-=.5)for(const f of pref){const h=f(t,fs);if(h){h.fs=fs;h.arc=arc;h.arcIn=arcIn;h.rad=rad;h.pad=pad;h.curved=curved;return h}}
+  return null;
+}
+let kRead=0;
+const FLOOR=9.5;
 function layFan(){
-  const root=S.trail[S.trail.length-1],[T,all]=build(root,n=>n.d>=S.fanDepth);
-  const deep=all.reduce((m,n)=>Math.max(m,n.d),0),r=radii(Math.max(deep,1)),mid=d=>(r[d]+r[d+1])/2;
-  /* a slice is as wide as the people in it need, not half of the slice before */
-  (function weigh(n){n.k.forEach(weigh);const own=n.d?Math.min(4,mid(deep)/mid(n.d)):1;n.w=Math.max(own,n.k.reduce((a,c)=>a+c.w,0))})(T);
-  const side=el.clientWidth<el.clientHeight,a0=side?-90:180;
-  (function place(n,a,b){n.to={a0:a,a1:b,r0:n.d?r[n.d]:0,r1:n.d?r[n.d+1]:R0};const t=n.k.reduce((s,c)=>s+c.w,0);let x=a;n.k.forEach(c=>{const w=(b-a)*c.w/t;place(c,x,x+w);x+=w})})(T,a0,a0+180);
-  let X0=-R0,X1=R0,Y0=-R0,Y1=R0;
-  all.forEach(n=>{if(!n.d)return;const o=n.to,R=o.r1+(n.more?14:0);for(let i=0;i<=6;i++){const a=(o.a0+(o.a1-o.a0)*i/6)*D2R,x=R*Math.cos(a),y=R*Math.sin(a);X0=Math.min(X0,x);X1=Math.max(X1,x);Y0=Math.min(Y0,y);Y1=Math.max(Y1,y)}});
-  return [all,[X0,Y0,X1,Y1]];
+  const side=el.clientWidth<el.clientHeight;let R;
+  /* until someone picks a number, show as many generations as can be read whole */
+  if(S.fanAuto)for(let d=6;d>=3;d--){R=tryFan(d,side);S.fanDepth=d;if(R.kr<=R.kf*1.04)break}
+  else R=tryFan(S.fanDepth,side);
+  kRead=R.kr;return [R.all,R.b];
+}
+function tryFan(depth,side){
+  const root=S.trail[S.trail.length-1],[T,all]=build(root,n=>n.d>=depth);
+  const deep=all.reduce((m,n)=>Math.max(m,n.d),0),r=radii(Math.max(deep,1)),mid=d=>(r[d]+r[d+1])/2,a0=side?-90:180,rm=room();
+  all.forEach(n=>n.own=n.d?Math.min(4,mid(deep)/mid(n.d)):1);
+  const place=()=>{
+    /* a slice is as wide as the people in it need, not half of the slice before */
+    (function weigh(n){n.k.forEach(weigh);n.w=Math.max(n.own,n.k.reduce((a,c)=>a+c.w,0))})(T);
+    (function put(n,a,b){n.to={a0:a,a1:b,r0:n.d?r[n.d]:0,r1:n.d?r[n.d+1]:R0};const t=n.k.reduce((q,c)=>q+c.w,0);let x=a;n.k.forEach(c=>{const w=(b-a)*c.w/t;put(c,x,x+w);x+=w})})(T,a0,a0+180);
+    let X0=-R0,X1=R0,Y0=-R0,Y1=R0;
+    all.forEach(n=>{if(!n.d)return;const o=n.to,R=o.r1+(n.more?14:0);for(let i=0;i<=6;i++){const a=(o.a0+(o.a1-o.a0)*i/6)*D2R,x=R*Math.cos(a),y=R*Math.sin(a);X0=Math.min(X0,x);X1=Math.max(X1,x);Y0=Math.min(Y0,y);Y1=Math.max(Y1,y)}});
+    return [X0,Y0,X1,Y1]};
+  const scale=b=>Math.min(1.7,rm.w/(b[2]-b[0]),rm.h/(b[3]-b[1])),fails=k=>all.filter(n=>n.d&&!setName(n,n.to,k,FLOOR,side));
+  /* lay out, see whose name will not fit, give those people more room, repeat */
+  let b,kf,best=null;
+  for(let i=0;i<24;i++){b=place();kf=scale(b);const F=fails(kf);if(!best||F.length<best.n)best={n:F.length,own:all.map(n=>n.own)};if(!F.length)break;F.forEach(n=>{n.own=Math.max(n.own,n.w)*1.14})}
+  if(best.n){all.forEach((n,i)=>{n.own=best.own[i]});b=place();kf=scale(b)}
+  let kr=kf;while(kr<Math.max(kf*5,1.6)&&fails(kr).length)kr*=1.04;
+  return {all,b,kf,kr};
 }
 const pol=(a,r)=>(r*Math.cos(a*D2R)).toFixed(2)+' '+(r*Math.sin(a*D2R)).toFixed(2);
 const slice=(a0,a1,r0,r1)=>{const b=+(a1-a0>180);return `M${pol(a0,r0)}A${r0} ${r0} 0 ${b} 1 ${pol(a1,r0)}L${pol(a1,r1)}A${r1} ${r1} 0 ${b} 0 ${pol(a0,r1)}Z`};
@@ -57,26 +89,19 @@ const fanShape=n=>{const o=n.cur;return n.d?slice(o.a0,o.a1,o.r0,o.r1):`M${-R0} 
 const moreShape=n=>slice(n.cur.a0,n.cur.a1,n.cur.r1+3,n.cur.r1+13);
 
 function fanLabels(){
-  const W=el.clientWidth,H=el.clientHeight,k=V.k,side=W<H;let o='',defs='',id=0,miss=0,seenN=0;
+  const W=el.clientWidth,H=el.clientHeight,k=V.k,side=W<H;let o='',defs='',id=0;
   const zoomed=Math.max(1,Math.min(1.35,Math.sqrt(k/kFit)));
   nodes.forEach(n=>{
     const c=n.to,a=(c.a0+c.a1)/2,rm=(c.r0+c.r1)/2*k,cx=V.x+(n.d?rm*Math.cos(a*D2R):0),cy=V.y+(n.d?rm*Math.sin(a*D2R):0);
     n.shown=true;
     if(cx<-160||cy<-160||cx>W+160||cy>H+160)return;
-    seenN++;
     const cls='fl'+(n.d?'':' inv'),name=n.p.n,brief=shortName(name),dates=n.rep?'also elsewhere':(n.p.dates||'');
-    if(!n.d){const w=R0*k*1.62;for(const s of [name,brief])for(const fs of [17,15,14,13,12,11,10.5]){const L=wrap(s,fs,w,3);if(L&&L.length*fs*1.2<R0*k*1.5){const dt=dates&&(L.length+1)*fs*1.2<R0*k*1.5&&tw(dates,fs-2,400)<w;const m=L.length+(dt?1:0);L.concat(dt?[dates]:[]).forEach((t,i)=>{const isD=dt&&i===m-1;o+=`<text class="${cls}${isD?' d':''}" x="${cx.toFixed(1)}" y="${(cy+(i-(m-1)/2)*fs*1.2+fs*.35).toFixed(1)}" text-anchor="middle" font-size="${isD?Math.max(10,fs-2):fs}">${esc(t)}</text>`});return}}n.shown=false;return}
-    const span=(c.a1-c.a0)*D2R,arc=span*rm,arcIn=span*(c.r0*k+12),rad=(c.r1-c.r0)*k-(narrow()?2:12);
-    const pad=narrow()?7:14,top=Math.round((n.d<=2?16:n.d<=4?14.5:13)*zoomed);
-    /* two ways to set a name: bent along the ring, or straight out from the centre */
-    const along=(s,fs)=>{if(arc<fs*3)return null;const L=wrap(s,fs,arc-pad,Math.floor((rad+2)/(fs*1.18)));return L&&{a:1,L}};
-    const out=(s,fs)=>{const L=wrap(s,fs,rad,Math.max(arcIn>=fs*.95?1:0,Math.floor((arcIn-3)/(fs*1.12))));return L&&{a:0,L}};
-    const pref=(side&&n.d>=2)||arc<rad*1.25?[out,along]:[along,out];
-    let hit=null;
-    find:for(const s of [...new Set([name,brief,brief.replace(/^(\p{L})\S+ (?=\p{Lu})/u,'$1. ')])])for(let fs=top;fs>=(s===name&&brief!==name?12:narrow()?9:11);fs--)for(const f of pref){hit=f(s,fs);if(hit){hit.fs=fs;break find}}
-    if(!hit){n.shown=false;miss++;return}
-    const {L,fs}=hit,lh=fs*(hit.a?1.18:1.12),dfs=Math.max(10.5,fs-2);
-    const room=hit.a?(rad+4)>=(L.length+1)*lh&&tw(dates,dfs,400)<arc-pad:arcIn>=(L.length+1)*lh&&tw(dates,dfs,400)<rad;
+    if(!n.d){const w=R0*k*1.62;for(const s of [name,brief])for(const fs of [17,15,14,13,12,11,10,9,8,7,6,5]){const L=wrap(s,fs,w,3);if(L&&L.length*fs*1.2<R0*k*1.5){const dt=dates&&(L.length+1)*fs*1.2<R0*k*1.5&&tw(dates,fs-2,400)<w;const m=L.length+(dt?1:0);L.concat(dt?[dates]:[]).forEach((t,i)=>{const isD=dt&&i===m-1;o+=`<text class="${cls}${isD?' d':''}" x="${cx.toFixed(1)}" y="${(cy+(i-(m-1)/2)*fs*1.2+fs*.35).toFixed(1)}" text-anchor="middle" font-size="${isD?Math.max(Math.min(10,fs),fs-2):fs}">${esc(t)}</text>`});return}}n.shown=false;return}
+    /* never leave a slice blank: below the comfortable size, shrink to what fits */
+    const hit=setName(n,c,k,FLOOR,side,zoomed)||setName(n,c,k,4,side,zoomed);
+    if(!hit){n.shown=false;return}
+    const {L,fs,arc,arcIn,rad,pad}=hit,lh=fs*(hit.a?1.18:1.12),dfs=Math.max(10,fs-2);n.fs=fs;n.shown=fs>=FLOOR;
+    const room=hit.a?(rad+2)>=(L.length+1)*lh&&hit.curved(L.map(t=>tw(t,fs)).concat(tw(dates,dfs,400)),lh):arcIn>=(L.length+1)*lh&&tw(dates,dfs,400)<rad;
     const T=dates&&room?L.concat([dates]):L,m=T.length,inv=((a%360)+360)%360;
     T.forEach((t,i)=>{const isD=m>L.length&&i===m-1,f=isD?dfs:fs,tc=cls+(isD?' d':'');
       if(hit.a){const flip=inv>2&&inv<178,off=((m-1)/2-i)*lh,r=flip?rm-off+f*.35:rm+off-f*.35,key='fp'+(id++);
@@ -86,7 +111,6 @@ function fanLabels(){
       else{const rot=Math.cos(a*D2R)<-1e-6?a-180:a;o+=`<text class="${tc}" font-size="${f}" text-anchor="middle" transform="translate(${cx.toFixed(1)},${cy.toFixed(1)}) rotate(${rot.toFixed(2)})" y="${((i-(m-1)/2)*lh+f*.35).toFixed(1)}">${esc(t)}</text>`}});
   });
   labels.innerHTML=`<defs>${defs}</defs>${o}`;
-  hint.hidden=!(miss>3&&miss>seenN*.12);
 }
 
 /* ================= TREE ================= */
@@ -173,17 +197,17 @@ function pose(){
 }
 const paint=()=>{if(!frame)frame=requestAnimationFrame(()=>{frame=0;
   world.setAttribute('transform',`translate(${V.x.toFixed(2)},${V.y.toFixed(2)}) scale(${V.k.toFixed(4)})`);
-  if(S.view==='fan')fanLabels();else{world.setAttribute('class',V.k>=.66?'l1':V.k>=.36?'l2':'l3');hint.hidden=true;pinnedHeads()}
+  if(S.view==='fan')fanLabels();else{world.setAttribute('class',V.k>=.66?'l1':V.k>=.36?'l2':'l3');pinnedHeads()}
   drawMini()})};
 /* the part of the chart not hidden behind the open person panel */
 function room(){const W=el.clientWidth,H=el.clientHeight,p=document.getElementById('panel');let r=0,b=0;if(p&&p.classList.contains('on')){if(narrow())b=p.offsetHeight;else if(W>820)r=p.offsetWidth}
-  const top=S.view==='fan'?48:S.upright?48:84;return {x:14,y:top,w:Math.max(120,W-r-28),h:Math.max(120,H-b-top-14)}}
+  const top=S.view==='fan'?(S.trail.length>1?54:14):S.upright?48:84;return {x:14,y:top,w:Math.max(120,W-r-28),h:Math.max(120,H-b-top-14)}}
 let gliding=0;
 function moveTo(k,x,y,glide){cancelAnimationFrame(gliding);const a={...V},t0=performance.now();if(!glide||calm()){V.k=k;V.x=x;V.y=y;paint();return}
   /* hold the screen centre steady while the scale changes */
   (function go(now){const u=Math.min(1,Math.max(0,(now-t0)/420)),e=u<.5?2*u*u:1-Math.pow(-2*u+2,2)/2;V.k=a.k*Math.pow(k/a.k,e);const m=Math.abs(k-a.k)<1e-6?e:(V.k-a.k)/(k-a.k);V.x=a.x+(x-a.x)*m;V.y=a.y+(y-a.y)*m;paint();if(u<1)gliding=requestAnimationFrame(go)})(t0)}
 function fit(glide,all){const r=room(),w=box[2]-box[0],h=box[3]-box[1];let k=Math.min(r.w/w,r.h/h);kFit=k;
-  if(S.view==='fan'){k=Math.min(k,1.7);kFit=k;moveTo(k,r.x+(r.w-w*k)/2-box[0]*k,r.y+(r.h-h*k)/2-box[1]*k,glide);return}
+  if(S.view==='fan'){k=Math.min(k,1.7);kFit=k;if(!all&&kRead>k*1.04){k=kRead;const sd=el.clientWidth<el.clientHeight;moveTo(k,sd?r.x+(R0+4)*k:r.x+r.w/2,sd?r.y+r.h/2:r.y+r.h-(R0+4)*k,glide);return}moveTo(k,r.x+(r.w-w*k)/2-box[0]*k,r.y+(r.h-h*k)/2-box[1]*k,glide);return}
   k=Math.min(k,1.1);
   if(!all&&k<.7){ /* too big to read whole: open at a readable size on the person it starts from */
     k=narrow()?.82:.86;const c=nodes[0].to;
@@ -210,11 +234,13 @@ function refocus(trail,o={}){S.trail=trail;S.base=trail[0];S.sel=null;cursor=nul
 function startFrom(id){const cur=S.trail,rel=pathTo(cur[cur.length-1],id);let t=rel?cur.concat(rel.slice(1)):null;if(!t)for(const b of [S.base,'laurence','joan','Twalter','helen','emmett']){t=pathTo(b,id);if(t)break}if(t)refocus(t)}
 function reveal(id){ /* find someone, wherever they are */
   let t=pathTo(S.base,id);if(!t)for(const b of ['laurence','joan','Twalter','helen','emmett']){t=pathTo(b,id);if(t)break}if(!t)return false;
-  if(S.view==='fan'){const cut=Math.max(0,t.length-S.fanDepth);S.trail=t.slice(0,cut+1);S.base=t[0]}else{S.trail=[t[0]];S.base=t[0];S.open=defaultOpen(t[0],Math.min(3,S.treeDepth));for(let i=1;i<t.length;i++)S.open.add(t.slice(0,i).join(' '))}
-  draw({snap:true});const n=nodes.find(m=>m.id===id&&!m.rep);hooks.change();if(n){S.sel=n.path;cursor=n;light();if(S.view==='fan')requestAnimationFrame(()=>requestAnimationFrame(()=>flyTo(n,true)));else flyTo(n,true)}return true}
+  let n;const seek=()=>{draw({snap:true});n=nodes.find(m=>m.id===id&&!m.rep)};
+  if(S.view==='fan'){S.base=t[0];for(let back=S.fanDepth;back>=0&&!n;back--){S.trail=t.slice(0,Math.max(0,t.length-1-back)+1);seek()}}
+  else{S.trail=[t[0]];S.base=t[0];S.open=defaultOpen(t[0],Math.min(3,S.treeDepth));for(let i=1;i<t.length;i++)S.open.add(t.slice(0,i).join(' '));seek()}
+  hooks.change();if(n){S.sel=n.path;cursor=n;light();if(S.view==='fan')requestAnimationFrame(()=>requestAnimationFrame(()=>flyTo(n,true)));else flyTo(n,true)}return true}
 function crumb(){const t=S.trail;crumbs.hidden=t.length<2;if(t.length<2)return;
   crumbs.innerHTML=`<button class="bk" data-c="${t.length-2}" aria-label="Back to ${esc(PEOPLE[t[t.length-2]].n)}">←</button>`+t.map((id,i)=>i===t.length-1?`<b>${esc(shortName(PEOPLE[id].n))}</b>`:`<button data-c="${i}">${esc(i||id!=='emmett'?shortName(PEOPLE[id].n):'Everyone')}</button><i>›</i>`).join('');crumbs.scrollLeft=1e6}
-function setDepth(n){if(S.view==='fan')S.fanDepth=n;else{S.treeDepth=n;S.open=defaultOpen(S.trail[S.trail.length-1],n)}S.sel=null;draw({glide:true});hooks.change()}
+function setDepth(n){if(S.view==='fan'){S.fanDepth=n;S.fanAuto=false}else{S.treeDepth=n;S.open=defaultOpen(S.trail[S.trail.length-1],n)}S.sel=null;draw({glide:true});hooks.change()}
 const maxDepth=()=>{const r=S.trail[S.trail.length-1];const [,a]=build(r,()=>false);return a.reduce((m,n)=>Math.max(m,n.d),0)};
 function toggle(n){const add=!!n.more;if(add)S.open.add(n.path);else[...S.open].forEach(p=>{if(p===n.path||p.startsWith(n.path+' '))S.open.delete(p)});
   draw({fit:false,hold:n.id});
@@ -231,7 +257,7 @@ function drawMini(){const W=el.clientWidth,H=el.clientHeight,w=box[2]-box[0],h=b
 
 /* ---- hover card ---- */
 function showTip(n,x,y,more){const p=n.p,c=ancCount(n.id);tip.innerHTML=more?`<b>${n.more} more ${n.more===1?'ancestor':'ancestors'}</b><span>Click to start the fan from ${esc(shortName(p.n))}</span>`:`<b>${esc(p.n)}</b><span>${esc([p.dates,p.rel].filter(Boolean).join(' · '))}</span>${p.lk?'<span class="tl1">Likely, not proven</span>':''}${n.rep?'<span>Also appears elsewhere in this chart</span>':''}${c?`<span class="mut2">${c} known ${c===1?'ancestor':'ancestors'}${n.d?' · double-click to start from here':''}</span>`:''}`;
-  tip.hidden=false;const w=tip.offsetWidth,h=tip.offsetHeight;tip.style.left=Math.max(8,Math.min(el.clientWidth-w-8,x+16))+'px';tip.style.top=(y+20+h>el.clientHeight?y-h-14:y+20)+'px'}
+  tip.hidden=false;tip.classList.toggle('dock',S.view==='fan');if(S.view==='fan'){tip.style.left=tip.style.top='';return}const w=tip.offsetWidth,h=tip.offsetHeight;tip.style.left=Math.max(8,Math.min(el.clientWidth-w-8,x+16))+'px';tip.style.top=(y+20+h>el.clientHeight?y-h-14:y+20)+'px'}
 
 /* ---- keyboard: arrows walk the family ---- */
 function key(e){const n=cursor&&byPath[cursor.path]||nodes[0];let to=null;const row=()=>nodes.filter(m=>m.d===n.d&&!m.sib),nb=s=>{const r=row();return r[r.indexOf(n)+s]};
@@ -241,8 +267,8 @@ function key(e){const n=cursor&&byPath[cursor.path]||nodes[0];let to=null;const 
   e.preventDefault();if(to){cursor=to;S.sel=to.path;light();flyTo(to);live.textContent=`${to.p.n}${to.p.dates?', '+to.p.dates:''}${to.p.rel?', '+to.p.rel:''}`}}
 
 function mount(root,h){
-  hooks=h;el=root;el.innerHTML=`<svg class="cv" tabindex="0" role="application" aria-label="Family chart. Arrow keys move between relatives, Enter opens a person, plus and minus zoom."><g class="world"></g><g class="labels"></g></svg><div class="crumbs" hidden></div><div class="zoomer" role="group" aria-label="Zoom"><button data-zz="i" aria-label="Zoom in">+</button><button data-zz="o" aria-label="Zoom out">−</button><button data-zz="f" aria-label="Show the whole chart">Fit</button></div><div class="chint" hidden>Zoom in to read more names</div><canvas class="mini" hidden aria-hidden="true"></canvas><div class="ctip" hidden></div><div class="sr" aria-live="polite"></div>`;
-  const q=s=>el.querySelector(s);svg=q('.cv');world=q('.world');labels=q('.labels');tip=q('.ctip');mini=q('.mini');crumbs=q('.crumbs');live=q('.sr');hint=q('.chint');
+  hooks=h;el=root;el.innerHTML=`<svg class="cv" tabindex="0" role="application" aria-label="Family chart. Arrow keys move between relatives, Enter opens a person, plus and minus zoom."><g class="world"></g><g class="labels"></g></svg><div class="crumbs" hidden></div><div class="zoomer" role="group" aria-label="Zoom"><button data-zz="i" aria-label="Zoom in">+</button><button data-zz="o" aria-label="Zoom out">−</button><button data-zz="f" aria-label="Show the whole chart">Fit</button></div><canvas class="mini" hidden aria-hidden="true"></canvas><div class="ctip" hidden></div><div class="sr" aria-live="polite"></div>`;
+  const q=s=>el.querySelector(s);svg=q('.cv');world=q('.world');labels=q('.labels');tip=q('.ctip');mini=q('.mini');crumbs=q('.crumbs');live=q('.sr');
   const at=e=>{const g=e.target.closest('.nd');return g&&nodes[+g.dataset.i]},pts=new Map();let moved=0,gap=0,down=null,lastTap=0,lastN=null,wait=0;
   svg.addEventListener('pointerdown',e=>{if(e.button)return;cancelAnimationFrame(gliding);pts.set(e.pointerId,[e.clientX,e.clientY]);if(pts.size===1){moved=0;down=e.target}else moved=99;tip.hidden=true});
   addEventListener('pointermove',e=>{const a=pts.get(e.pointerId);if(!a)return;const b=svg.getBoundingClientRect();
@@ -265,7 +291,7 @@ function mount(root,h){
   const jump=e=>{const b=mini.getBoundingClientRect(),x=(e.clientX-b.left-mx)/mk,y=(e.clientY-b.top-my)/mk;V.x=el.clientWidth/2-x*V.k;V.y=el.clientHeight/2-y*V.k;paint()};
   mini.addEventListener('pointerdown',e=>{mini.setPointerCapture(e.pointerId);jump(e)});mini.addEventListener('pointermove',e=>{if(e.buttons)jump(e)});
   S.open=defaultOpen(S.trail[S.trail.length-1],S.treeDepth);
-  let size='';new ResizeObserver(()=>{const s=el.clientWidth+'x'+el.clientHeight;if(s===size||!el.clientWidth)return;size=s;draw({snap:true})}).observe(el);
+  let size='';new ResizeObserver(()=>{const s=el.clientWidth+'x'+el.clientHeight;if(s===size||!el.clientWidth)return;size=s;draw({snap:true});hooks.change()}).observe(el);
   document.fonts&&document.fonts.ready.then(()=>{for(const k in mcache)delete mcache[k];if(el.clientWidth)draw({snap:true})});
 }
 return {S,mount,draw,fit,refocus,startFrom,reveal,setDepth,maxDepth,ancCount,pathTo,parents,clear(){S.sel=null;if(el&&nodes.length)light()},setView(v){if(S.view===v)return;S.view=v;S.sel=null;cursor=null;if(v==='tree')S.open=defaultOpen(S.trail[S.trail.length-1],S.treeDepth);if(el.clientWidth)draw({snap:true})},setUpright(b){S.upright=b;S.sel=null;draw({snap:true})},nodes:()=>nodes,V};
