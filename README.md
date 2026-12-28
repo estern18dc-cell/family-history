@@ -22,7 +22,7 @@ data/other/    events, places, records, proof verdicts, leads (JSON, one item pe
 src/           the site: app.html (template), shared.js, chart.js (fan and tree), assets.js, fonts.css, build.py
 scripts/       datafiles.js  join (data/ -> src/data.js) and split (src/data.js -> data/)
                check.js      data integrity check, run by GitHub on every change
-               lock.js       encrypts the built site with the family password (src/lock.html is the password page)
+               lock.js       optional, not in use: encrypts the built site behind a password (src/lock.html)
                dig*.js       research writers; full.js is the Playwright check of the built page
 research/      open ends, briefs, method notes
 ```

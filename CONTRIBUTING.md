@@ -63,7 +63,7 @@ GitHub checks every change within a minute or two. A green tick next to it means
 A red cross means something is broken, usually a mistyped id; click the cross and it names the person and the problem.
 
 The [website](https://estern18dc-cell.github.io/family-tree/) picks up changes on `main` by itself, usually
-within half an hour. It opens with the family password, which is never written in this repository. If the check fails, the website stays as it was until the mistake is fixed.
+within half an hour. If the check fails, the website stays as it was until the mistake is fixed.
 
 On your own computer the same checks are:
 
