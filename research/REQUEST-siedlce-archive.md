@@ -1,8 +1,8 @@
-# Ready to send: the Markusfeld and Kerner marriage papers, Siedlce 1864–68
+# Sent 29 December 2026: the Markusfeld and Kerner marriage papers, Siedlce 1864–68
 
 This is the best remaining lead for the parents of Chana Dwojra Kerner. She married Munysz Markusfeld before March 1868, probably about 1866. The register for 1866 is lost or not online, but the archive lists the bundles of papers that couples handed in. Those usually include birth certificates. They are not scanned.
 
-**To:** Archiwum Państwowe w Siedlcach ([website](https://www.siedlce.ap.gov.pl/)). A family member has to send it.
+**To:** Archiwum Państwowe w Siedlcach ([website](https://www.siedlce.ap.gov.pl/)). Emailed to kancelaria@siedlce.archiwa.gov.pl on 29 December 2026, the address on their [contact page](https://siedlce.ap.gov.pl/kontakt/). No reply yet.
 
 **Subject:** Prośba o kwerendę: małżeństwo Markusfeld i Kerner, Siedlce 1864–1868
 

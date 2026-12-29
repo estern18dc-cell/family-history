@@ -1,10 +1,10 @@
-# Ready to send: the 1865 Nasturaya and Taub marriage
+# Sent 29 December 2026: the 1865 Nasturaya and Taub marriage
 
 This is the best remaining lead on the Stern line. The record should name the parents of both Moses Stern (Mosiek Nasturaya) and Hinda Taub. None of the Żuromin Jewish registers (fonds 76/618/0) are scanned online, so the archive has to copy it.
 
 **To:** Archiwum Państwowe w Warszawie, Oddział w Mławie, ul. Narutowicza 3, 06-500 Mława, apw.mlawa@warszawa.archiwa.gov.pl ([contact page](https://warszawa.ap.gov.pl/nasze-oddzialy/mlawa/kontakt/))
 
-A family member has to send it. Their [forms page](https://warszawa.ap.gov.pl/nasze-oddzialy/mlawa/formularze-wzory-pism/) has a search request form if they ask for one.
+Emailed to apw.mlawa@warszawa.archiwa.gov.pl on 29 December 2026. No reply yet. Their [forms page](https://warszawa.ap.gov.pl/nasze-oddzialy/mlawa/formularze-wzory-pism/) has a search request form if they ask for one.
 
 **Subject:** Prośba o skan aktu małżeństwa, Żuromin 1865, akt nr 6
 
@@ -29,3 +29,5 @@ Marriage no. 6 comes from the JRI-Poland index (source 7). The three births are 
 The Bieżuń birth is also an index entry. She may or may not be our Hinda, who was born about 1848 by a later age. Bieżuń is close to Żuromin.
 
 A separate lead: Hinda's death may be no. 9 of 1899 in the Rypin Jewish registers (71/406/0), held by the Włocławek branch of the Toruń State Archive. The scans are marked as unavailable for now.
+
+The early Nasturci index entry (1842–45, Płock province) is still not placed. On 29 December 2026 it was checked against 28 more towns, among them Raciąż, Sierpc, Drobin, Płock, Płońsk, Ciechanów, Przasnysz, Lipno, Rypin, Szreńsk, Radzanów and Kuczbork. None matched.

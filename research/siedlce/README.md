@@ -28,3 +28,5 @@ Source: Siedlce State Archive, fonds 62/221 (Jewish civil registers), scans on s
 - Szlengel births in the Warsaw region are in the JRI-Poland index, which needs a login to open.
 - Węgrów Jewish registers (fonds 62/234/0): the Dwojra Markusfeld who died there on 17 March 1897 (death 21) was three years old, daughter of Mendel and Fradla. Not ours. JRI-Poland has 113 Markusfeld entries for the town.
 - JRI-Poland: no Chana or Dwojra Kerner birth in 1840–55 anywhere in the Siedlce region, and no indexed Markusfeld and Kerner marriage.
+
+**Tisa Ruchla's maiden name is probably Ołów, not Orłów.** The clerk's l with a stroke looks like a t. JRI-Poland has 29 exact OLOW hits in Warsaw for 1826-70, with Josek 18 times, Chana 12, Szapsa 10 and Mordka 6. Acts being read.

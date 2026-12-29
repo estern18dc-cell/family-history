@@ -41,3 +41,8 @@ Nothing found ties the Terespol Kerners to Chana Dwojra, to Munysz Markusfeld or
 ## Books done / not done
 - Done from the indexes: births, marriages, deaths 1846-1873, every year. Kerner acts found were read at max.
 - NOT done: step 4 (1826-1845); no index of those years was read. 1874 onward. Multi-year birth books 2195020 (1850-61) and 2195021 (1861-72): not opened; presumably the other copy of the same acts, unchecked. Alegata not online. Ordinary acts not read for witnesses or mothers nee Kerner.
+## Exact-spelling counts, JRI-Poland, 29 Dec 2026
+KERNER, exact, Siedlce gubernia: 54 name hits. Terespol 30, Kodeń 21, Sławatycze 2, Siedlce 2 (one marriage, 1834), Biała 1. Kodeń: 3 in 1826-45, none 1846-62, 2 in 1863-70, 16 later. No Chana before 1871.
+## The 1834 Siedlce hit is only a witness
+All 40 marriage acts of 1834 read (62/221/0/1/2, unit 6078678, scans 55-73). Akta 2, scan 56, 24 Jan 1834: groom Szolko Royzenwald, bride Hinda Nuchymówna. Witness Nuchym son of Moszko, capmaker, 55, of Żelechów; surname Ke[rsz/rz]ner or Kerner, medium-low. Not the couple or a parent, so not evidence for Chana Dwojra's parents.
+Extra: akta 30, scan 68, 5 Nov 1834: Szloma Royzenboim, 20, of Janów, with a daughter of the late Herszko and Cypa Markusfeld, 18 (first name unclear). Not yet entered.

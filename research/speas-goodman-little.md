@@ -33,3 +33,6 @@
 - FamilySearch attaches BOTH John Henry (1788) and John A. (c.1789, m. Mary Jones 1829) as sons: two Johns; the will should settle which are real.
 - FamilySearch LH1D-8WY Mary Elizabeth Geiger b. 13 July 1765 "Berks, Pennsylvania", only source Find a Grave index; claimed mother b. Dec 1747 was 17.
 - Printed Moravian Records vols 1-13 re-grepped (Spiess/Speas/Spease/Spies): only the 1813 marriage names Heinrich; no parents. Heritage of Stokes Co. vol. 2 (1990): no Speas family article.
+## Web search again, 29 Dec 2026: nothing new
+- Goodman: only the Bedford bond (David Goodman and Nancy Deal, 1789) and WikiTree. No record names Milly's or Robert's parents. oldthingsforgotten.com lists a Permelia Mahan and a Deal, but the Deal is a modern person: false lead.
+- Little: Find a Grave gives the 1850 census, Thomas Baker 50 and Mary 47, both born in Kentucky. That fits a Kentucky birth for Polly, but names no parents.
