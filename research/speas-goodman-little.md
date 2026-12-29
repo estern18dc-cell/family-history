@@ -47,5 +47,6 @@ Result: no suit names Milly's parents. Searching the surnames Goodman and Mahon 
   - For: right county and right time. Against: no Milly, Robert or David named, and Robert R. Goodman is said to have been born in Bedford.
 - Ruled out: Nancy Goodman of the Bedford petition 1850-034 was the daughter of Frederick Padgett, not Nancy Deal.
 - Mahon side: Pittsylvania 1847-029 (Eanes v. Mahon) lists the widow Polly and the children of Pleasant Mahon, who sold 330 acres on Cascade Creek. Useful for cousins, not for Milly.
-- Not opened: Goodman cases Henry 1841-005 and 1844-014, Bedford 1812-010, Campbell 1833-021 and 1840-020; Mahon case Amherst 1831-031.
+- Opening pages read (scans 1-12 of each), nothing on Milly: Henry 1841-005 and 1844-014 (a later William Goodman, husband of Mary Wilson, in Aaron Wilson's estate); Amherst 1831-031 (John Mahon, a rent dispute of 1821).
+- Not opened: Bedford 1812-010 (177 scans), Campbell 1833-021 and 1840-020 (Jesse M. Goodman).
 
