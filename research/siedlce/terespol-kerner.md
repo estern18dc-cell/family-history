@@ -45,7 +45,11 @@ Nothing found ties the Terespol Kerners to Chana Dwojra, to Munysz Markusfeld or
 KERNER, exact, Siedlce gubernia: 54 name hits. Terespol 30, Kodeń 21, Sławatycze 2, Siedlce 2 (one marriage, 1834), Biała 1. Kodeń: 3 in 1826-45, none 1846-62, 2 in 1863-70, 16 later. No Chana before 1871.
 ## The 1834 Siedlce hit is only a witness
 All 40 marriage acts of 1834 read (62/221/0/1/2, unit 6078678, scans 55-73). Akta 2, scan 56, 24 Jan 1834: groom Szolko Royzenwald, bride Hinda Nuchymówna. Witness Nuchym son of Moszko, capmaker, 55, of Żelechów; surname Ke[rsz/rz]ner or Kerner, medium-low. Not the couple or a parent, so not evidence for Chana Dwojra's parents.
-Extra: akta 30, scan 68, 5 Nov 1834: Szloma Royzenboim, 20, of Janów, with a daughter of the late Herszko and Cypa Markusfeld, 18 (first name unclear). Not yet entered.
+Extra: akta 30, scan 68, 5 Nov 1834: Szloma Royzenboim, 20, of Janów, with a daughter of the late Herszko and Cypa Markusfeld, 18. Her first name is Jenta, read at full size; entered (source 1127).
 ## Kodeń and Żelechów
 - Kodeń, 1868–70 (unit 2186657), read in full: two Kerner births, both children of Ajzyk Herszko Kerner, born about 1845, and Basia. Nothing links him to Chana Dwojra, Siedlce or the Markusfelds.
 - Żelechów: JRI-Poland lists it under "No Known Jewish Civil Vital Records", and szukajwarchiwach has no Jewish collection for it. There is nothing to order.
+## Kodeń 1826-54 and Sławatycze
+- Kodeń's Polish books spell the name **Kierner**: Pesia, born 1830, of Moszko and Ryfka; Leybko, died 1830, brother of Meier; Maria, widow, died 1832, mother of Meier; Ajzyk, born 1845, of Meier and Sura. None 1846-54. No Chana Dwojra, no Markusfeld.
+- Sławatycze marriages 1854-76 and births 1847-53: none. The 1856 index was not read and the 1851 L-Z page is missing.
+- Not read: Kodeń 1855-62 and after 1870, Terespol 1826-45, Sławatycze births 1854-55 and 1864-74.

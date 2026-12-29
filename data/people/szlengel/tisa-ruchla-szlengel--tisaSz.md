@@ -1,6 +1,6 @@
 ---
 name: Tisa Ruchla Szlengel
-also known as: Tysa Ołów, indexed as Orłów
+also known as: Tysa Orłów in 1862, Ołów in 1867
 relation: 3rd great-grandmother
 dates: c. 1839–before 1890
 parents: josekOrt, chanaOrt

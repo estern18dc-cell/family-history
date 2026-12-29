@@ -1,6 +1,6 @@
 ---
 name: Josek Ołów
-also known as: indexed as Orłów
+also known as: Josek Orłów in 1862
 relation: 4th great-grandfather
 dates: born c. 1818
 parents: szapsaOl, cerlaOl
