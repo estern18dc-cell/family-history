@@ -1,11 +1,10 @@
 ---
 name: Icyk, son of Abraham
-relation: Likely 7th great-grandfather
+relation: 7th great-grandfather
 dates: born before c. 1720
 parents: 
 spouses: brajna
 branch: gu
-link to child: likely
 x-bc: ["1"]
 ---
 

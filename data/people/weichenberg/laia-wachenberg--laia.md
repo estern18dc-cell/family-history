@@ -1,12 +1,11 @@
 ---
 name: Laia Wachenberg
 relation: Nussen Lewek’s sister
-dates: 1822–1822
+dates: 1821–1822
 parents: josekC, ittaC
 spouses: 
 branch: wb
-link to child: likely
-x-bc: ["1"]
+x-bc: ["1", "1075"]
 ---
 
-Laia Wachenberg was the daughter of Josek Chaim Wachenberg and Itta Cwyia Goldszlak. She was born at her grandparents’ house, number 87, in Drobin in 1822, and died there the same year.
+Laia Wachenberg was the twin sister of Nussen Lewek Wachenberg. She was born an hour before him, on 31 December 1821, in house 87 in Drobin, and died on 11 January 1822.
