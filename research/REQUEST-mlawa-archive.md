@@ -14,13 +14,18 @@ A family member has to send it. Their [forms page](https://warszawa.ap.gov.pl/na
 >
 > 1. akt małżeństwa nr 6 z 1865 roku: Mosiek Nasturaya (Nasturci, Nasturcja) i Hinda Taub;
 > 2. aneksy (alegata) do tego aktu, jeżeli się zachowały;
-> 3. akty urodzenia dzieci o nazwisku Nasturci: Szmul Berek (1877), Sura Dwojra (1879) i Rajska (1883).
+> 3. akty urodzenia dzieci o nazwisku Nasturci: Szmul Berek (1877), Sura Dwojra (1879) i Rajska (1883);
+> 4. z ksiąg wyznania mojżeszowego w Bieżuniu z lat 1840–1844: akt urodzenia Hindy Taub.
 >
 > Dokumenty są mi potrzebne do badań genealogicznych. Proszę o informację o kosztach i sposobie płatności z zagranicy przed wykonaniem skanów.
 >
 > Z poważaniem,
 > [imię i nazwisko]
 
-**In English:** Please scan these documents from the Żuromin Jewish registers: marriage no. 6 of 1865, Mosiek Nasturaya and Hinda Taub; its supporting papers, if they survive; and the births of Szmul Berek (1877), Sura Dwojra (1879) and Rajska (1883) Nasturci. They are for family research. Please tell me the cost and how to pay from abroad before making the scans.
+**In English:** Please scan these documents from the Żuromin Jewish registers: marriage no. 6 of 1865, Mosiek Nasturaya and Hinda Taub; its supporting papers, if they survive; and the births of Szmul Berek (1877), Sura Dwojra (1879) and Rajska (1883) Nasturci; and, from the Bieżuń Jewish registers of 1840–44, the birth of Hinda Taub. They are for family research. Please tell me the cost and how to pay from abroad before making the scans.
 
 Marriage no. 6 comes from the JRI-Poland index (source 7). The three births are also index entries (source 298); their record numbers are not known.
+
+The Bieżuń birth is also an index entry. She may or may not be our Hinda, who was born about 1848 by a later age. Bieżuń is close to Żuromin.
+
+A separate lead: Hinda's death may be no. 9 of 1899 in the Rypin Jewish registers (71/406/0), held by the Włocławek branch of the Toruń State Archive. The scans are marked as unavailable for now.

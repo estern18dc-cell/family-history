@@ -16,7 +16,8 @@ Source: Siedlce State Archive, fonds 62/221 (Jewish civil registers), scans on s
 **Open**
 - Joseph: twin of Marcia by family record, but some papers give 1902 or 1903, before the 1905 marriage.
 - The second daughter living in 1900 is unnamed.
-- Origin of Abram and Tisa Ruchla Szlengel; parents of Chana Dwojra Kerner.
+- Parents of Chana Dwojra Kerner. See `../REQUEST-siedlce-archive.md`.
+- Abram and Tisa Szlengel probably married in Warsaw in 1862 (marriage 281). A Warsaw birth for Chaia Estera or Szejwa would prove it.
 - No birth record for Marcia, Helen or Gerszon has been found.
 - Not online: 1829-30, 1832-33, 1846-50, 1853-55, 1858-60, 1864, 1866, 1869-72, 1874, 1878-84, 1892, 1895-96, 1901, 1909, 1912-16, 1918-20. The 1866 book may hold the Munysz and Chana Dwojra marriage.
 - The 1861-63 marriage indexes list grooms only; brides were not checked.
@@ -25,3 +26,5 @@ Source: Siedlce State Archive, fonds 62/221 (Jewish civil registers), scans on s
 - Bieżuń Jewish registers for 1857 and 1858 (fonds 76/653/0, the only two scanned): no Nasturci or Taub in the birth, marriage or death indexes.
 - Geneteka, Warsaw, Mazovia, Lublin and Podlasie: its Szlengel results are all Christian Schlegel families.
 - Szlengel births in the Warsaw region are in the JRI-Poland index, which needs a login to open.
+- Węgrów Jewish registers (fonds 62/234/0): the Dwojra Markusfeld who died there on 17 March 1897 (death 21) was three years old, daughter of Mendel and Fradla. Not ours. JRI-Poland has 113 Markusfeld entries for the town.
+- JRI-Poland: no Chana or Dwojra Kerner birth in 1840–55 anywhere in the Siedlce region, and no indexed Markusfeld and Kerner marriage.

@@ -8,4 +8,4 @@ link to child: likely
 x-bc: ["564"]
 ---
 
-Elizabeth Susan Johnson married Thomas Delaware Mahon in Virginia on 18 February 1795. {564}
+Elizabeth Susan Johnson married Thomas Delaware Mahon in Amherst County, Virginia, in February 1795. {564}

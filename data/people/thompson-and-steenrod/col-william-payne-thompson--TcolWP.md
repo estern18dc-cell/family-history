@@ -7,6 +7,7 @@ spouses:
 branch: w
 link to child: proved
 x-bc: ["113","114"]
+photo: pic_colwp
 ---
 
 William Payne Thompson was born in 1837, the son of Judge George Western Thompson and Elizabeth Steenrod. He spoke against secession, then became colonel of the 19th Virginia Cavalry. After the war he went into oil at Parkersburg, rose high in Standard Oil, and in 1889 organized the National Lead Trust, of which he was president. A Savannah newspaper said on his death that he “owed the foundation of his fortune to his connection with the Standard Oil Company” and “was really the founder of the National Lead Company”. {677}
