@@ -6,6 +6,7 @@ All sent by email on 29 December 2026. Update this list when a reply comes.
 |---|---|---|
 | State Archive, Mława | 1865 Żuromin marriage no. 6; Bieżuń birth of Hinda Taub, 1840–44 | Parents of Moses Stern and Hinda Taub |
 | State Archive, Siedlce | Marriage papers, 1864–68 | Parents of Chana Dwojra Kerner |
+| State Archive, Warsaw | Whether the missing district II, V and VI books survive: deaths 1862–69, marriages and births 1836–43 | Mother of Chana Maryem Ołów; proof of Tisa's parents |
 | State Archive, Toruń, for its Włocławek branch | Rypin death no. 9 of 1899 (71/406/0) | Parents of Hinda Taub, if the record is hers |
 | Old Fort Genealogical Society, Fort Scott | Obituaries, death records and probate, 1902 and 1911 | Parents of Christopher Sommers and Julia O'Sullivan |
 | Mary Queen of Angels, Fort Scott | Burial entries and children's baptisms | The same two |

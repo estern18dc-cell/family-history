@@ -45,3 +45,9 @@ Source: Siedlce State Archive, fonds 62/221 (Jewish civil registers), scans on s
 - Same unit, scan 278, akt 820: Aron Szlengiel, 22, house 1083, wife Rojza z Icków, 18, son Josek, born 7 October 1865. Abraham lived at house 1083 in 1867. Perhaps a brother; the act does not say, so he is not in the tree.
 - JRI-Poland's two Josek and Chana Ołów births both fall in 1865. Neither has Mordka or Mendel in it. Not found: district IV index read, district I skimmed; districts II, III and VII not read.
 - 1855 death with Josek and Maryem Ołów: acts 10-810 of unit 12480805 skimmed, not found; about 100 acts would not download.
+
+## Chana Ołów's death, 1862-69: not found (29 December 2026)
+- JRI-Poland, Warsaw deaths 1862-70: four exact OLOW (a record with the name Hersz 1862, Sura Ita 1863, Josek 1869, Hersz 1870). None with Chana, Maryem, Bajla or Mordka, under nine other spellings either.
+- Death indexes read, letter O, no Ołów woman: district II 1865, 1866; III 1863, 1865, 1868, 1869; IV 1863-65, 1868-69; V 1863 (only Sura Itta, no. 596), 1869; VI 1866. VI 1864 skimmed act by act.
+- Not read: III 1864 and IV 1866 (no usable index), I 1865, Powązki 1862-64.
+- Not online: II/V/VI July-December 1862, V 1864-68, VI 1867-69. The Warsaw archive was asked about these on 29 December 2026.
