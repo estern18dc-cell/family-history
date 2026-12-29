@@ -60,7 +60,14 @@ Source: Siedlce State Archive, fonds 62/221 (Jewish civil registers), scans on s
 - Births read, no Ołów: II/V/VI 1837; IV 1837 and the 30 surviving acts of 1840; I/III/IX-XI 1837, 1839, 1840, 1841; unit 12480767 (1840, district not named).
 - Not online: II/V/VI marriages 1835-42 and births 1838, 1839, 1841; IV everything for 1838 and marriages 1840; I/III/IX-XI 1836 and 1838; VII/VIII births 1838-41.
 - VII/VIII births 1841 (12480773), index on scan 75: letter O holds only Orensztejn and Oliwe. The 1841 death index (scans 93-94) has no Ołów.
-- IV births 1841 (12480772): the index is almost blank (scans 68-74), so the acts have to be read one by one.
+- IV births 1841 (12480772): only 9 of about 390 acts were ever written out (1-6, 86, 352, 353); none is an Ołów. The rest are blank, most with signatures only; no Ołów signature seen, though some Hebrew ones could not be read. The book cannot show whether Tisa was registered there.
 - Online but not read: births II/V/VI 1836 (12480744, no index).
 - Many births of 1836-39 were registered only in 1840, so Tisa's may be entered years late.
 - House 2191 may have been in district IV, not only II/V/VI: the IV acts of 1840 include houses 2163 and 2245-2260.
+
+## Best lead for Tisa's parents: the 1862 marriage papers (29 December 2026)
+- Warsaw State Archive, 72/180/0/-/161, "Aneksy do akt małżeństw - cyrkuł IV 1862" (unit 12480735). The catalogue shows no scans. Contents not seen.
+- It is the right district and year for act 281, 12/24 July 1862 (Abraham Szlengel and Tisa), and for act 339, 15/27 October 1862 (Hersz Ołów, son of Josek and Chana "z Mendlów", and Tauba Perelman).
+- Such papers usually include a birth record or a sworn statement in its place. Tisa's could give her parents' ages and origins. Hersz's could show whether "Mendlów" is a second couple or a slip.
+- The archive was asked for both on 29 December 2026.
+- No annex volume for the districts or years of Josek and Chana's own marriage (c. 1836-40) is listed except district IV 1837 (72/180/0/-/140), also not scanned.
