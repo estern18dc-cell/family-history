@@ -20,3 +20,8 @@ Source: Siedlce State Archive, fonds 62/221 (Jewish civil registers), scans on s
 - No birth record for Marcia, Helen or Gerszon has been found.
 - Not online: 1829-30, 1832-33, 1846-50, 1853-55, 1858-60, 1864, 1866, 1869-72, 1874, 1878-84, 1892, 1895-96, 1901, 1909, 1912-16, 1918-20. The 1866 book may hold the Munysz and Chana Dwojra marriage.
 - The 1861-63 marriage indexes list grooms only; brides were not checked.
+
+**Checked and empty, December 2026**
+- Bieżuń Jewish registers for 1857 and 1858 (fonds 76/653/0, the only two scanned): no Nasturci or Taub in the birth, marriage or death indexes.
+- Geneteka, Warsaw, Mazovia, Lublin and Podlasie: its Szlengel results are all Christian Schlegel families.
+- Szlengel births in the Warsaw region are in the JRI-Poland index, which needs a login to open.
