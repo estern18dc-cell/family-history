@@ -17,3 +17,5 @@ All sent by email on 29 December 2026. Update this list when a reply comes.
 
 Not sent, needs a family member to submit:
 - Missouri State Archives (research is free, copies from $3; one county per request, ten-year range; wants the requester's own postal address and phone): https://s1.sos.mo.gov/Records/Archives/ResearchRequest/ . Ask for the St. Louis probate file of James Littell or Little, about 1838-48, and whether it names a daughter Mary or Polly Baker.
+
+**Reply, 29 Dec 2026, Four Rivers Genealogy (Polly Little):** they reopen Tuesday 5 January 2027 and will look then.
