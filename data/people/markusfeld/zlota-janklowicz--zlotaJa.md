@@ -1,7 +1,7 @@
 ---
 name: Zlota Janklowicz
 relation: 6th great-grandmother
-dates: –before 1840
+dates: died before 1840
 parents: 
 spouses: mordkoJa
 branch: mk

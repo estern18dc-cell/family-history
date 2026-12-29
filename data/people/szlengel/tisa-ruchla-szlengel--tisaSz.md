@@ -1,7 +1,7 @@
 ---
 name: Tisa Ruchla Szlengel
 relation: 3rd great-grandmother
-dates: –before 1890
+dates: died before 1890
 parents: 
 spouses: abramSz
 branch: sz

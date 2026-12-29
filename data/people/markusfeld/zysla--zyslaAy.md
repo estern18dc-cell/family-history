@@ -1,7 +1,7 @@
 ---
 name: Zysla
 relation: 5th great-grandmother
-dates: –after 1834
+dates: living 1834
 parents: 
 spouses: srulAy
 branch: mk

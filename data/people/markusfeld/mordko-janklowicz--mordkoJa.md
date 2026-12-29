@@ -1,7 +1,7 @@
 ---
 name: Mordko Janklowicz
 relation: 6th great-grandfather
-dates: –before 1840
+dates: died before 1840
 parents: 
 spouses: zlotaJa
 branch: mk

@@ -1,7 +1,7 @@
 ---
 name: Leia, daughter of Szyja
 relation: 6th great-grandmother
-dates: –
+dates: 
 parents: 
 spouses: faywelAy
 branch: mk

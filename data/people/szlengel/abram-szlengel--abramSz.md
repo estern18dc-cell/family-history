@@ -1,7 +1,7 @@
 ---
 name: Abram Szlengel
 relation: 3rd great-grandfather
-dates: –after 1890
+dates: living 1890
 parents: 
 spouses: tisaSz
 branch: sz

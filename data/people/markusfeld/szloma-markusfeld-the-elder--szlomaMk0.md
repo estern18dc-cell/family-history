@@ -2,7 +2,7 @@
 name: Szloma Markusfeld the elder
 also known as: Czapnik
 relation: 6th great-grandfather
-dates: –before 1841
+dates: died before 1841
 parents: 
 spouses: heniaMk
 branch: mk

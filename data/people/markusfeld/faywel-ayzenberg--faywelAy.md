@@ -1,7 +1,7 @@
 ---
 name: Faywel Ayzenberg
 relation: 6th great-grandfather
-dates: –
+dates: 
 parents: 
 spouses: leiaAy
 branch: mk

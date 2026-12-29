@@ -1,7 +1,7 @@
 ---
 name: Henia Markusfeld
 relation: 6th great-grandmother
-dates: –before 1841
+dates: died before 1841
 parents: 
 spouses: szlomaMk0
 branch: mk
