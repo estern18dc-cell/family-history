@@ -79,6 +79,8 @@ function setName(n,c,k,floor,side,zoomed=1){
   return null;
 }
 let kRead=0;
+/* a phone is too short for half a circle: a quarter, opening from the corner, gives every ring far more room */
+const quarter=()=>el.clientWidth<600&&el.clientWidth<el.clientHeight;
 const FLOOR=9.5;
 function layFan(){
   const side=el.clientWidth<el.clientHeight;let R;
@@ -89,12 +91,12 @@ function layFan(){
 }
 function tryFan(depth,side){
   const root=S.trail[S.trail.length-1],[T,all]=build(root,n=>n.d>=depth);
-  const deep=all.reduce((m,n)=>Math.max(m,n.d),0),r=radii(Math.max(deep,1)),mid=d=>(r[d]+r[d+1])/2,a0=side?-90:180,rm=room();
+  const deep=all.reduce((m,n)=>Math.max(m,n.d),0),r=radii(Math.max(deep,1)),mid=d=>(r[d]+r[d+1])/2,a0=side?-90:180,sweep=quarter()?90:180,rm=room();
   all.forEach(n=>n.own=n.d?Math.min(4,mid(deep)/mid(n.d)):1);
   const place=()=>{
     /* a slice is as wide as the people in it need, not half of the slice before */
     (function weigh(n){n.k.forEach(weigh);n.w=Math.max(n.own,n.k.reduce((a,c)=>a+c.w,0))})(T);
-    (function put(n,a,b){n.to={a0:a,a1:b,r0:n.d?r[n.d]:0,r1:n.d?r[n.d+1]:R0};const t=n.k.reduce((q,c)=>q+c.w,0);let x=a;n.k.forEach(c=>{const w=(b-a)*c.w/t;put(c,x,x+w);x+=w})})(T,a0,a0+180);
+    (function put(n,a,b){n.to={a0:a,a1:b,r0:n.d?r[n.d]:0,r1:n.d?r[n.d+1]:R0};const t=n.k.reduce((q,c)=>q+c.w,0);let x=a;n.k.forEach(c=>{const w=(b-a)*c.w/t;put(c,x,x+w);x+=w})})(T,a0,a0+sweep);
     let X0=-R0,X1=R0,Y0=-R0,Y1=R0;
     all.forEach(n=>{if(!n.d)return;const o=n.to,R=o.r1+(n.more?14:0);for(let i=0;i<=6;i++){const a=(o.a0+(o.a1-o.a0)*i/6)*D2R,x=R*Math.cos(a),y=R*Math.sin(a);X0=Math.min(X0,x);X1=Math.max(X1,x);Y0=Math.min(Y0,y);Y1=Math.max(Y1,y)}});
     return [X0,Y0,X1,Y1]};
@@ -234,7 +236,7 @@ function moveTo(k,x,y,glide){cancelAnimationFrame(gliding);const a={...V},t0=per
   /* hold the screen centre steady while the scale changes */
   (function go(now){const u=Math.min(1,Math.max(0,(now-t0)/420)),e=u<.5?2*u*u:1-Math.pow(-2*u+2,2)/2;V.k=a.k*Math.pow(k/a.k,e);const m=Math.abs(k-a.k)<1e-6?e:(V.k-a.k)/(k-a.k);V.x=a.x+(x-a.x)*m;V.y=a.y+(y-a.y)*m;paint();if(u<1)gliding=requestAnimationFrame(go)})(t0)}
 function fit(glide,all){const r=room(),w=box[2]-box[0],h=box[3]-box[1];let k=Math.min(r.w/w,r.h/h);kFit=k;
-  if(S.view==='fan'){k=Math.min(k,1.7);kFit=k;if(!all&&kRead>k*1.04){k=kRead;const sd=el.clientWidth<el.clientHeight;moveTo(k,sd?r.x+(R0+4)*k:r.x+r.w/2,sd?r.y+r.h/2:r.y+r.h-(R0+4)*k,glide);return}moveTo(k,r.x+(r.w-w*k)/2-box[0]*k,r.y+(r.h-h*k)/2-box[1]*k,glide);return}
+  if(S.view==='fan'){k=Math.min(k,1.7);kFit=k;if(!all&&kRead>k*1.04){k=kRead;const sd=el.clientWidth<el.clientHeight;moveTo(k,sd?r.x+(R0+4)*k:r.x+r.w/2,sd&&!quarter()?r.y+r.h/2:r.y+r.h-(R0+4)*k,glide);return}moveTo(k,r.x+(r.w-w*k)/2-box[0]*k,r.y+(r.h-h*k)/2-box[1]*k,glide);return}
   k=Math.min(k,1.1);
   if(!all&&k<.7){ /* too big to read whole: open at a readable size on the person it starts from */
     k=narrow()?.82:.86;const c=nodes[0].to;
