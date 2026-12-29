@@ -3,7 +3,7 @@ name: Helen Markusfeld Krouner
 also known as: Chaja Rojza Wachovsky
 relation: Marcia’s younger sister
 dates: 1907–1984
-parents: zelman, chaja
+parents: zelman, szejwa
 spouses: isadoreK
 branch: mk
 photo: helen_photo

@@ -2,7 +2,7 @@
 name: Joseph Chaim Markusfeld
 relation: Marcia’s brother, by family record her twin
 dates: 1906?–1964
-parents: zelman, chaja
+parents: zelman, szejwa
 branch: mk
 x-bc: ["182","40","304","228"]
 ---

@@ -1,12 +1,12 @@
 ---
 name: Chaia Estera Szlengel
-also known as: Szjena, Szejaw, Chewa and other spellings; Chaja Estera Szlengel in the records
-relation: 2nd great-grandmother
-dates: c. 1870–
-parents: 
+also known as: Chaja Estera Szlengel in the records
+relation: Zelman’s first wife, Szejwa’s sister
+dates: c. 1870–1900
+parents: abramSz, tisaSz
 spouses: zelman
 branch: sz
-x-bc: ["36","302","212","47"]
+x-bc: ["36", "1054", "1056", "1058"]
 ---
 
-Chaia Estera Szlengel was born about 1870, probably somewhere other than Siedlce. She married Zelman Luzer Markusfeld and raised at least five children in Siedlce, most of whom left between 1920 and 1930. She was probably living in Warsaw in 1931. Her daughters Marcia and Tissa each made a trip that was likely to see her.
+Chaia Estera Szlengel was born about 1870, the daughter of Abram and Tisa Ruchla Szlengel. She married Zelman Luzer Markusfeld in Siedlce in 1890, and their children included Tissa, Fajwel Ber and Herszko Judko. She died in Siedlce on 13 August 1900, aged about 30, leaving two sons and two daughters. Five years later her husband married her sister Szejwa.

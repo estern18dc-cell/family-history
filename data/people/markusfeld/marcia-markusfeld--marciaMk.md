@@ -3,7 +3,7 @@ name: Marcia Markusfeld
 also known as: Masha; Maszra on the ship’s manifest
 relation: Great-grandmother
 dates: 1906–1936
-parents: zelman, chaja
+parents: zelman, szejwa
 spouses: august
 branch: mk
 x-bc: ["41","38","45","48"]
