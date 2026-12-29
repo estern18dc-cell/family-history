@@ -5,7 +5,7 @@ dates: b. 1660
 parents: nichCamp, sarahBe
 spouses: josephP2
 branch: b
-link to child: likely
+link to child: proved
 x-bc: ["241"]
 ---
 

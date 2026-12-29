@@ -5,7 +5,7 @@ dates: 1841–1918
 parents: TmosesEllison, TmaryLoughridge
 spouses: ThughCook
 branch: el
-link to child: likely
+link to child: proved
 x-bc: ["573"]
 ---
 

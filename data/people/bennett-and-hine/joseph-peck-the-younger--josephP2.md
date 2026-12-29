@@ -5,7 +5,7 @@ dates: 1653–1731
 parents: josephP1, aliceP
 spouses: maryCamp
 branch: b
-link to child: likely
+link to child: proved
 x-bc: ["241"]
 ---
 

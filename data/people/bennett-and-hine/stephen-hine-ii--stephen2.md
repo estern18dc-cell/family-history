@@ -5,7 +5,7 @@ dates: 1754–1833
 parents: stephen1, elizC
 spouses: naomi
 branch: b
-link to child: likely
+link to child: proved
 x-bc: ["104"]
 ---
 

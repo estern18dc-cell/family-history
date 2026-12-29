@@ -5,7 +5,7 @@ dates: b. c. 1815
 parents: 
 spouses: TtollesonKi
 branch: mc
-link to child: likely
+link to child: proved
 x-bc: ["366"]
 ---
 

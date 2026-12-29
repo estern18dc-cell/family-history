@@ -5,7 +5,7 @@ dates: 1675–1756
 parents: robertMo3, maryCk
 spouses: hannahGr
 branch: k
-link to child: likely
+link to child: proved
 x-bc: ["121"]
 ---
 

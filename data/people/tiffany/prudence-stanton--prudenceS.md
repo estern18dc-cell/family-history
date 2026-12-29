@@ -5,7 +5,7 @@ dates: 1711–
 parents: TwmStanton, TannaStanton
 spouses: johnJ
 branch: f
-link to child: likely
+link to child: proved
 x-bc: ["278","437","435","436"]
 ---
 

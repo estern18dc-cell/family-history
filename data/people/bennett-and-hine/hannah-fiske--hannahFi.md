@@ -5,7 +5,7 @@ dates: m. 1713
 parents: drFiske, hannahBal
 spouses: jeremP
 branch: b
-link to child: likely
+link to child: proved
 x-bc: ["241"]
 ---
 

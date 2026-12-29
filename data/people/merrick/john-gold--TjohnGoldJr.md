@@ -5,7 +5,7 @@ dates: d. 1720
 parents: TjohnGoldSr, ThannahSlaw
 spouses: ThannahHigg
 branch: k
-link to child: likely
+link to child: proved
 x-bc: ["502"]
 ---
 

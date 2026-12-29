@@ -5,7 +5,7 @@ dates: 1688–1768
 parents: josephP2, maryCamp
 spouses: hannahFi
 branch: b
-link to child: likely
+link to child: proved
 x-bc: ["241"]
 ---
 

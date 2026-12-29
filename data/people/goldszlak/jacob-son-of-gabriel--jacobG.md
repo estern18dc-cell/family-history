@@ -5,7 +5,7 @@ dates: born before c. 1725
 parents: 
 spouses: hai
 branch: go
-link to child: likely
+link to child: proved
 x-bc: ["1"]
 ---
 

@@ -4,7 +4,7 @@ relation: 14th great-grandfather
 parents: Tjames3Lord
 spouses: TagnesHep
 branch: l
-link to child: likely
+link to child: proved
 x-bc: ["462"]
 ---
 

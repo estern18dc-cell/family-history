@@ -5,7 +5,7 @@ dates: 1755–1801
 parents: TimmAlexTh
 spouses: TannAndr
 branch: tm
-link to child: likely
+link to child: proved
 x-bc: ["388","392","470","472"]
 ---
 

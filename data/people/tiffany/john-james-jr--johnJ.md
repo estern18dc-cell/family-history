@@ -5,7 +5,7 @@ dates: 1709–
 parents: TdeaJohnJ, TeuniceSt
 spouses: prudenceS
 branch: f
-link to child: likely
+link to child: proved
 x-bc: ["278","435","436"]
 ---
 

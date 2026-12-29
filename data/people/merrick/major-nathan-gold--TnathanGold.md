@@ -5,7 +5,7 @@ dates: d. 1694
 parents: TjohnGould, TjudithGould
 spouses: 
 branch: k
-link to child: likely
+link to child: proved
 x-bc: ["497","498"]
 ---
 

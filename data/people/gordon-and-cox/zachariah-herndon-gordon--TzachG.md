@@ -5,7 +5,7 @@ dates: 1794–1886
 parents: TchapmanG, TcharityK
 spouses: TmalindaC
 branch: gd
-link to child: likely
+link to child: proved
 x-bc: ["366"]
 ---
 

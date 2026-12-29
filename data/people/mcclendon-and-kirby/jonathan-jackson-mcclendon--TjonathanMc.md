@@ -5,7 +5,7 @@ dates: 1824–1913
 parents: TjosephMc, ToliveB
 spouses: TsarahKi
 branch: mc
-link to child: likely
+link to child: proved
 x-bc: ["366"]
 ---
 

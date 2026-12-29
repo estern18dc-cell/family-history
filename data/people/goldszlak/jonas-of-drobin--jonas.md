@@ -6,7 +6,7 @@ dates: c. 1720–c. 1768
 parents: 
 spouses: dwojra
 branch: go
-link to child: likely
+link to child: proved
 x-bc: ["1"]
 ---
 

@@ -5,7 +5,7 @@ dates:
 parents: anthonyH, evaB
 spouses: margaritaP
 branch: v
-link to child: likely
+link to child: proved
 x-bc: ["87","134","282"]
 x-q: 1
 ---

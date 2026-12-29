@@ -5,7 +5,7 @@ dates: b. c. 1813
 parents: TrichardKirby, TlovicyTol
 spouses: TterisaW
 branch: mc
-link to child: likely
+link to child: proved
 x-bc: ["424"]
 ---
 

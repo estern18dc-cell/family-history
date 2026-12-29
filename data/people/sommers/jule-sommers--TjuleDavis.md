@@ -6,7 +6,7 @@ dates: 1894–1983
 parents: TjmSommers, TleotaCook
 spouses: TraymondDavis
 branch: sm
-link to child: likely
+link to child: proved
 x-bc: ["570", "1092"]
 ---
 

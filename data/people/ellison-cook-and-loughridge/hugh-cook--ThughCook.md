@@ -5,7 +5,7 @@ dates: 1830–1915
 parents: wrightCook, rachelMax
 spouses: TmaryEllison
 branch: el
-link to child: likely
+link to child: proved
 x-bc: ["572", "1098", "1099", "1093"]
 ---
 

@@ -5,7 +5,7 @@ dates: 1802–1867
 parents: TichabodC, TmaryRo
 spouses: TzachG
 branch: gd
-link to child: likely
+link to child: proved
 x-bc: ["366","425"]
 ---
 

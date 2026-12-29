@@ -5,7 +5,7 @@ dates: 1683–1750
 parents: melgertV, ariaantje
 spouses: catharinaH
 branch: v
-link to child: likely
+link to child: proved
 x-bc: ["87","134","280"]
 ---
 

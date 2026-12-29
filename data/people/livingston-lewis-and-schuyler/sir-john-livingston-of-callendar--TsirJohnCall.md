@@ -5,7 +5,7 @@ dates: d. 1402
 parents: TsirWmLiv, TchristianCall
 spouses: TmenteithDau
 branch: l
-link to child: likely
+link to child: proved
 x-bc: ["468"]
 ---
 

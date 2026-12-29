@@ -5,7 +5,7 @@ dates: 1676–after 1755
 parents: TnichGroves, ThannahSall
 spouses: robertMo4
 branch: k
-link to child: likely
+link to child: proved
 x-bc: ["394"]
 ---
 

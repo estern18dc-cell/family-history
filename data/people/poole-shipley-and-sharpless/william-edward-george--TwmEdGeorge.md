@@ -5,7 +5,7 @@ dates: 1788–1863
 parents: amosGeorge, rebeccaWil
 spouses: ThannahPoole
 branch: gq
-link to child: likely
+link to child: proved
 x-bc: ["393"]
 ---
 

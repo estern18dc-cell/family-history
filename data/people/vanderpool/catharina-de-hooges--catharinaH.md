@@ -5,7 +5,7 @@ dates: 1686–1744
 parents: johannesH, margaritaP
 spouses: wynantV
 branch: v
-link to child: likely
+link to child: proved
 x-bc: ["87","134"]
 ---
 

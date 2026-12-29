@@ -5,7 +5,7 @@ dates: 1832–1887
 parents: TtollesonKi, TterisaW
 spouses: TjonathanMc
 branch: mc
-link to child: likely
+link to child: proved
 x-bc: ["366"]
 ---
 

@@ -5,7 +5,7 @@ dates: 1606–1690
 parents: 
 spouses: mariaV
 branch: v
-link to child: likely
+link to child: proved
 x-bc: ["281","87","415","518"]
 ---
 

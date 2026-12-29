@@ -5,7 +5,7 @@ dates: 1798–1873
 parents: wmPoole1764, sarahSharp
 spouses: TwmEdGeorge
 branch: gq
-link to child: likely
+link to child: proved
 x-bc: ["393"]
 ---
 
