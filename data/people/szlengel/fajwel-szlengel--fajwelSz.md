@@ -2,12 +2,12 @@
 name: Fajwel Szlengel
 also known as: Fajwel Szlengiel
 relation: 4th great-grandfather
-dates: living 1862
-parents: 
+dates: c. 1818–after 1862
+parents: moszekSz, dynaSz
 spouses: masiaSz
 branch: sz
 link to child: likely
-x-bc: ["1104"]
+x-bc: ["1104", "1118"]
 ---
 
-Fajwel Szlengel sold furniture in Warsaw, where he and his wife Masia lived at house 1435. Their son Abram was born in the city about 1839 and still lived with them when he married in July 1862. Fajwel came to the wedding registration to give his consent and signed his name in the book.
+Fajwel Szlengel was born in Warsaw about 1818, the son of Moszek and Dyna. He married Masia Calmayster on 10 January 1837, when he was 19 and she was 18. {1118} They later sold furniture and lived at house 1435. Their son Abram was born about 1839 and still lived with them when he married in July 1862. Fajwel came to give his consent and signed his name in the book. {1104}
