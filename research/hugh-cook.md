@@ -1,0 +1,18 @@
+# Hugh Cook (1830-1915) findings
+PROVEN marriage: Coles Co., IL index "COOK, HUGH | ELLISON, MARY R | 03/12/1868" https://genealogytrails.com/ill/coles/marriages-C.html
+PROVEN wife: Portrait & Biog. Album of Coles Co. 1887 (archive.org colescounty00chap / portraitbiograph1887chic), Moses Ellison sketch pp.201-2: "Mary, born Aug. 19, 1841, is the wife of Hugh Cook, and re- sides in Missouri"
+LEAD: a Hugh Cook was postmaster of Newman, Douglas Co., IL (before J.W. King) - Gresham 1900 & 1884 history. Not tied to ours.
+KEY: Portrait & Biog Album of Vermilion Co IL (1889) archive.org portraitbiograph26chap pp.582-3, Lewis Allen Reid sketch: "Mr. Reid married Anna, daughter of Wright Cook... pioneer of Elwood Township. He emigrated from North Carolina to Illinois in 1825 ... His wife, whose maiden name was Rachael Maxwell, was a native of Knoxville, Tenn. Mr. and Mrs. Cook had twelve children, eight of whom still survive: Elam, of Tuscola, Ill.; Keziah, Mrs. Rudd, of Elwood Township; Hugh, of Springfield, Mo.; Thomas, Asa, of Elwood; Sarah, Mrs. Patterson, of Montgomery County, Kan.; Mrs. Reid and Rachel Thompson"
+
+## Proposed descent (identity of our Hugh with Wright's son Hugh = INFERRED/LIKELY, not proven)
+- Wright Cook + Rachel Maxwell m. 8 Oct 1824: http://ingenweb.org/inunion/qad.htm "Oct 8, 1824 Wright, son of Thomas & Keziah of Union County, Indiana married Rachel Maxwell daughter of Hugh & Elizabeth Maxwell, of Union County at New Hope Meeting House"
+- Thomas E Cook "son of: Wright & Rachel Birth Date: 24 Jun 1832" https://genealogytrails.com/ill/vermilion/quakers_georgetown.html  (leaves room for a brother b. 7 May 1830)
+- Elam b. 1825-09-15 d. 1893-09-26 Tuscola https://www.interment.net/data/us/il/douglas/tuscola-township-cemetery/records-c-e.htm
+- Elam Cook founder/postmaster of Cook's Mills, North Okaw Twp, Coles Co https://genealogytrails.com/ill/coles/chapter8_pg3.html ; identity with Elam of Tuscola inferred. Moses Ellison lived in North Okaw Twp.
+- Bush River MM https://genealogytrails.com/scar/newberry/bush_river_quakers.htm "Isaac Cook, Charity Cook Ch: Joseph b. 12-23-1763 ... Thomas b. 1-3-1770 ... Wright b. 8-27-1778 Isaac b. 3-22-1781"; "1792, 9, 5. Thomas, s Isaac & Charity, Dist. 96, S. C, m Kezia Henderson"; "Kezia, dt Nathaniel & Rebecah"; "1805, 8,31. Thomas & fam gct Miami MM, Ohio."
+- Wright b. 1802, d. 1879; Thomas d. 22 Mar 1840 Vermilion Co IL; Keziah 1774-16 May 1857; Hugh Maxwell 1762-1830, Elizabeth Elliott 1766-1841: compiled trees only, seen in search summaries (WikiTree Cook-12414, FaG 81487250, 99240493), pages themselves not opened.
+Tie-points: name; Missouri 1887 (Coles album) / Springfield Mo 1889 (Vermilion album); sister Sarah Patterson in Montgomery Co Kan; brother Elam at North Okaw/Tuscola; family tradition of Charity Cook. 
+Missing: any record giving our Hugh's birthplace/parents; Wright's son's birth date or wife.
+Leota->Hugh+Mary: Michigan death index already in repo (570/1089) + 1918 obit + marriage + 1887 album. Jule->Leota: NO new record; still contributor link.
+Negatives: MO death certs index father "Hugh Cook" 0, mother "Leota Cook" 0, father "Sommers, Jos" 0 (https://s1.sos.mo.gov/records/archives/archivesmvc/deathcertificates); IL AG rosters: only a Hugh Cook of Andover (Henry Co), not ours; no Hugh Cook in the Coles 1850 transcription; LOC Kansas 26 hits none in Montgomery Co papers, not read; Springfield 1890-91 directory text (item 292) cut off at "Benning"; WikiTree page empty/202 & API 429, geneagraphie captcha, FaG, rootsweb, ILSOS 403 - not bypassed.
+Discrepancies: album has Mrs Moses Ellison d. May 11 1870 (repo 1869), m. April 6 1839 though first child b. Feb 18 1838; surname printed Lockridge.

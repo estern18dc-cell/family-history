@@ -62,6 +62,8 @@ function level(n,c,k,floor,zoomed=1){
   for(const t of [...new Set([name,brief,ini])])for(let fs=top;fs>=(t===name&&name!==brief?Math.max(floor,11):floor);fs-=.5)
     for(const L of linesOf(t)){const ws=L.map(x=>tw(x,fs)),lh=fs*1.14;for(const u of OUT){const at=sits(c,k,ws,lh,u);if(at)return {lv:1,L,fs,lh,at,ws}}}
   return null}
+/* the quick question while laying out: would the shortest form of this name sit level at the smallest size? */
+const fitsLevel=(n,c,k)=>{const b=shortName(n.p.n),i=b.replace(/^(\p{L})\S+ (?=\p{Lu})/u,'$1. ');return [b,i].some(t=>linesOf(t).some(L=>{const ws=L.map(x=>tw(x,FLOOR));return OUT.some(u=>sits(c,k,ws,FLOOR*1.14,u))}))};
 function setName(n,c,k,floor,side,zoomed=1){
   const lv=floor>=FLOOR&&level(n,c,k,floor,zoomed);if(lv)return lv;
   const cl=(x,a,b)=>Math.max(a,Math.min(b,x)),a=(c.a0+c.a1)/2,rm=(c.r0+c.r1)/2*k,span=(c.a1-c.a0)*D2R,arc=span*rm,arcIn=span*(c.r0*k+Math.min(12,(c.r1-c.r0)*k*.2)),rad=(c.r1-c.r0)*k-cl(k*20-9,3,12),pad=cl(k*20-5,5,14);
@@ -96,13 +98,13 @@ function tryFan(depth,side){
     let X0=-R0,X1=R0,Y0=-R0,Y1=R0;
     all.forEach(n=>{if(!n.d)return;const o=n.to,R=o.r1+(n.more?14:0);for(let i=0;i<=6;i++){const a=(o.a0+(o.a1-o.a0)*i/6)*D2R,x=R*Math.cos(a),y=R*Math.sin(a);X0=Math.min(X0,x);X1=Math.max(X1,x);Y0=Math.min(Y0,y);Y1=Math.max(Y1,y)}});
     return [X0,Y0,X1,Y1]};
-  const scale=b=>Math.min(1.7,rm.w/(b[2]-b[0]),rm.h/(b[3]-b[1])),fails=k=>all.filter(n=>n.d&&!setName(n,n.to,k,FLOOR,side));
+  const scale=b=>Math.min(1.7,rm.w/(b[2]-b[0]),rm.h/(b[3]-b[1])),fails=k=>all.filter(n=>n.d&&!fitsLevel(n,n.to,k)&&!setName(n,n.to,k,FLOOR,side));
   /* lay out, see whose name will not sit level, give those people more room, repeat */
   let b,kf,best=null;
-  for(let i=0;i<30;i++){b=place();kf=scale(b);const T=all.filter(n=>n.d&&!level(n,n.to,kf,FLOOR)),F=T.filter(n=>!setName(n,n.to,kf,FLOOR,side)),sc=F.length*100+T.length;if(!best||sc<best.n)best={n:sc,own:all.map(n=>n.own)};if(!T.length)break;T.forEach(n=>{n.own=Math.max(n.own,n.w)*(F.includes(n)?1.16:1.08)})}
+  for(let i=0;i<30;i++){b=place();kf=scale(b);const T=all.filter(n=>n.d&&!fitsLevel(n,n.to,kf)),F=T.filter(n=>!setName(n,n.to,kf,FLOOR,side)),sc=F.length*100+T.length;if(!best||sc<best.n)best={n:sc,own:all.map(n=>n.own)};if(!T.length)break;T.forEach(n=>{n.own=Math.max(n.own,n.w)*(F.includes(n)?1.16:1.08)})}
   if(best.n){all.forEach((n,i)=>{n.own=best.own[i]});b=place();kf=scale(b)}
   let kr=kf;while(kr<Math.max(kf*5,1.6)&&fails(kr).length)kr*=1.04;
-  return {all,b,kf,kr,tilt:all.filter(n=>n.d&&!level(n,n.to,kf,FLOOR)).length};
+  return {all,b,kf,kr,tilt:all.filter(n=>n.d&&!fitsLevel(n,n.to,kf)).length};
 }
 const pol=(a,r)=>(r*Math.cos(a*D2R)).toFixed(2)+' '+(r*Math.sin(a*D2R)).toFixed(2);
 const slice=(a0,a1,r0,r1)=>{const b=+(a1-a0>180);return `M${pol(a0,r0)}A${r0} ${r0} 0 ${b} 1 ${pol(a1,r0)}L${pol(a1,r1)}A${r1} ${r1} 0 ${b} 0 ${pol(a0,r1)}Z`};
