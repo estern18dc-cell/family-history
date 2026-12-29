@@ -36,3 +36,4 @@
 ## Web search again, 29 Dec 2026: nothing new
 - Goodman: only the Bedford bond (David Goodman and Nancy Deal, 1789) and WikiTree. No record names Milly's or Robert's parents. oldthingsforgotten.com lists a Permelia Mahan and a Deal, but the Deal is a modern person: false lead.
 - Little: Find a Grave gives the 1850 census, Thomas Baker 50 and Mary 47, both born in Kentucky. That fits a Kentucky birth for Polly, but names no parents.
+- Later the same day: one more search for a Goodman will naming a Mahon daughter, and for Polly Little's father in Callaway, Montgomery or Franklin County, found nothing. The Library of Virginia chancery index for Bedford, Henry and Pittsylvania (Goodman, Mahon) is the next place to look. The Osage County society was written to.

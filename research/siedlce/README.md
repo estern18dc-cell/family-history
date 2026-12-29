@@ -49,5 +49,18 @@ Source: Siedlce State Archive, fonds 62/221 (Jewish civil registers), scans on s
 ## Chana Ołów's death, 1862-69: not found (29 December 2026)
 - JRI-Poland, Warsaw deaths 1862-70: four exact OLOW (a record with the name Hersz 1862, Sura Ita 1863, Josek 1869, Hersz 1870). None with Chana, Maryem, Bajla or Mordka, under nine other spellings either.
 - Death indexes read, letter O, no Ołów woman: district II 1865, 1866; III 1863, 1865, 1868, 1869; IV 1863-65, 1868-69; V 1863 (only Sura Itta, no. 596), 1869; VI 1866. VI 1864 skimmed act by act.
-- Not read: III 1864 and IV 1866 (no usable index), I 1865, Powązki 1862-64.
+- III 1864 (unit 12480838): only akts 157-216 and 235-240 are scanned; all read, no Ołów. A death in the missing akts cannot be ruled out.
+- IV 1866 (unit 12480667): its index is bound out of place at scans 106-108. Letter O is complete on scan 107, no Ołów.
+- Not read: I 1865, Powązki 1862-64.
 - Not online: II/V/VI July-December 1862, V 1864-68, VI 1867-69. The Warsaw archive was asked about these on 29 December 2026.
+
+## Marriage of Josek Ołów and Chana, and Tisa's birth, 1836-41: not found (29 December 2026)
+- JRI-Poland: no exact OLOW in Warsaw marriages 1835-41 or births 1836-41. Weak evidence, since the index holds very few Warsaw records for those years.
+- Marriages read, no Ołów: IV 1836, 1837, 1839; I/III/IX-XI 1837, 1839, 1840, 1841 (1841 less certain); VII/VIII 1836-40.
+- Births read, no Ołów: II/V/VI 1837; IV 1837 and the 30 surviving acts of 1840; I/III/IX-XI 1837, 1839, 1840, 1841; unit 12480767 (1840, district not named).
+- Not online: II/V/VI marriages 1835-42 and births 1838, 1839, 1841; IV everything for 1838 and marriages 1840; I/III/IX-XI 1836 and 1838; VII/VIII births 1838-41.
+- VII/VIII births 1841 (12480773), index on scan 75: letter O holds only Orensztejn and Oliwe. The 1841 death index (scans 93-94) has no Ołów.
+- IV births 1841 (12480772): the index is almost blank (scans 68-74), so the acts have to be read one by one.
+- Online but not read: births II/V/VI 1836 (12480744, no index).
+- Many births of 1836-39 were registered only in 1840, so Tisa's may be entered years late.
+- House 2191 may have been in district IV, not only II/V/VI: the IV acts of 1840 include houses 2163 and 2245-2260.

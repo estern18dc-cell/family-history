@@ -13,3 +13,7 @@ All sent by email on 29 December 2026. Update this list when a reply comes.
 | Moravian Archives, Winston-Salem | A record naming the parents of John Henry Speas | Proof of the Speas line |
 | Four Rivers Genealogical Society, Washington, Missouri | Marriage, probate or family file | Parents of Polly Little |
 | Montgomery County, Kansas, KSGenWeb coordinator | Obituary of Hugh Cook, May 1915 | Proof of the Cook line |
+| Osage County Historical Society, Linn, Missouri | Family file, Bible or probate record on the Goodmans and Mahons | Parents of Milly Goodman |
+
+Not sent, needs a family member to submit:
+- Missouri State Archives (research is free, copies from $3; one county per request, ten-year range; wants the requester's own postal address and phone): https://s1.sos.mo.gov/Records/Archives/ResearchRequest/ . Ask for the St. Louis probate file of James Littell or Little, about 1838-48, and whether it names a daughter Mary or Polly Baker.
