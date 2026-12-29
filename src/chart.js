@@ -43,7 +43,27 @@ function build(root,stop){
 const R0=64,ringW=d=>d<=3?92:120,radii=n=>{const r=[0,R0+4];for(let d=1;d<=n;d++)r.push(r[d]+ringW(d));return r};
 /* The largest comfortable setting of a name in a slice at scale k, or null if
    nothing of at least `floor` pixels fits. */
+const splits={};
+function linesOf(t){ /* every way to break a name between words, fewest lines first */
+  if(splits[t])return splits[t];const w=t.split(' '),o=[];
+  for(let b=0;b<1<<Math.min(w.length-1,5);b++){const L=[w[0]];for(let i=1;i<w.length;i++)if(b>>(i-1)&1)L.push(w[i]);else L[L.length-1]+=' '+w[i];if(L.length<5)o.push(L)}
+  return splits[t]=o.sort((a,b)=>a.length-b.length||Math.max(...a.map(x=>tw(x,1)))-Math.max(...b.map(x=>tw(x,1))))}
+/* Does a block of level lines sit wholly inside the slice when centred `u` of the way out? */
+function sits(c,k,ws,lh,u){
+  const a=(c.a0+c.a1)/2*D2R,half=(c.a1-c.a0)/2*D2R,r0=c.r0*k+2,r1=c.r1*k-3,r=r0+(r1-r0)*u,x=r*Math.cos(a),y=r*Math.sin(a),m=ws.length,g=2.5;
+  for(let i=0;i<m;i++){const h=ws[i]/2,yc=y+(i-(m-1)/2)*lh,q=lh*.42;
+    const nx=Math.max(x-h,Math.min(0,x+h)),ny=Math.max(yc-q,Math.min(0,yc+q));if(Math.hypot(nx,ny)<r0)return null;
+    for(const X of [x-h,x+h])for(const Y of [yc-q,yc+q]){const R=Math.hypot(X,Y);if(R>r1)return null;
+      let d=Math.atan2(Y,X)-a;d=Math.abs(Math.atan2(Math.sin(d),Math.cos(d)));if(d>half||(half-d<1.5&&R*Math.sin(half-d)<g))return null}}
+  return [x,y]}
+const OUT=[.5,.42,.58,.34,.66,.74];
+function level(n,c,k,floor,zoomed=1){
+  const name=n.p.n,brief=shortName(name),ini=brief.replace(/^(\p{L})\S+ (?=\p{Lu})/u,'$1. '),top=Math.round((n.d<=2?16:n.d<=4?14.5:13)*zoomed);
+  for(const t of [...new Set([name,brief,ini])])for(let fs=top;fs>=(t===name&&name!==brief?Math.max(floor,11):floor);fs-=.5)
+    for(const L of linesOf(t)){const ws=L.map(x=>tw(x,fs)),lh=fs*1.14;for(const u of OUT){const at=sits(c,k,ws,lh,u);if(at)return {lv:1,L,fs,lh,at,ws}}}
+  return null}
 function setName(n,c,k,floor,side,zoomed=1){
+  const lv=floor>=FLOOR&&level(n,c,k,floor,zoomed);if(lv)return lv;
   const cl=(x,a,b)=>Math.max(a,Math.min(b,x)),a=(c.a0+c.a1)/2,rm=(c.r0+c.r1)/2*k,span=(c.a1-c.a0)*D2R,arc=span*rm,arcIn=span*(c.r0*k+Math.min(12,(c.r1-c.r0)*k*.2)),rad=(c.r1-c.r0)*k-cl(k*20-9,3,12),pad=cl(k*20-5,5,14);
   const name=n.p.n,brief=shortName(name),top=Math.round((n.d<=2?16:n.d<=4?14.5:13)*zoomed);
   /* two ways to set a name: bent along the ring, or straight out from the centre */
@@ -61,7 +81,7 @@ const FLOOR=9.5;
 function layFan(){
   const side=el.clientWidth<el.clientHeight;let R;
   /* until someone picks a number, show as many generations as can be read whole */
-  if(S.fanAuto)for(let d=6;d>=3;d--){R=tryFan(d,side);S.fanDepth=d;if(R.kr<=R.kf*1.04)break}
+  if(S.fanAuto)for(let d=6;d>=3;d--){R=tryFan(d,side);S.fanDepth=d;if(R.kr<=R.kf*1.04&&!R.tilt)break}
   else R=tryFan(S.fanDepth,side);
   kRead=R.kr;return [R.all,R.b];
 }
@@ -77,12 +97,12 @@ function tryFan(depth,side){
     all.forEach(n=>{if(!n.d)return;const o=n.to,R=o.r1+(n.more?14:0);for(let i=0;i<=6;i++){const a=(o.a0+(o.a1-o.a0)*i/6)*D2R,x=R*Math.cos(a),y=R*Math.sin(a);X0=Math.min(X0,x);X1=Math.max(X1,x);Y0=Math.min(Y0,y);Y1=Math.max(Y1,y)}});
     return [X0,Y0,X1,Y1]};
   const scale=b=>Math.min(1.7,rm.w/(b[2]-b[0]),rm.h/(b[3]-b[1])),fails=k=>all.filter(n=>n.d&&!setName(n,n.to,k,FLOOR,side));
-  /* lay out, see whose name will not fit, give those people more room, repeat */
+  /* lay out, see whose name will not sit level, give those people more room, repeat */
   let b,kf,best=null;
-  for(let i=0;i<24;i++){b=place();kf=scale(b);const F=fails(kf);if(!best||F.length<best.n)best={n:F.length,own:all.map(n=>n.own)};if(!F.length)break;F.forEach(n=>{n.own=Math.max(n.own,n.w)*1.14})}
+  for(let i=0;i<30;i++){b=place();kf=scale(b);const T=all.filter(n=>n.d&&!level(n,n.to,kf,FLOOR)),F=T.filter(n=>!setName(n,n.to,kf,FLOOR,side)),sc=F.length*100+T.length;if(!best||sc<best.n)best={n:sc,own:all.map(n=>n.own)};if(!T.length)break;T.forEach(n=>{n.own=Math.max(n.own,n.w)*(F.includes(n)?1.16:1.08)})}
   if(best.n){all.forEach((n,i)=>{n.own=best.own[i]});b=place();kf=scale(b)}
   let kr=kf;while(kr<Math.max(kf*5,1.6)&&fails(kr).length)kr*=1.04;
-  return {all,b,kf,kr};
+  return {all,b,kf,kr,tilt:all.filter(n=>n.d&&!level(n,n.to,kf,FLOOR)).length};
 }
 const pol=(a,r)=>(r*Math.cos(a*D2R)).toFixed(2)+' '+(r*Math.sin(a*D2R)).toFixed(2);
 const slice=(a0,a1,r0,r1)=>{const b=+(a1-a0>180);return `M${pol(a0,r0)}A${r0} ${r0} 0 ${b} 1 ${pol(a1,r0)}L${pol(a1,r1)}A${r1} ${r1} 0 ${b} 0 ${pol(a0,r1)}Z`};
@@ -101,6 +121,10 @@ function fanLabels(){
     /* never leave a slice blank: below the comfortable size, shrink to what fits */
     const hit=setName(n,c,k,FLOOR,side,zoomed)||setName(n,c,k,4,side,zoomed);
     if(!hit){n.shown=false;return}
+    n.lv=!!hit.lv;
+    if(hit.lv){const {L,fs,lh}=hit,dfs=Math.max(9.5,fs-2);n.fs=fs;let at=hit.at,T=L;
+      if(dates)for(const u of OUT){const q=sits(c,k,hit.ws.concat(tw(dates,dfs,400)),lh,u);if(q){at=q;T=L.concat([dates]);break}}
+      T.forEach((t,i)=>{const isD=i>=L.length,f=isD?dfs:fs;o+=`<text class="${cls}${isD?' d':''}" font-size="${f}" text-anchor="middle" x="${(V.x+at[0]).toFixed(1)}" y="${(V.y+at[1]+(i-(T.length-1)/2)*lh+f*.35).toFixed(1)}">${esc(t)}</text>`});return}
     const {L,fs,arc,arcIn,rad,pad}=hit,lh=fs*(hit.a?1.18:1.12),dfs=Math.max(10,fs-2);n.fs=fs;n.shown=fs>=FLOOR;
     const room=hit.a?(rad+2)>=(L.length+1)*lh&&hit.curved(L.map(t=>tw(t,fs)).concat(tw(dates,dfs,400)),lh):arcIn>=(L.length+1)*lh&&tw(dates,dfs,400)<rad;
     const T=dates&&room?L.concat([dates]):L,m=T.length,inv=((a%360)+360)%360;

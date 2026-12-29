@@ -1,7 +1,7 @@
 ---
 name: Jane Byrd (or Dial)
 relation: 6th great-grandmother
-dates: ?
+dates: 
 spouses: TjohnMahon
 branch: mh
 link to child: likely

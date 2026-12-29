@@ -1,7 +1,7 @@
 ---
 name: Prudence Stetson
 relation: 9th great-grandmother
-dates: ?
+dates: 
 spouses: josephStet
 branch: f
 link to child: proved

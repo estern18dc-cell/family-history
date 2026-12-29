@@ -1,7 +1,7 @@
 ---
 name: Martha Collins
 relation: 10th great-grandmother
-dates: ?
+dates: 
 spouses: edwCollins
 branch: b
 link to child: likely

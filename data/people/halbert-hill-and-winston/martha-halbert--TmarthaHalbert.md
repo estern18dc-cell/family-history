@@ -1,7 +1,7 @@
 ---
 name: Martha Halbert
 relation: 5th great-grandmother
-dates: ?
+dates: 
 parents: TjoelHalbert, TelizJones
 spouses: TrobertHill
 branch: hb

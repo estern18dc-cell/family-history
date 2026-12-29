@@ -1,7 +1,7 @@
 ---
 name: Prudence Gilbert
 relation: 10th great-grandmother
-dates: ?
+dates: 
 spouses: milesMorgan
 branch: k
 link to child: likely

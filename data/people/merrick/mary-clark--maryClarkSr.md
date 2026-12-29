@@ -1,7 +1,7 @@
 ---
 name: Mary Clark
 relation: 10th great-grandmother
-dates: ?
+dates: 
 spouses: johnClarkSp
 branch: k
 link to child: likely

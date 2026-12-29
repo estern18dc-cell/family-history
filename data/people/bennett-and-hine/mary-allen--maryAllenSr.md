@@ -1,7 +1,7 @@
 ---
 name: Mary Allen
 relation: 8th great-grandmother
-dates: ?
+dates: 
 spouses: joshAllen
 branch: b
 link to child: likely

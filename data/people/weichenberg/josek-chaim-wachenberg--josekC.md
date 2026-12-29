@@ -3,7 +3,7 @@ name: Josek Chaim Wachenberg
 also known as: Josek Haim Eliasz
 relation: 4th great-grandfather
 dates: c. 1788–1860
-parents: eliasz0
+parents: eliasz0, marjaN
 spouses: ittaC
 branch: wb
 x-bc: ["1", "1075", "1070"]

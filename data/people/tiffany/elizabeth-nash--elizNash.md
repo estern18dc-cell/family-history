@@ -1,7 +1,7 @@
 ---
 name: Elizabeth Nash
 relation: 8th great-grandmother
-dates: ?
+dates: 
 spouses: philipTu
 branch: f
 link to child: likely

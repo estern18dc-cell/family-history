@@ -1,7 +1,7 @@
 ---
 name: Sarah, wife of Joseph Hayt
 relation: 8th great-grandmother
-dates: ?
+dates: 
 spouses: josephHo
 branch: o
 link to child: proved

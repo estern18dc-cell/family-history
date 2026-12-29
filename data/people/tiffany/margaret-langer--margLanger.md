@@ -1,7 +1,7 @@
 ---
 name: Margaret Langer
 relation: 10th great-grandmother
-dates: ?
+dates: 
 parents: richLanger
 spouses: thomasLinHus
 branch: f

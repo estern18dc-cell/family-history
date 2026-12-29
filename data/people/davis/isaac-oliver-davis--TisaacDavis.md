@@ -1,7 +1,7 @@
 ---
 name: Isaac Oliver Davis
 relation: 6th great-grandfather
-dates: ?
+dates: 
 spouses: TsarahWinston
 branch: dv
 link to child: likely

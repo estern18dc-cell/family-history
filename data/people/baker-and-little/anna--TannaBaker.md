@@ -1,7 +1,7 @@
 ---
 name: Anna
 relation: 6th great-grandmother
-dates: ?
+dates: 
 spouses: ThumphreyBaker
 branch: bk
 link to child: likely

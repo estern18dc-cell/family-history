@@ -1,7 +1,7 @@
 ---
 name: Joane Dummer
 relation: 12th great-grandmother
-dates: ?
+dates: 
 spouses: thosPyldrim
 branch: a
 link to child: likely

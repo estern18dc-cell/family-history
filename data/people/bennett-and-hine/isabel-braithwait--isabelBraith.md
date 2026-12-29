@@ -1,7 +1,7 @@
 ---
 name: Isabel Braithwait
 relation: 11th great-grandmother
-dates: ?
+dates: 
 spouses: adamPreston
 branch: b
 link to child: likely
