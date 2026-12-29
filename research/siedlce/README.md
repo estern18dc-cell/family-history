@@ -34,6 +34,7 @@ Source: Siedlce State Archive, fonds 62/221 (Jewish civil registers), scans on s
 ## Ołów of Warsaw, state of the question (29 December 2026)
 - One woman: Chana Maryem (1844, 1852), Chana Bajla (1845), Chana Marya (1846), Maryem (1852), all at house 2191, daughter of Mordka in each except 1844, where no father is given.
 - Josek is Szapsa's son: sources 1121, 1124, 1126, 1128.
-- New tie to Tisa: Moszek Kornblum, house 1809, witnessed the 1852 death (aged 33, dealer) and Tisa's marriage of 1862 (aged 38, umbrella maker). Same name and house; the ages are five years out.
+- WITHDRAWN: Moszek Kornblum of house 1809 is no tie between the 1852 death and Tisa's wedding. He was a regular registry witness for unrelated families (e.g. all four acts on scan 55 of unit 12480841, 1865). House 1809 was also the address of the witness Dawid Parasol in 1847.
+- 1847 death of Szapsia Moszek (source 1131): mother is plain "Chana z Mordków", house 2191, the same form as in Tisa's wedding act.
 - Open: the Josek and Chana, daughter of Mendel, of October 1862 also lived at house 1809. Clerk's slip or a second couple. Two births of 1861-70 with a Josek and Chana Ołów, known only from JRI-Poland counts, are the next test.
 - No separate Orłów family in the JRI-Poland index for Warsaw, 1835-70.

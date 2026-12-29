@@ -60,3 +60,7 @@ Extra: akta 30, scan 68, 5 Nov 1834: Szloma Royzenboim, 20, of Janów, with a da
 - Kodeń indexes 1855-62 read: none.
 - Stoczek Łukowski, Ryki, Seroczyn: none, but thinly indexed. Łaskarzew, Latowicz and Wodynie are practically unindexed, so their zeros mean nothing. Being checked by reading.
 - Best lead is still the Siedlce archive's marriage papers of 1864-68 (letter sent 29 December 2026).
+## Six more towns read (29 December 2026): negative
+- Seroczyn (62/219), marriages 1863-65, 1867, 1868 and births 1846-52: no Kerner, Kierner or Markusfeld. There is no 1866 book. Not read: 1841-45, 1853-62, after 1869.
+- Latowicz (62/202) 1827-36 and Wodynie (62/238) 1826-39 (no 1838): none. Two apparent Kerners in the Wodynie births of 1826 are Lerner (no. 3) and Rozner (no. 8).
+- Stoczek Łukowski and Ryki are scanned only from 1884, so not read. Łaskarzew has no Jewish register listed on szukajwarchiwach.
