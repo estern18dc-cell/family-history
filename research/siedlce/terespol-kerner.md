@@ -53,3 +53,10 @@ Extra: akta 30, scan 68, 5 Nov 1834: Szloma Royzenboim, 20, of Janów, with a da
 - Kodeń's Polish books spell the name **Kierner**: Pesia, born 1830, of Moszko and Ryfka; Leybko, died 1830, brother of Meier; Maria, widow, died 1832, mother of Meier; Ajzyk, born 1845, of Meier and Sura. None 1846-54. No Chana Dwojra, no Markusfeld.
 - Sławatycze marriages 1854-76 and births 1847-53: none. The 1856 index was not read and the 1851 L-Z page is missing.
 - Not read: Kodeń 1855-62 and after 1870, Terespol 1826-45, Sławatycze births 1854-55 and 1864-74.
+## Second spelling, Kierner (29 December 2026)
+- JRI-Poland, exact KIERNER: Siedlce gubernia 10 (Terespol and Kodeń only), Lublin 30, Warsaw 33. None in Siedlce, Żelechów, Garwolin, Łuków or Międzyrzec.
+- Both spellings with Chana or Dwojra, births 1846-53 and marriages 1863-68, all three gubernias: one hit, a Zamość birth of 1848. The index (88/788/0/1.1/5, scans 73-74) has no Kierner child and no child called Dwojra, so she is an adult in that record. Rejected.
+- No Kerner or Kierner sound-alike appears with Markusfeld anywhere.
+- Kodeń indexes 1855-62 read: none.
+- Stoczek Łukowski, Ryki, Seroczyn: none, but thinly indexed. Łaskarzew, Latowicz and Wodynie are practically unindexed, so their zeros mean nothing. Being checked by reading.
+- Best lead is still the Siedlce archive's marriage papers of 1864-68 (letter sent 29 December 2026).
