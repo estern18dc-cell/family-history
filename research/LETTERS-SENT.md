@@ -19,3 +19,10 @@ Not sent, needs a family member to submit:
 - Missouri State Archives (research is free, copies from $3; one county per request, ten-year range; wants the requester's own postal address and phone): https://s1.sos.mo.gov/Records/Archives/ResearchRequest/ . Ask for the St. Louis probate file of James Littell or Little, about 1838-48, and whether it names a daughter Mary or Polly Baker.
 
 **Reply, 29 Dec 2026, Four Rivers Genealogy (Polly Little):** they reopen Tuesday 5 January 2027 and will look then.
+
+**Second reply, 29 Dec 2026, Four Rivers (Polly Little):** quick look done early, at no charge.
+- Franklin County marriages 1818–1996: no Mary or Polly Little marrying a Baker. Indexes only; the books themselves were not read.
+- Probate index: only other Thomas Bakers (Thomas W., d. 1844; a Thomas d. 1894). No Baker surname file.
+- Hickman Baker in the 1830 census, St. Johns Township (7 in household), and the 1840 census, Boeuf Township (10).
+- Deeds: he bought land with a group of men for a church; one or two deeds mention a Polly Baker; one is Polly's own sale to James Baker, identified as their son. The deeds were not read through.
+- Their suggestion: the marriage may be in St. Louis County (St. Louis Genealogical Society). Lookup fee is $10, research $15 an hour.
