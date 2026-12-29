@@ -46,3 +46,6 @@ KERNER, exact, Siedlce gubernia: 54 name hits. Terespol 30, Kodeń 21, Sławatyc
 ## The 1834 Siedlce hit is only a witness
 All 40 marriage acts of 1834 read (62/221/0/1/2, unit 6078678, scans 55-73). Akta 2, scan 56, 24 Jan 1834: groom Szolko Royzenwald, bride Hinda Nuchymówna. Witness Nuchym son of Moszko, capmaker, 55, of Żelechów; surname Ke[rsz/rz]ner or Kerner, medium-low. Not the couple or a parent, so not evidence for Chana Dwojra's parents.
 Extra: akta 30, scan 68, 5 Nov 1834: Szloma Royzenboim, 20, of Janów, with a daughter of the late Herszko and Cypa Markusfeld, 18 (first name unclear). Not yet entered.
+## Kodeń and Żelechów
+- Kodeń, 1868–70 (unit 2186657), read in full: two Kerner births, both children of Ajzyk Herszko Kerner, born about 1845, and Basia. Nothing links him to Chana Dwojra, Siedlce or the Markusfelds.
+- Żelechów: JRI-Poland lists it under "No Known Jewish Civil Vital Records", and szukajwarchiwach has no Jewish collection for it. There is nothing to order.
