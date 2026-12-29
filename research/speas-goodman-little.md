@@ -36,4 +36,16 @@
 ## Web search again, 29 Dec 2026: nothing new
 - Goodman: only the Bedford bond (David Goodman and Nancy Deal, 1789) and WikiTree. No record names Milly's or Robert's parents. oldthingsforgotten.com lists a Permelia Mahan and a Deal, but the Deal is a modern person: false lead.
 - Little: Find a Grave gives the 1850 census, Thomas Baker 50 and Mary 47, both born in Kentucky. That fits a Kentucky birth for Polly, but names no parents.
-- Later the same day: one more search for a Goodman will naming a Mahon daughter, and for Polly Little's father in Callaway, Montgomery or Franklin County, found nothing. The Library of Virginia chancery index for Bedford, Henry and Pittsylvania (Goodman, Mahon) is the next place to look. The Osage County society was written to.
+- Later the same day: one more search for a Goodman will naming a Mahon daughter, and for Polly Little's father in Callaway, Montgomery or Franklin County, found nothing. The Library of Virginia chancery index was searched next, see below. The Osage County society was written to.
+
+## Virginia chancery suits, 29 Dec 2026 (index https://old.lva.virginia.gov/chancery/ , scans free)
+Result: no suit names Milly's parents. Searching the surnames Goodman and Mahon together, all counties: 0 cases.
+- Candidate only, NOT proved: William Goodman of Pittsylvania, a wheelwright.
+  - Case 1789-005 (Goodman v. Gwin): dealings from 1773.
+  - Case 1794-009 (Goodman v. Marlow), read in part: sworn statement of "Lucindy Goodman Daughter of Willm. goodman", living on his plantation, 3 Oct 1793 (scan 35); Samuel Goodman, "of Lawfull age", went with him to Manchester with the tobacco (scan 9, relationship not stated).
+  - Case 1807-015 (Ward v. Goodman): mortgaged 100 acres on Whitethorn Creek, 14 Nov 1804; the court papers were served on him in Hanover County in 1807.
+  - For: right county and right time. Against: no Milly, Robert or David named, and Robert R. Goodman is said to have been born in Bedford.
+- Ruled out: Nancy Goodman of the Bedford petition 1850-034 was the daughter of Frederick Padgett, not Nancy Deal.
+- Mahon side: Pittsylvania 1847-029 (Eanes v. Mahon) lists the widow Polly and the children of Pleasant Mahon, who sold 330 acres on Cascade Creek. Useful for cousins, not for Milly.
+- Not opened: Goodman cases Henry 1841-005 and 1844-014, Bedford 1812-010, Campbell 1833-021 and 1840-020; Mahon case Amherst 1831-031.
+
