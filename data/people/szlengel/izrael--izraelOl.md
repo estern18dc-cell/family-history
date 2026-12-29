@@ -5,7 +5,6 @@ dates:
 parents: 
 spouses: 
 branch: sz
-link to child: likely
 x-bc: ["1122", "1123"]
 ---
 

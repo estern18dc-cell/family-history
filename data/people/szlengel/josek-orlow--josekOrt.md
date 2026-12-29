@@ -2,12 +2,12 @@
 name: Josek Ołów
 also known as: Josek Orłów in 1862
 relation: 4th great-grandfather
-dates: born c. 1818
+dates: c. 1818–1869
 parents: szapsaOl, cerlaOl
 spouses: chanaOrt
 branch: sz
 link to child: likely
-x-bc: ["1104", "1119", "1121"]
+x-bc: ["1104", "1119", "1121", "1124", "1126", "1128", "1129"]
 ---
 
-Josek Ołów was born about 1818, a son of Szapsa and Cerla Ołów, and was a dealer in Warsaw. {1121} In July 1845 he and his wife Chana Bajla were living at house 2191 when they lost a son four days old. {1119} By 1862 the family was at house 1244. Their daughter Tisa was born in the city about 1839 and married there in 1862. {1104}
+Josek Ołów was born about 1818, a son of Szapsa and Cerla Ołów. He worked in Warsaw as a tailor, a dealer and, like his father, a maker of lead goods. {1119,1124,1126} He and his wife Chana Maryem lived at house 2191, where they lost at least three young children between 1844 and 1852. {1119,1126,1129} A son born in April 1846 was named Szapsa after Josek’s father. {1128} Their daughter Tisa, born about 1839, married in 1862. {1104} Josek was a widower of 50 when he died in Warsaw’s Jewish hospital on 10 August 1869, leaving three children. {1124}

@@ -6,7 +6,6 @@ dates: c. 1795–1844
 parents: josekOl, tysaOl
 spouses: cerlaOl
 branch: sz
-link to child: likely
 x-bc: ["1121", "1122", "1123"]
 ---
 

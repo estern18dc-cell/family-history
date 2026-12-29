@@ -6,7 +6,6 @@ dates: born c. 1799
 parents: izraelOl
 spouses: szapsaOl
 branch: sz
-link to child: likely
 x-bc: ["1121", "1122"]
 ---
 
