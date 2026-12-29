@@ -6,7 +6,6 @@ dates: c. 1818–after 1862
 parents: moszekSz, dynaSz
 spouses: masiaSz
 branch: sz
-link to child: likely
 x-bc: ["1104", "1118"]
 ---
 

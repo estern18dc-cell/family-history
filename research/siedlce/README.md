@@ -38,3 +38,10 @@ Source: Siedlce State Archive, fonds 62/221 (Jewish civil registers), scans on s
 - 1847 death of Szapsia Moszek (source 1131): mother is plain "Chana z Mordków", house 2191, the same form as in Tisa's wedding act.
 - Open: the Josek and Chana, daughter of Mendel, of October 1862 also lived at house 1809. Clerk's slip or a second couple. Two births of 1861-70 with a Josek and Chana Ołów, known only from JRI-Poland counts, are the next test.
 - No separate Orłów family in the JRI-Poland index for Warsaw, 1835-70.
+
+## The Warsaw and Siedlce Szlengels are one family (29 December 2026)
+- Birth of Chaja Estera, 9/21 March 1865, house 1436, registered 18/30 August 1865 (source 1132, unit 12480844, scan 238, akt 670). Father Abraham "Szlengiel", 28, trade unclear (tokarz or trybkarz). Mother "Tysa Ruchla z Ołowów", 27. No r in the surname, so Ołów stands in both births; only the 1862 marriage has Orłów.
+- This replaces the Siedlce ages (20 in 1890, 30 in 1900). Age 27 in January 1893 fits.
+- Same unit, scan 278, akt 820: Aron Szlengiel, 22, house 1083, wife Rojza z Icków, 18, son Josek, born 7 October 1865. Abraham lived at house 1083 in 1867. Perhaps a brother; the act does not say, so he is not in the tree.
+- JRI-Poland's two Josek and Chana Ołów births both fall in 1865. Neither has Mordka or Mendel in it. Not found: district IV index read, district I skimmed; districts II, III and VII not read.
+- 1855 death with Josek and Maryem Ołów: acts 10-810 of unit 12480805 skimmed, not found; about 100 acts would not download.

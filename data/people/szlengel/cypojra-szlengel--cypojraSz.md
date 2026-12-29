@@ -5,7 +5,6 @@ dates: b. 1867
 parents: abramSz, tisaSz
 spouses: 
 branch: sz
-link to child: likely
 x-bc: ["1105"]
 ---
 

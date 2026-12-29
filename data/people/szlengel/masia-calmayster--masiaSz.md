@@ -6,7 +6,6 @@ dates: c. 1819–after 1862
 parents: abrahamCal, suraCal
 spouses: fajwelSz
 branch: sz
-link to child: likely
 x-bc: ["1104", "1118"]
 ---
 
