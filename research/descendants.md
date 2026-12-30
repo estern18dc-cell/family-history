@@ -1,3 +1,5 @@
+> **Rescoped, December 2026.** The tab is now *Cousins*, rooted on the sixteen 2nd great-grandparents — the four grandparents of each of Emmett's four grandparents — and built from the main tree rather than a separate dataset. Alexander Thompson of Shankill parish is no longer a root, so the wider Camden, Spilman and Williams cousinhood below him, and the Parsons and Isaac Smith Homans branches, are no longer shown. **None of that research was deleted**: those people are still in `data/other/desc.json` and everything below still describes how they were found. Restoring them is a matter of adding a root, not redoing the work.
+
 # The two descendant tabs
 
 Two tabs on the site run downward instead of upward: everyone descended from Alexander Thompson (born about 1739, Shankill parish, county Armagh) and everyone descended from Sheppard Homans (1831–1898). The data is `data/other/desc.json`.

@@ -1,16 +1,4 @@
 {
- "roots": [
-  {
-   "id": "K1W2-KLJ",
-   "t": "Alexander Thompson",
-   "s": "Thompson"
-  },
-  {
-   "id": "sheppard",
-   "t": "Sheppard Homans",
-   "s": "Homans"
-  }
- ],
  "people": {
   "K1W2-KLJ": {
    "n": "Alexander Thompson",
@@ -635,7 +623,8 @@
    "fs": "LKCS-HRM",
    "src": [
     1147
-   ]
+   ],
+   "ref": "TwmPayne2"
   },
   "P9TM-GYP": {
    "n": "Martha Thompson",
@@ -705,7 +694,8 @@
     1147,
     1153
    ],
-   "note": "She was an executor of her mother’s will, with the United States Trust Company of New York. The will, probated at Freehold in September 1967 with codicils of 10 August 1963 and 24 October 1964, left Brookdale Farm at Lincroft to Monmouth County to be kept in perpetuity as a park and named the Lewis Steenrod Thompson and Geraldine Livingston Thompson Park, with no further houses to be built on it. She and her mother’s grandchildren shared the remainder of the estate."
+   "note": "She was an executor of her mother’s will, with the United States Trust Company of New York. The will, probated at Freehold in September 1967 with codicils of 10 August 1963 and 24 October 1964, left Brookdale Farm at Lincroft to Monmouth County to be kept in perpetuity as a park and named the Lewis Steenrod Thompson and Geraldine Livingston Thompson Park, with no further houses to be built on it. She and her mother’s grandchildren shared the remainder of the estate.",
+   "ref": "TelizSteen"
   },
   "LTM2-7N1": {
    "n": "Elisabeth Babcock",
@@ -810,7 +800,8 @@
    "fs": "LKCS-C9J",
    "src": [
     1147
-   ]
+   ],
+   "ref": "TgeraldineL"
   },
   "G2VF-4H2": {
    "n": "Peter Van Gerbig",
@@ -2573,5 +2564,78 @@
    ],
    "note": "A physician practising in St. Clairsville in 1880. Dr. George A. Close \"studied medicine with his cousin, Dr. John Thompson\" and then went into partnership with him. Major Thomas Thompson’s second wife was Eliza Jane Close, and their marriage produced one boy and two girls — so a son of that marriage would be exactly the Close cousin the sketch describes. That is the reasoning; no record read here names his father."
   }
+ },
+ "lines": [
+  {
+   "k": "st",
+   "t": "Stern",
+   "of": "laurence",
+   "couples": [
+    [
+     "joseph",
+     "yetta"
+    ],
+    [
+     "zelman",
+     "szejwa"
+    ]
+   ]
+  },
+  {
+   "k": "dv",
+   "t": "Davis",
+   "of": "joan",
+   "couples": [
+    [
+     "TleviDavis",
+     "TmarthaJDavis"
+    ],
+    [
+     "TjmSommers",
+     "TleotaCook"
+    ]
+   ]
+  },
+  {
+   "k": "w",
+   "t": "Thompson",
+   "of": "Twalter",
+   "couples": [
+    [
+     "TlewisSr",
+     "Tgeraldine"
+    ],
+    [
+     "TwalterSmT",
+     "TloulieG"
+    ]
+   ]
+  },
+  {
+   "k": "h",
+   "t": "Homans",
+   "of": "helen",
+   "couples": [
+    [
+     "shep",
+     "loraine"
+    ],
+    [
+     "clarence",
+     "blanche"
+    ]
+   ]
+  }
+ ],
+ "tags": {
+  "TlewisSr": "Bought Brookdale Farm and bred its racehorses; raised $200,000 for the First Yale Unit in two days",
+  "Tgeraldine": "The Great Lady of Brookdale: the first woman on any New Jersey state board, and on it for forty years",
+  "TlewisJr": "Assistant to the Secretary of the Air Force",
+  "TelizSteen": "Kept the family’s memories, and gave the county historians most of what is known of her mother",
+  "gene": "Lost the 1930 United States Amateur final to Bobby Jones, the match that completed the Grand Slam",
+  "marian": "A champion golfer in her own right",
+  "shep": "Of the insurance firm Prosser & Homans",
+  "laurence": "National editor of the Washington Post; won a George Polk Award in 1961",
+  "TwalterSmT": "A cotton merchant whose work took the family to Bremen"
  }
 }
