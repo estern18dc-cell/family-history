@@ -50,3 +50,22 @@ Result: no suit names Milly's parents. Searching the surnames Goodman and Mahon 
 - Opening pages read (scans 1-12 of each), nothing on Milly: Henry 1841-005 and 1844-014 (a later William Goodman, husband of Mary Wilson, in Aaron Wilson's estate); Amherst 1831-031 (John Mahon, a rent dispute of 1821).
 - Not opened: Bedford 1812-010 (177 scans), Campbell 1833-021 and 1840-020 (Jesse M. Goodman).
 
+
+## Baker–Little marriage, searched 30 Dec 2026 after the Four Rivers reply: not found
+No marriage of Thomas Hickman Baker (or Hickman Baker) to Mary/Polly Little, Littell, Lytle or Littrell in these transcriptions:
+- Franklin County 1819–1840: https://genealogytrails.com/mo/franklin/marriages1819_1840.html (only Baker groom: Adam, 1822)
+- St. Louis County 1804–10, 1811–15, 1816–27: https://genealogytrails.com/mo/stlouis/marriages.htm (only Baker groom in 1816–27: John, to Patience Clark, 1817). This was Four Rivers' suggestion.
+- Callaway County 1821–1872: https://www.mogenweb.org/callaway/marriages_1821-1872.txt (Baker grooms read line by line; the bride's side, H to Z, was read only in summary)
+- St. Charles County 1804–1830: https://genealogytrails.com/mo/stcharles/marr_1804_1830.htm (no Baker or Little at all)
+- Gasconade County 1822–1840: https://genealogytrails.com/mo/gasconade/marriages1.htm ("may not be a complete list")
+These are volunteers' transcriptions, so a missing entry is not proof.
+**Best place left: Montgomery County, Missouri**, whose records start in 1818-19 and where Rev. Robert Baker's church met from 1819. No open transcription found. After that, Tennessee, where the Bakers lived before Missouri.
+Goodspeed's county history (archive.org historyoffrankli00cape): no Hickman Baker and no related Little. The church deed Four Rivers saw fits a Methodist preacher's son, but the trustees' names are not in print.
+Not checked: Internet Archive full-text search was down all session (its search server failed), so "Hickman Baker" and "Wright Cook" have not been searched across books.
+
+## Hugh Cook's obituary, May 1915 (30 Dec 2026): not found, but there is a free place to look
+- Independence Public Library, 220 East Maple, Independence KS, 620-331-3030, links a digitised newspaper site: http://independence.advantage-preservation.com/ . It refuses automated access (403), so a person has to open it. Search "Hugh Cook", 11-20 May 1915. The years covered were not confirmed.
+- Genealogy Trails obituaries, C (https://genealogytrails.com/kan/montgomery/obits-c.html): six Cooks, no Hugh or Mary.
+
+## Osage County, Missouri society (30 Dec 2026)
+https://www.osagecounty.org/ has an Index of Family Histories and Biographies pages: no Goodman, Mahon, Mahan or Clark on the pages read.
