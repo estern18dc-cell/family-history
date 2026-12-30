@@ -45,6 +45,19 @@ He was born at Brimfield in February 1679 and married Deborah Colton in 1703. {1
 3. Copy in the contents of `data/NEW-PERSON-TEMPLATE.txt` and fill it out.
 4. Open their child's file and put the new id on the `parents` line.
 
+## Add someone to a descendant tab
+
+The two descendant tabs (Alexander Thompson, Sheppard Homans) come from `data/other/desc.json`, not from `data/people/`. Each entry looks like this:
+
+```json
+"KEY": {"n": "Jane Thompson", "b": "4 July 1820", "d": "12 June 1881",
+        "bp": "Wheeling, Virginia", "par": "KEY-OF-A-PARENT",
+        "sp": [{"n": "John Smith", "m": "1845"}],
+        "note": "Anything doubtful, in a sentence.", "src": [1145]}
+```
+
+`par` must be the key of someone already in the file. `ref` is the id of their page in `data/people/` where they have one, which turns the name into a link. For a living person write `"hide": 1` and no dates.
+
 ## Add a source
 
 Add a line at the bottom of `data/sources.txt` with the next unused number: `1047: Author, Title (year), page. <a href="https://…">link</a>`.

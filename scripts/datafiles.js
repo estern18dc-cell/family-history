@@ -6,7 +6,7 @@
 // split() does the reverse, from an existing src/data.js
 const fs = require('fs'), path = require('path');
 const ROOT = path.join(__dirname, '..'), DATA = path.join(ROOT, 'data'), PEOPLE_DIR = path.join(DATA, 'people');
-const OTHER_KEYS = ['OTHER', 'PL', 'EV', 'VOY', 'REC', 'PROOF', 'CONF', 'NEXT', 'STORY', 'ORIG', 'DEPTH'];
+const OTHER_KEYS = ['OTHER', 'DESC', 'PL', 'EV', 'VOY', 'REC', 'PROOF', 'CONF', 'NEXT', 'STORY', 'ORIG', 'DEPTH'];
 const FIELD = { n: 'name', rel: 'relation', dates: 'dates', aka: 'also known as', line: 'branch', photo: 'photo' };
 const BACK = Object.fromEntries(Object.entries(FIELD).map(([k, v]) => [v, k]));
 const slug = s => String(s).normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 60) || 'unnamed';
@@ -89,7 +89,8 @@ function serialise(d) {
   js += 'const PL=' + S(d.PL) + ';\nconst EV=' + S(d.EV) + ';\nconst VOY=' + S(d.VOY) + ';\nconst REC=' + S(d.REC) + ';\n';
   js += 'const PROOF=' + S(d.PROOF) + ';\nconst CONF=' + S(d.CONF) + ';\nconst NEXT=' + S(d.NEXT) + ';\n';
   js += 'const STORY=' + S(d.STORY) + ';\nconst ORIG=' + S(d.ORIG) + ';\nconst DEPTH=' + S(d.DEPTH) + ';\n';
-  js += 'if(typeof module!=="undefined")module.exports={NOTES,OTHER,PEOPLE,PL,EV,VOY,REC,PROOF,CONF,NEXT,STORY,ORIG,DEPTH};\n';
+  js += 'const DESC=' + S(d.DESC) + ';\n';
+  js += 'if(typeof module!=="undefined")module.exports={NOTES,OTHER,PEOPLE,PL,EV,VOY,REC,PROOF,CONF,NEXT,STORY,ORIG,DEPTH,DESC};\n';
   return js;
 }
 

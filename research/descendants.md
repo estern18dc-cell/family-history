@@ -1,0 +1,43 @@
+# The two descendant tabs
+
+Two tabs on the site run downward instead of upward: everyone descended from Alexander Thompson (born about 1739, Shankill parish, county Armagh) and everyone descended from Sheppard Homans (1831–1898). The data is `data/other/desc.json`.
+
+## Where the Thompson names came from
+
+FamilySearch publishes a free page for every person in its shared tree who is recorded as dead, at `ancestors.familysearch.org`, and its robots file allows reading them. Each page has a companion address that returns the same facts as data: name, dates, places, spouses with marriage dates, parents and children. Starting at Alexander Thompson (K1W2-KLJ) and walking down every child link, 128 people came back in one pass, nine generations deep. Those people are source 1147.
+
+That tree is built by many hands. Most of its people carry censuses, parish registers, state birth and death records or Find a Grave entries, so the names and dates are as good as those attachments and no better. Four things were changed by hand before any of it went on the site:
+
+- **Stepchildren removed.** Senator Johnson Newlon Camden Jr.'s second wife, Agnes McEvoy, brought three Clay children from an earlier marriage (Brutus J., Amelia Field and Catesby Woodford Clay). They are not descendants and are not shown.
+- **An impossible date dropped.** Lizzie Bushfield is indexed as born 1854, ten years before her parents married in 1864. No year is shown for her.
+- **A garbled year repaired.** Senator Camden Jr. was published as "5 January 1865 or 1911?"; his dates are 1865–1942.
+- **Spellings corrected** against our own sources: Steenrod for "Stemrod", Spilman for "Spillman", and William Payne Thompson for "William Paul Thompson" (the books call him Col. W. P. Thompson).
+
+One probable duplicate is left in place and labelled: John Chauncy Williams Jr. and John Williams both born 1920 in Washington and both dead in 2006 look like one man entered twice.
+
+## What the printed books added
+
+FamilySearch hangs only one child, Judge George Western Thompson, under John Thompson. Caldwell's *History of Belmont and Jefferson Counties* (1880), pages 239–240, taken down from Major Thomas Thompson himself at eighty, says there were **twelve** (source 1145):
+
+> His father, John Thompson, was a native of Armagh county, Ireland; married Miss Sarah Talbott, of parish of Langhall in 1789: migrated to the United States in 1790, and landed at New Castle, Delaware, with only a few cents… They reared a family of twelve children — three sons and one daughter still living. Thomas was the fifth child.
+
+"Langhall" is the clerk's spelling of Loughgall, the parish next to Shankill in county Armagh — which is where the Irish end of this family sits, so the two ends agree.
+
+Thomas himself is now on the tab: born 8 April 1800 fourteen miles east of Wheeling, brought to St. Clairsville in May of the same year, married Mary Smith (daughter of Steele Smith, the innkeeper) in 1829 and had nine children by her, married Eliza Jane Close in 1841 and had three more, died 23 November 1886.
+
+## What is still missing
+
+1. **Nine of John's twelve children are unnamed.** Only the Judge (1806), Major Thomas (1800) and a William P. of Richmond are identified. The best remaining sources are John Thompson's will (he died in St. Clairsville in 1852; Belmont County probate), the St. Clairsville Methodist burial ground, and the Belmont County newspaper abstracts.
+2. **Thomas's twelve children are unnamed too.** The 1850 and 1860 censuses for St. Clairsville would give them in one go.
+3. **Thomas's birthplace conflicts.** Caldwell says fourteen miles east of Wheeling, which fits the family's years on Chartiers Creek near Canonsburg; Find a Grave says Wheeling.
+
+## Where the Homans names came from
+
+No FamilySearch page was found for Sheppard Homans, so that tab is built from print:
+
+- **Gertrude Truxton Homans and the Parsons children** from the *Wadhams Genealogy* (1913), entry 763, which gives her birth as 22 March 1868 in New York City, her marriage to Samuel Parsons on 19 February 1889, and three sons born at Troy (source 1140). Our own record has her born 1867.
+- **Isaac Smith Homans's family** from the *Record of the Class of 1896, Princeton University*: married Mary W. Van Wyck on 10 March 1902, three children, living at Pewee Valley, Kentucky, in insurance at Louisville (source 1141).
+- **Sheppard Homans Jr.** and **Helen Houston Homans** from Wikipedia, which cites New York Times notices of April 1901 and June 1907 (sources 1143, 1144).
+- **Sallie Homans's death**, 2 May 1910 at her son's house in Englewood, from *The Book of Englewood* (source 1142).
+
+A user-built tree lists four more children of Sheppard Sr. — Sarah S., Houston, J. Smith and Mary — that nothing read here confirms, so they are not on the tab. The Geni and Find a Grave pages both refuse automated reading, so they were not used at all.

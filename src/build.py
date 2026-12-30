@@ -9,7 +9,7 @@ subprocess.run(['node', os.path.join(HERE, '..', 'scripts', 'datafiles.js'), 'jo
 data = r('data.js').split("if(typeof module")[0]
 h = (r('app.html').replace('/*FONTS*/', r('fonts.css'))
      .replace('/*ASSETS*/', r('assets.js').replace('</', '<\\/'))
-     .replace('/*DATA*/', data).replace('/*SHARED*/', r('shared.js') + '\n' + r('chart.js')))
+     .replace('/*DATA*/', data).replace('/*SHARED*/', r('shared.js') + '\n' + r('chart.js') + '\n' + r('desc.js')))
 h = h.replace('<img src="${IMG[k]}" alt="${esc(r.t)}">', '<img src="${IMG[k]}" alt="${esc(r.t)}" loading="lazy">')
 open(os.path.join(O, 'index.html'), 'w', encoding='utf-8').write(h)
 print('index.html', len(h) // 1024, 'KB ->', os.path.abspath(O))
