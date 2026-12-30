@@ -2508,7 +2508,8 @@
    "n": "Loretta C. Thompson",
    "par": "TthomasTh",
    "src": [
-    1150
+    1150,
+    1152
    ],
    "sp": [
     {
@@ -2517,7 +2518,7 @@
      "note": "A farmer on Wheeling creek who served a term in the state legislature in 1866–7."
     }
    ],
-   "note": "One of Major Thomas Thompson’s nine children by Mary Smith, named in her husband’s county sketch."
+   "note": "One of Major Thomas Thompson’s nine children by Mary Smith, named in her husband’s county sketch. Caldwell counted two children in 1880 and the 1903 county history three, so a third was born after 1880; only Ann E. and Lena M. are named."
   },
   "TannEPatton": {
    "n": "Ann E. Patton",
@@ -2532,6 +2533,15 @@
    "src": [
     1150
    ]
+  },
+  "TdrJohnTh": {
+   "n": "Dr. John Thompson",
+   "par": "TthomasTh",
+   "lk": 1,
+   "src": [
+    1151
+   ],
+   "note": "A physician practising in St. Clairsville in 1880. Dr. George A. Close \"studied medicine with his cousin, Dr. John Thompson\" and then went into partnership with him. Major Thomas Thompson’s second wife was Eliza Jane Close, and their marriage produced one boy and two girls — so a son of that marriage would be exactly the Close cousin the sketch describes. That is the reasoning; no record read here names his father."
   }
  }
 }

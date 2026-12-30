@@ -40,7 +40,10 @@ Caldwell never lists John's children together. They have to be picked out of oth
 
 Two of these are inferences rather than statements. Robert's sketch and John the younger's mention never name their father; what they give is a birth in St. Clairsville in 1804, a father who was one of the town's first merchants, and a family of storekeepers — the same words Caldwell uses of John Thompson two hundred pages earlier. Both are marked **likely** on the tab and in the data.
 
-The sketches also turned up a granddaughter: **Loretta C. Thompson**, one of Major Thomas's nine children by Mary Smith, who married the legislator John Patton and had Ann E. and Lena M. (source 1150).
+The sketches also turned up two of Major Thomas's own children:
+
+- **Loretta C. Thompson**, one of the nine by Mary Smith, who married the legislator John Patton. Caldwell counted two children in 1880 (Ann E. and Lena M.) and the 1903 county history three, so a third was born after 1880 and is unnamed (sources 1150, 1152).
+- **Dr. John Thompson**, probably the one boy of the second marriage. Caldwell's 1880 list of St. Clairsville physicians includes both George A. Close and John Thompson, and the 1903 history says Dr. Close "studied medicine with his cousin, Dr. John Thompson". Major Thomas's second wife was Eliza Jane Close, so a son of that marriage would be precisely the Close cousin described. Marked **likely**; no record read here names his father (source 1151).
 
 ## What is still missing
 
