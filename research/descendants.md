@@ -73,3 +73,20 @@ A user-built tree lists four more children of Sheppard Sr. — Sarah S., Houston
 **The Homans sisters.** Loraine married Dr. F. Cleveland Davis, a physician at Summit. {1161} Mary, the youngest, wrote a weekly column for the Englewood Press through 1939, married Trevor Charles Howell of Wilkes-Barre in the summer of 1941, lived at Charleston, and was back in Englewood as Mrs. Mary Homans Howell by 1950. {1160} Neither sister's children appear in either paper, and no child of either is yet recorded.
 
 **A dead end to save the next person the trouble.** The Missouri death-certificate index, which can be searched by a father's or a mother's name and would be the quickest way to find Jule Sommers's brothers and sisters, now sits behind a bot check that refuses scripted queries. It has to be searched by hand at s1.sos.mo.gov.
+
+## Five children who were named but never recorded, December 2026
+
+Reading the Davis and Sommers bios against the tree itself turned up five people who had been written about for a year without ever being given a record of their own.
+
+William Dalton Davis's entry says Levi J. Davis and Mattie Jane Mahon had **seven** children and names them: Joseph, Ella Melinda, Gertrude, Myron, Raymond Speed, Archibald Speece and William Dalton. Only five were in the tree. **Joseph Davis** and **Myron Davis** are now in it. {532,555} The Franklin County register has an unnamed child born to the couple at Berger on 1 January 1887, between Gertrude in 1885 and William Dalton in 1888, and one of the two is probably that child. {548}
+
+Joseph Michael Sommers and Leota Cook had **four** children — Thomas, Mary, Jule and Helen — according to the 1918 obituary of Leota's mother at Independence. Only Jule was in the tree. **Thomas, Mary and Helen Sommers** are now in it. {573} All three are Joan Davis's aunts and uncle, and their children would be her first cousins.
+
+All five rest on compiled trees and an obituary rather than on records, so each is marked as a likely link rather than a proved one, and none has a date.
+
+### What was tried and did not work
+
+- **The nine Babcock grandchildren.** FamilySearch's published tree gives only one of them, Robert Livingston Moulton, born 26 July 1952; the rest are living and withheld. Richard Franklin Babcock's 1967 obituary counts them but names none. The Red Bank index has no hit for Robert Eugene Moulton, Stacy Barcroft Lloyd, John Rowan Boone or Ann T. Babcock.
+- **Geraldine Livingston Thompson's own obituary**, which would have named every surviving descendant, is not findable: she died on 31 July 1967, and neither the issue of 31 July nor that of 1 August carries it, nor does her full name appear anywhere in the index.
+- **The Davis and Sommers families in digitised print.** Internet Archive full-text search reaches books, directories and yearbooks but not small-town Missouri and Kansas: nothing for Joseph M. Sommers of Nevada, Myron Davis of Missouri, Archibald S. Davis or Leota Sommers.
+- **Closed to scripts**: the Missouri death index (bot check), BillionGraves (403), New York Historic Newspapers (403), Chronicling America and the Library of Congress (unreachable), WikiTree's API (rate-limited), the State Historical Society of Missouri's CONTENTdm collection (no scriptable search).
