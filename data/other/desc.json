@@ -609,7 +609,8 @@
    "fs": "L7DN-RTR",
    "src": [
     1147
-   ]
+   ],
+   "ref": "TlewisSr"
   },
   "LKCS-HRM": {
    "n": "William Payne Thompson",
@@ -840,22 +841,25 @@
    "dp": "Albany, Dougherty, Georgia",
    "sp": [
     {
-     "n": "Loulie Josephine Thomson",
-     "l": "1906–1976",
-     "m": "13 May 1933",
-     "mp": "Pennsylvania"
-    },
-    {
      "n": "Janet Elizabeth Craighead \"Betty\" Watson",
      "l": "1909–1990",
      "m": "14 November 1928",
-     "mp": "New Orleans, Orleans, Louisiana"
+     "mp": "New Orleans, Louisiana",
+     "note": "His first marriage, at nineteen. Their daughter Elizabeth was born the following August."
+    },
+    {
+     "n": "Loulie Josephine Thomson",
+     "l": "7 March 1906 – 21 December 1976",
+     "m": "13 May 1933",
+     "mp": "Pennsylvania"
     }
    ],
    "fs": "LKCS-CHY",
    "src": [
-    1147
-   ]
+    1147,
+    1154
+   ],
+   "ref": "TlewisJr"
   },
   "G2VX-N1R": {
    "n": "Elizabeth Thompson",
@@ -873,8 +877,11 @@
    ],
    "fs": "G2VX-N1R",
    "src": [
-    1147
-   ]
+    1147,
+    1154
+   ],
+   "ref": "TelizTh29",
+   "note": "The only child of her father’s first marriage, to Betty Watson, and so a half-sister to Lewis the third and Walter."
   },
   "GZDJ-Z1C": {
    "n": "Lewis Steenrod Thompson III",
@@ -885,8 +892,10 @@
    "dp": "Dougherty, Georgia",
    "fs": "GZDJ-Z1C",
    "src": [
-    1147
-   ]
+    1147,
+    1154
+   ],
+   "ref": "TlewisIII"
   },
   "G2VF-7TP": {
    "n": "Walter Gordon Thompson",
@@ -906,8 +915,10 @@
    ],
    "fs": "G2VF-7TP",
    "src": [
-    1147
-   ]
+    1147,
+    1154
+   ],
+   "ref": "Twalter"
   },
   "MNLR-D68": {
    "n": "Elizabeth Steenrod Thompson",
