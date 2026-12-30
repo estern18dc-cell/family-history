@@ -21,6 +21,7 @@ function makeDesc(root) {
       + `<button class="dnm" data-dd="${k}">${esc(p.n)}</button>`
       + (dt ? `<span class="dy">${esc(dt)}</span>` : '')
       + (sp ? `<span class="dsp">${esc(sp)}</span>` : '')
+      + (p.lk ? `<span class="dlk" title="The link to the parent above is a strong inference, not a statement in a record">likely</span>` : '')
       + (ch.length && !isOpen ? `<button class="dmore" data-dk="${k}">${dsize(k) - 1} below</button>` : '')
       + `</div>`
       + (ch.length && isOpen ? `<ul>${ch.map(row).join('')}</ul>` : '')

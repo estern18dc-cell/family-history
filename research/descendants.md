@@ -25,9 +25,26 @@ FamilySearch hangs only one child, Judge George Western Thompson, under John Tho
 
 Thomas himself is now on the tab: born 8 April 1800 fourteen miles east of Wheeling, brought to St. Clairsville in May of the same year, married Mary Smith (daughter of Steele Smith, the innkeeper) in 1829 and had nine children by her, married Eliza Jane Close in 1841 and had three more, died 23 November 1886.
 
+## Six of the twelve children, found one sketch at a time
+
+Caldwell never lists John's children together. They have to be picked out of other people's biographies, where the Thompson connection is mentioned in passing. So far:
+
+| | Child | Evidence |
+|---|---|---|
+| eldest known | **Ann**, born about 1792 | Named outright: "In 1817 he married Ann Thompson, daughter of John and Sarah Thompson." She married John Barnes and farmed in Richland township; she died in July 1870 aged 78 (source 1148) |
+| | **John the younger** | A St. Clairsville merchant who moved to Wheeling in 1822 (source 1149) |
+| fifth | **Thomas**, 1800–1886 | His own sketch (source 1145) |
+| | **Robert**, born 6 April 1804 | Born in St. Clairsville, son of "one of the early merchants" of the town, clerk and then partner to his brother John (source 1149) |
+| | **George Western**, 1806–1888 | The judge and congressman, already in the main tree |
+| | **William P. of Richmond** | Family tradition; his place among the twelve is not settled |
+
+Two of these are inferences rather than statements. Robert's sketch and John the younger's mention never name their father; what they give is a birth in St. Clairsville in 1804, a father who was one of the town's first merchants, and a family of storekeepers — the same words Caldwell uses of John Thompson two hundred pages earlier. Both are marked **likely** on the tab and in the data.
+
+The sketches also turned up a granddaughter: **Loretta C. Thompson**, one of Major Thomas's nine children by Mary Smith, who married the legislator John Patton and had Ann E. and Lena M. (source 1150).
+
 ## What is still missing
 
-1. **Nine of John's twelve children are unnamed.** Only the Judge (1806), Major Thomas (1800) and a William P. of Richmond are identified. The best remaining sources are John Thompson's will (he died in St. Clairsville in 1852; Belmont County probate), the St. Clairsville Methodist burial ground, and the Belmont County newspaper abstracts.
+1. **Six of John's twelve children are still unnamed**, and the order of the six found is only partly known. The best remaining sources are John Thompson's will (he died in St. Clairsville in 1852; Belmont County probate), the St. Clairsville Methodist burial ground, and the Belmont County newspaper abstracts.
 2. **Thomas's twelve children are unnamed too.** The 1850 and 1860 censuses for St. Clairsville would give them in one go.
 3. **Thomas's birthplace conflicts.** Caldwell says fourteen miles east of Wheeling, which fits the family's years on Chartiers Creek near Canonsburg; Find a Grave says Wheeling.
 

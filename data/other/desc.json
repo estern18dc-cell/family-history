@@ -2431,6 +2431,107 @@
    "par": "h_bettina",
    "hide": 1,
    "ref": "finn"
+  },
+  "TannTh": {
+   "n": "Ann Thompson",
+   "b": "about 1792",
+   "d": "July 1870",
+   "par": "2MGY-5R1",
+   "src": [
+    1148
+   ],
+   "sp": [
+    {
+     "n": "John Barnes",
+     "l": "3 June 1788 – 1865",
+     "m": "1817",
+     "note": "Born near Frederick, Maryland, brought to St. Clairsville in 1799. He clerked for several years in the store of Caldwell and Thompson — her father’s firm — then farmed in Richland township. In Smith township he once cast the only Whig vote polled."
+    }
+   ],
+   "note": "Named outright in her nephew’s county sketch as \"Ann Thompson, daughter of John and Sarah Thompson\". She died in July 1870 aged 78, which puts her birth about 1792, so she was among the eldest of the twelve."
+  },
+  "TgeoWBarnes": {
+   "n": "George W. Barnes",
+   "b": "20 November 1827",
+   "bp": "Belmont County, Ohio",
+   "par": "TannTh",
+   "src": [
+    1148
+   ],
+   "sp": [
+    {
+     "n": "Isabella Ferrel",
+     "l": "d. 8 May 1866",
+     "m": "14 January 1862",
+     "note": "The book prints the marriage year as 1892, which cannot be right: she died in 1866. 1862 is the likely reading."
+    },
+    {
+     "n": "Martha Price",
+     "l": "d. 14 January 1872",
+     "m": "24 December 1868"
+    },
+    {
+     "n": "Lucretia G. Hamilton",
+     "m": "11 March 1878"
+    }
+   ],
+   "note": "He built the house he lived in near the County Home, and had always lived in or about St. Clairsville."
+  },
+  "TrobertTh": {
+   "n": "Robert Thompson",
+   "b": "6 April 1804",
+   "bp": "St. Clairsville, Belmont, Ohio",
+   "par": "2MGY-5R1",
+   "src": [
+    1149
+   ],
+   "lk": 1,
+   "sp": [
+    {
+     "n": "Louisa Alexander",
+     "m": "April 1844",
+     "note": "Daughter of Judge James Alexander Jr. of Belmont County."
+    }
+   ],
+   "note": "His sketch says only that his father was \"one of the early merchants of St. Clairsville\", the same words Caldwell uses of John Thompson two hundred pages earlier, and that he was born in the town in 1804, four years after the family reached it. The link is a strong inference, not a statement. He clerked in his brother John’s store from the age of eighteen, became his partner in 1826 and kept a store with him at Elizabethtown in Marshall County, then farmed 233 acres in Richland township."
+  },
+  "TjohnThJr": {
+   "n": "John Thompson the younger",
+   "par": "2MGY-5R1",
+   "src": [
+    1149
+   ],
+   "lk": 1,
+   "note": "A merchant in St. Clairsville who moved to Wheeling in 1822 and took his younger brother Robert into partnership in 1826. Known only from Robert’s sketch, which calls him \"his brother John\"."
+  },
+  "TlorettaTh": {
+   "n": "Loretta C. Thompson",
+   "par": "TthomasTh",
+   "src": [
+    1150
+   ],
+   "sp": [
+    {
+     "n": "John Patton",
+     "l": "b. 10 March 1834",
+     "note": "A farmer on Wheeling creek who served a term in the state legislature in 1866–7."
+    }
+   ],
+   "note": "One of Major Thomas Thompson’s nine children by Mary Smith, named in her husband’s county sketch."
+  },
+  "TannEPatton": {
+   "n": "Ann E. Patton",
+   "par": "TlorettaTh",
+   "src": [
+    1150
+   ]
+  },
+  "TlenaMPatton": {
+   "n": "Lena M. Patton",
+   "par": "TlorettaTh",
+   "src": [
+    1150
+   ]
   }
  }
 }
