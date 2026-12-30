@@ -687,12 +687,17 @@
      "l": "1895–1967",
      "m": "7 February 1920",
      "mp": "Manhattan, New York, New York"
+    },
+    {
+     "n": "(his later wife) Martha",
+     "note": "Richard Franklin Babcock died suddenly at Woodbury, Long Island, on 8 January 1967, a lieutenant commander in the Navy and by then a former son-in-law of Mrs. Lewis S. Thompson. He left a widow, Martha, his four daughters and nine grandchildren."
     }
    ],
    "fs": "L7DN-RT5",
    "src": [
     1147,
-    1153
+    1153,
+    1164
    ],
    "note": "She was an executor of her mother’s will, with the United States Trust Company of New York. The will, probated at Freehold in September 1967 with codicils of 10 August 1963 and 24 October 1964, left Brookdale Farm at Lincroft to Monmouth County to be kept in perpetuity as a park and named the Lewis Steenrod Thompson and Geraldine Livingston Thompson Park, with no further houses to be built on it. She and her mother’s grandchildren shared the remainder of the estate.",
    "ref": "TelizSteen"
@@ -773,7 +778,13 @@
    "dp": "Raritan Township, Hunterdon, New Jersey",
    "fs": "LR11-X12",
    "src": [
-    1147
+    1147,
+    1164
+   ],
+   "sp": [
+    {
+     "n": "— Morris"
+    }
    ]
   },
   "LKCS-C9J": {
@@ -2563,6 +2574,17 @@
     1151
    ],
    "note": "A physician practising in St. Clairsville in 1880. Dr. George A. Close \"studied medicine with his cousin, Dr. John Thompson\" and then went into partnership with him. Major Thomas Thompson’s second wife was Eliza Jane Close, and their marriage produced one boy and two girls — so a son of that marriage would be exactly the Close cousin the sketch describes. That is the reasoning; no record read here names his father."
+  },
+  "rogerBoone": {
+   "n": "Roger L. Boone",
+   "par": "LKCS-C9J",
+   "b": "about 1940",
+   "bp": "adopted 1943",
+   "src": [
+    1162,
+    1163
+   ],
+   "note": "The adopted son of Geraldine Livingston Thompson and John Rowan Boone, taken into the family in 1943, the year of their marriage. He was a reporter on the Daily Register at Red Bank, living at Lincroft. In November 1967 a Superior Court judge held that he could not share in the $3.2 million left by his grandfather Lewis Steenrod Thompson, because a gift to a person’s “issue” was presumed not to include an adopted child. He appealed, and on 18 February 1969 the Supreme Court of New Jersey reversed it: he was entitled to share equally with Peter Van Gerbig, his mother’s natural son. The decision, written by Chief Justice Weintraub, ended the distinction between adopted and natural children in New Jersey inheritance unless a will excluded the adopted child in so many words."
   }
  },
  "lines": [
@@ -2636,6 +2658,7 @@
   "marian": "A champion golfer in her own right",
   "shep": "Of the insurance firm Prosser & Homans",
   "laurence": "National editor of the Washington Post; won a George Polk Award in 1961",
-  "TwalterSmT": "A cotton merchant whose work took the family to Bremen"
+  "TwalterSmT": "A cotton merchant whose work took the family to Bremen",
+  "rogerBoone": "His appeal ended the distinction between adopted and natural children in New Jersey inheritance law"
  }
 }
