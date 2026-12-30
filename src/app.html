@@ -56,34 +56,44 @@ textarea{width:100%;min-height:180px;border:1px solid var(--ln);border-radius:8p
  .tools{padding:8px 12px;gap:8px 12px}#sd{flex-wrap:nowrap;overflow-x:auto;max-width:100%;scrollbar-width:none}#sd button{white-space:nowrap;padding:6px 10px;font-size:13.5px}.gens span{display:none}.gens select{width:126px;padding:6px}.zoomer{left:auto;right:12px;bottom:12px}.zoomer button{min-width:38px;height:40px;padding:0 9px}#or button{padding:6px 9px;font-size:13.5px}nav{display:grid;grid-template-columns:repeat(4,1fr);gap:0}nav button{white-space:nowrap;padding:6px 0;font-size:12px;text-align:center}.mb{left:0;right:0;bottom:8px;flex-wrap:nowrap;overflow-x:auto;padding:0 12px;scrollbar-width:none}.mb button{white-space:nowrap;flex:none;font-size:14px;padding:0 12px}.mb .att{display:none}#tf,#pf{flex-wrap:nowrap;overflow-x:auto;max-width:100%;scrollbar-width:none}#tf button,#pf button{white-space:nowrap}.plw{display:none}}
 </style></head><body>
 <style>
-.dhead{margin:0 0 14px}
+.dtop{margin:0 0 22px}
+.dh2{margin:16px 0 6px;font-size:27px;letter-spacing:-.01em}
+.dpicks{margin:0}
+.dpick{border:0;background:none;padding:7px 15px;font:inherit;font-size:14px;color:#4A5763;border-radius:8px;cursor:pointer}
+.dpick:hover{color:#1F2B36}
+.dpick.on{background:#1D2B36;color:#fff;font-weight:600}
 dl.kv{display:grid;grid-template-columns:auto 1fr;gap:4px 14px;margin:0 0 14px}
 dl.kv dt{color:#6B7785;font-size:13px}
 dl.kv dd{margin:0}
-.dctl{margin:10px 0 0}
+.dctl{margin:16px 0 0}
 ul.dt,ul.dt ul{list-style:none;margin:0;padding:0}
-ul.dt ul{margin-left:11px;padding-left:16px;border-left:1px solid var(--line,#D8DEE4)}
+ul.dt{margin-top:4px}
+ul.dt ul{margin-left:13px;padding-left:19px;border-left:1px solid #DCE3E8}
 .dn{position:relative}
-.dn>ul>.dn::before{content:"";position:absolute;left:-16px;top:17px;width:12px;height:1px;background:var(--line,#D8DEE4)}
-.dr{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 9px;padding:4px 0;line-height:1.45}
-.dk{flex:none;width:22px;height:22px;align-self:center;border:1px solid var(--line,#D8DEE4);background:#fff;border-radius:5px;font-size:14px;line-height:1;cursor:pointer;color:#45535F;padding:0}
-.dk:hover{background:#F1F5F8}.dk.nk{border:0;background:none;cursor:default;width:22px}
-.dnm{border:0;background:none;padding:0;font:inherit;font-weight:600;color:#1F2B36;cursor:pointer;text-align:left}
+.dn.dlast>ul{border-left-color:transparent}
+.dn>ul>.dn::before{content:"";position:absolute;left:-19px;top:18px;width:13px;height:1px;background:#DCE3E8}
+.dr{display:flex;align-items:flex-start;gap:9px;padding:5px 8px 5px 0;border-radius:8px}
+.dr:hover{background:#E4EAEE}
+.dk{flex:none;width:21px;height:21px;margin-top:1px;border:1px solid #CBD5DC;background:#fff;border-radius:6px;font-size:13px;line-height:1;cursor:pointer;color:#45535F;padding:0}
+.dk:hover{background:#1D2B36;border-color:#1D2B36;color:#fff}
+.dk.nk{border:0;background:none;cursor:default}
+.dbody{min-width:0}
+.dline{display:flex;align-items:baseline;flex-wrap:wrap;gap:3px 10px}
+.dnm{border:0;background:none;padding:0;font:inherit;font-size:15.5px;font-weight:600;color:#1F2B36;cursor:pointer;text-align:left;line-height:1.35}
 .dnm:hover{text-decoration:underline}
-.dy{font-size:13px;color:#5B6874;white-space:nowrap}
-.dsp{font-size:13px;color:#6B7785;font-style:italic}
-.dlk{font-size:11.5px;color:#8A6D3B;background:#FBF3E2;border:1px dashed #D9C08A;border-radius:4px;padding:0 5px;line-height:1.6}
-.dmore{border:0;background:none;padding:0;font:inherit;font-size:12.5px;color:#2F7F86;cursor:pointer}
-.dmore:hover{text-decoration:underline}
-@media(max-width:700px){.dsp{width:100%;margin-left:31px}.dy{font-size:12.5px}ul.dt ul{margin-left:8px;padding-left:12px}.dn>ul>.dn::before{left:-12px;width:9px}}
+.dy{font-size:13px;color:#68747F;white-space:nowrap}
+.dsp{display:block;font-size:13px;color:#73808C;line-height:1.5;margin-top:1px}
+.dlk{font-size:11px;letter-spacing:.03em;text-transform:uppercase;color:#8A6D3B;background:#FAF2E0;border-radius:4px;padding:1px 6px}
+.dmore{border:0;background:#DFE6EB;padding:1px 8px;font:inherit;font-size:12px;color:#44525E;border-radius:999px;cursor:pointer}
+.dmore:hover{background:#1D2B36;color:#fff}
+@media(max-width:700px){.dh2{font-size:22px}.dy{font-size:12.5px}.dnm{font-size:15px}ul.dt ul{margin-left:9px;padding-left:14px}.dn>ul>.dn::before{left:-14px;width:10px}.dr{gap:7px}}
 </style>
 <header class="bar"><div class="brand">Family Tree</div><nav id="nav"></nav><button class="sb" id="sb">Search</button></header>
 <main><div class="v" id="tree"><div class="tools"><div class="seg" id="sd" role="group" aria-label="Whose family"></div><label class="gens"><span>Generations</span><select id="dp"></select></label><div class="seg" id="or" role="group" aria-label="Direction of the tree" hidden><button data-or="0">Sideways</button><button data-or="1">Upward</button></div><details class="keyd"><summary>Colors</summary><div class="key" id="key"></div></details></div><div class="chart" id="chart"></div></div>
 <div class="v" id="records"><div class="wrap"><h2>Records</h2><p class="lede" id="rn"></p><div class="seg" id="rf" role="group" aria-label="Kind of record" style="flex-wrap:wrap;margin:0 0 4px;width:fit-content;max-width:100%"></div><div id="recs"></div><section class="k"><h2>Read the originals</h2><p class="lede">Every book behind this tree, free to read.</p><div id="orig"></div></section></div></div>
 <div class="v" id="timeline"><div class="wrap"><h2>Timeline</h2><div class="seg" id="tf" role="group" aria-label="Family"></div><div class="tl"></div></div></div>
 <div class="v" id="places"><div class="map"><svg><g id="mg"></g></svg><div id="pins"></div><div class="mb"><button data-z="i" aria-label="Zoom in">+</button><button data-z="o" aria-label="Zoom out">−</button><button data-g="ne">New England</button><button data-g="ma">New York to Washington</button><button data-g="gb">Britain</button><button data-g="pl">Poland</button><button data-g="all">Everything</button><span class="att">Natural Earth, modern borders. Positions are approximate.</span></div></div></div>
-<div class="v" id="dthom"><div class="wrap"><h2>Descendants of Alexander Thompson</h2><div id="dt1"></div></div></div>
-<div class="v" id="dhom"><div class="wrap"><h2>Descendants of Sheppard Homans</h2><div id="dt2"></div></div></div>
+<div class="v" id="desc"><div class="wrap"><div id="dt1"></div></div></div>
 <div class="v" id="proof"><div class="wrap"></div></div></main>
 <aside class="panel" id="panel" aria-label="Details"></aside><div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Record viewer"></div><div class="pop" id="pop"></div>
 <dialog id="dlg"><input id="q" placeholder="Search people, places, records and events" aria-label="Search"><div class="rs"></div></dialog>
@@ -94,7 +104,7 @@ const col=id=>LC[PEOPLE[id].line];const kids=id=>Object.keys(PEOPLE).filter(k=>P
 const DIR=['emmett','bettina',...Object.keys(DEPTH)];
 const chip=(id,x)=>`<button class="chip ${DIR.includes(id)?'dir':''}" data-p="${id}" style="--c:${col(id)[0]};--t:${col(id)[1]}">${esc(PEOPLE[id].n)}<small>${esc(x||PEOPLE[id].dates||PEOPLE[id].rel)}</small></button>`;
 const thumb=r=>r?`<button class="th" data-r="${r}"><img src="${IMG[r]}" alt=""><span>${esc(REC[r].t)}</span></button>`:'';
-const V=[['tree',innerWidth<=820?'Fan':'Fan chart'],['full',innerWidth<=820?'Tree':'Full tree'],['records','Records'],['timeline','Timeline'],['places','Places'],['dthom',innerWidth<=820?'Thompsons':'Thompson descendants'],['dhom',innerWidth<=820?'Homans':'Homans descendants'],['proof','Proof']];
+const V=[['tree',innerWidth<=820?'Fan':'Fan chart'],['full',innerWidth<=820?'Tree':'Full tree'],['records','Records'],['timeline','Timeline'],['places','Places'],['desc','Descendants'],['proof','Proof']];
 $('#nav').innerHTML=V.map(([k,t])=>`<button data-v="${k}">${t}</button>`).join('');
 function show(v){const el=v==='full'?'tree':v;$$('.v').forEach(e=>e.classList.toggle('on',e.id===el));closeP();if(el==='tree'){Chart.setView(v==='full'?'tree':'fan');syncTools()}$$('#nav button').forEach(b=>b.setAttribute('aria-current',b.dataset.v===v));$('main').scrollTop=0;if(v==='places'&&!M.k)go('all')}
 const ROOTS=[['laurence','Laurence Stern'],['joan','Joan Davis'],['Twalter','Walter Thompson'],['helen','Helen Homans'],['emmett','Everyone']];
@@ -219,12 +229,13 @@ const IDX=[...Object.entries(PEOPLE).map(([k,p])=>[p.n,p.rel+(p.aka?'. '+p.aka:'
 const norm=s=>s.toLowerCase().replace(/ł/g,'l').normalize('NFD').replace(/[\u0300-\u036f]/g,'');
 function find(){const q=norm($('#q').value.trim());const r=IDX.filter(i=>q?norm(i[0]+' '+i[1]+' '+(i[3]||'')).includes(q):i[2].includes('data-p')&&IDX.indexOf(i)<12).slice(0,40);$('.rs').innerHTML=r.map(i=>`<button ${i[2]}>${esc(i[0])}<small>${esc(i[1])}</small></button>`).join('')||'<p style="padding:14px">Nothing matches. Try a surname, a town or a year.</p>'}
 $('#q').oninput=find;$('#sb').onclick=()=>{$('#dlg').showModal();$('#q').value='';find();$('#q').focus()};$('#dlg').onclick=e=>{if(e.target.id==='dlg')e.target.close()};
-const D1=makeDesc(DESC.roots[0].id),D2=makeDesc(DESC.roots[1].id);D1.mount($('#dt1'));D2.mount($('#dt2'));
-const dOf=k=>{let x=k;while(DP[x]&&DP[x].par)x=DP[x].par;return x===D1.root?D1:D2};
-document.addEventListener('click',e=>{const t=e.target.closest('[data-n],[data-p],[data-r],[data-pl],[data-v],[data-x],[data-tab],[data-lx],[data-h],[data-lz],[data-ln],[data-z],[data-g],[data-f],[data-sf],[data-dk],[data-dd],[data-dall]');if(!t||!t.dataset.n)$('#pop').classList.remove('on');if(!t)return;const d=t.dataset;
+const D1=makeDesc($('#dt1'));D1.draw();
+const drootOf=k=>{let x=k;while(DP[x]&&DP[x].par)x=DP[x].par;return x};
+document.addEventListener('click',e=>{const t=e.target.closest('[data-n],[data-p],[data-r],[data-pl],[data-v],[data-x],[data-tab],[data-lx],[data-h],[data-lz],[data-ln],[data-z],[data-g],[data-f],[data-sf],[data-dk],[data-dd],[data-dall],[data-droot]');if(!t||!t.dataset.n)$('#pop').classList.remove('on');if(!t)return;const d=t.dataset;
  if(d.n){e.preventDefault();const p=$('#pop');p.innerHTML=`<b>${d.n}</b> ${link(note(d.n))}`;p.classList.add('on');const r=t.getBoundingClientRect();p.style.left=Math.max(10,Math.min(innerWidth-p.offsetWidth-10,r.left-40))+'px';p.style.top=(r.bottom+p.offsetHeight+16>innerHeight?Math.max(8,r.top-p.offsetHeight-8):r.bottom+8)+'px';return}
  if($('#dlg').open)$('#dlg').close();
- if(d.dk){dOf(d.dk).toggle(d.dk);return}if(d.dd){descPerson(d.dd);return}if(d.dall){dOf(d.dall).all(!('shut'in d));return}
+ if(d.droot){D1.setRoot(d.droot);return}
+ if(d.dk){D1.toggle(d.dk);return}if(d.dd){descPerson(d.dd);return}if(d.dall){D1.all(!('shut'in d));return}
  if(d.v)show(d.v);else if('x'in d)closeP();else if('lx'in d)$('#lb').classList.remove('on');else if(d.tab)person(d.id,d.tab);else if(d.p){$('#lb').classList.remove('on');person(d.p)}else if(d.r)rec(d.r);else if(d.h)hot(+d.h);else if(d.lz)d.lz==='f'?fit(1):zoomL(d.lz==='i'?1.4:.7);else if(d.ln){const K=Object.keys(REC);rec(K[(K.indexOf(L.id)+ +d.ln+K.length)%K.length])}else if(d.z)zoomM(d.z==='i'?1.6:.62);else if(d.g)go(d.g);else if(d.f){if(!$('#tree').classList.contains('on'))show('full');closeP();Chart.reveal(d.f)}else if(d.sf){if(!$('#tree').classList.contains('on'))show('tree');closeP();Chart.startFrom(d.sf)}
  else if(d.pl){const ks=d.pl.split(',');if(!$('#places').classList.contains('on')){show('places')}place(ks)}});
 document.addEventListener('keydown',e=>{if(e.key==='Escape'){if($('#pop').classList.contains('on'))$('#pop').classList.remove('on');else if($('#lb').classList.contains('on'))$('#lb').classList.remove('on');else closeP()}if((e.metaKey||e.ctrlKey)&&e.key==='k'){e.preventDefault();$('#sb').click()}if($('#lb').classList.contains('on')&&/Arrow(Left|Right)/.test(e.key))$(`[data-ln="${e.key==='ArrowLeft'?-1:1}"]`).click()});
