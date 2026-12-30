@@ -624,7 +624,8 @@
    "src": [
     1147
    ],
-   "ref": "TwmPayne2"
+   "ref": "TwmPayne2",
+   "note": "All four of his children were by his first wife, Margaret Elizabeth Caughey, whom he married in 1926. He married Ellen Douglas Whitehead in February 1945, three years before his death."
   },
   "P9TM-GYP": {
    "n": "Martha Thompson",
@@ -661,10 +662,13 @@
    "n": "William Payne Thompson Jr.",
    "par": "LKCS-HRM",
    "fs": "GXGG-Y4C",
-   "hide": 1,
    "src": [
     1147
-   ]
+   ],
+   "b": "1929",
+   "d": "before 2012",
+   "bp": "New York",
+   "note": "He was dead by 2012, when his sister Margaret died, but the date is not recorded in the published tree."
   },
   "P9T9-MVT": {
    "n": "Gerald Thompson",
@@ -874,16 +878,19 @@
     {
      "n": "Francis Calley Gray Jr.",
      "l": "1924–2005",
-     "m": "8 April 1950"
+     "m": "8 April 1950",
+     "mp": "St. Bartholomew's Episcopal Church, New York City",
+     "note": "Given in marriage by her father, with the rector, the Rev. Dr. George Paul T. Sargent, performing the ceremony and a reception afterwards at the Colony. Her husband was the son of Mr. and Mrs. Francis Calley Gray of Boston and Nonquitt, Massachusetts."
     }
    ],
    "fs": "G2VX-N1R",
    "src": [
     1147,
-    1154
+    1154,
+    1165
    ],
    "ref": "TelizTh29",
-   "note": "The only child of her father’s first marriage, to Betty Watson, and so a half-sister to Lewis the third and Walter."
+   "note": "The only child of her father’s first marriage, to Betty Watson, and so a half-sister to Lewis the third and Walter. The Red Bank Register of 6 April 1950 names her mother, by then remarried, as Mrs. Julian Brown of New York city, and reports the wedding as having taken place on the Saturday, which would be 1 April; the published tree gives 8 April."
   },
   "GZDJ-Z1C": {
    "n": "Lewis Steenrod Thompson III",
