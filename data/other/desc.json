@@ -2298,7 +2298,16 @@
    "d": "1990",
    "par": "shep",
    "ref": "loraineD",
-   "note": "She married a Davis; his given name is not in the records read here."
+   "note": "The eldest of Sheppard Homans Jr.’s three surviving children.",
+   "sp": [
+    {
+     "n": "Cleveland Davis",
+     "note": "Named in an Englewood society notice of March 1932, which calls her Mrs. Cleveland Davis and her brother Eugene Homans."
+    }
+   ],
+   "src": [
+    1157
+   ]
   },
   "shep3": {
    "n": "Sheppard Homans 3rd",
@@ -2337,7 +2346,11 @@
    "n": "Mary T. Homans",
    "b": "27 January 1914",
    "par": "shep",
-   "ref": "maryHo"
+   "ref": "maryHo",
+   "note": "She came out in the winter of 1932, at eighteen; her brother Eugene and her sister Loraine, by then Mrs. Cleveland Davis, were among those who entertained for her.",
+   "src": [
+    1157
+   ]
   },
   "isaac96": {
    "n": "Isaac Smith Homans",
